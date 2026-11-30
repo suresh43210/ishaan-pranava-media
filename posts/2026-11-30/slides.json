@@ -1,0 +1,238 @@
+{
+ "series": {
+  "ig": "NRB · Microfinance directive · 30 Nov 2026",
+  "tt": "लघुवित्त कालोसूची · मंसिर १४, २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "Microfinance blacklist: [[due process]] arrives",
+   "sub": "NRB amends 13 provisions of the unified directive for 'D' class microfinance institutions"
+  },
+  {
+   "type": "bullets",
+   "kicker": "Who can no longer be blacklisted",
+   "title": "Not the witness, not the family",
+   "items": [
+    {
+     "t": "Witnesses",
+     "d": "People who signed the loan deed only as witnesses"
+    },
+    {
+     "t": "Household members",
+     "d": "Family members of the borrower who gave no guarantee"
+    },
+    {
+     "t": "Disaster-hit borrowers",
+     "d": "The MFI board may decide not to blacklist after floods, landslides, earthquakes or epidemics, if verified"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "kicker": "New process",
+   "title": "Notice, listing, removal",
+   "steps": [
+    {
+     "date": "Before listing",
+     "text": "[[35 days']] written notice with reasons, in simple language",
+     "done": true
+    },
+    {
+     "date": "After full payment",
+     "text": "MFI recommends removal to CIC within [[3 working days]]",
+     "done": true
+    },
+    {
+     "date": "Then",
+     "text": "Credit Information Centre updates within 3 working days",
+     "done": true
+    },
+    {
+     "date": "Afterwards",
+     "text": "Past record alone cannot block a new loan",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "While blacklisted",
+   "title": "Basic access stays open",
+   "items": [
+    {
+     "t": "Withdraw",
+     "d": "Salary, pension, social security allowance, government grants"
+    },
+    {
+     "t": "Living costs",
+     "d": "Basic expenses up to the limit set by the government"
+    },
+    {
+     "t": "Pay",
+     "d": "Taxes and fees, and the MFI loan itself"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Also in the circular",
+   "title": "More time, cleaner records",
+   "items": [
+    {
+     "t": "Auction",
+     "d": "Extra 6 months before collateral auction if repayment is credibly planned"
+    },
+    {
+     "t": "Wrong listing",
+     "d": "CEO must get the record removed at once and report to the board"
+    },
+    {
+     "t": "Passbook",
+     "d": "Deposits and instalments must be updated in the passbook"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Scale",
+   "value": "~22,000",
+   "accent": "MFI borrowers",
+   "body": "were on the blacklist as of September 2026. All lenders combined: 253,909.",
+   "source": "Bizmandu, 25 Sep 2026 (citing NRB officials and CIC)"
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Fairer listing needs [[better data]]",
+   "body": "Removing witnesses and family is overdue. But the rules now lean on judgement: wilful vs situational default, disaster claims. MFIs must document every decision, or the blacklist loses its deterrent value."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Where this comes from",
+   "items": [
+    {
+     "name": "NRB Circular No. 4 (Gha) 083/84",
+     "date": "30 Nov 2026 (2083/08/14)"
+    },
+    {
+     "name": "Bizness News",
+     "date": "30 Nov 2026"
+    },
+    {
+     "name": "Bizmandu (Akash Bogati)",
+     "date": "25 Sep 2026"
+    }
+   ],
+   "note": "Public information only. Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "लघुवित्त कालोसूची: [[साक्षी र परिवार]] अब नपर्ने",
+   "sub": "राष्ट्र बैंकले १३ व्यवस्था संशोधन गर्‍यो · मंसिर १४, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले आज, मंसिर चौध गते, लघुवित्तका ऋणीसम्बन्धी तेह्र वटा व्यवस्था संशोधन गरेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "कालोसूचीमा राख्न नपाइने",
+   "title": "को–को जोगिए?",
+   "items": [
+    {
+     "t": "साक्षी",
+     "d": "तमसुकमा साक्षी मात्र बसेका व्यक्ति"
+    },
+    {
+     "t": "परिवार",
+     "d": "जमानत नदिएका एकाघरका सदस्य"
+    },
+    {
+     "t": "प्रकोप पीडित",
+     "d": "बाढी, पहिरो, भूकम्प वा महामारीले मारमा परेका ऋणी, सञ्चालक समितिको निर्णयमा"
+    }
+   ],
+   "say": "अब तमसुकमा साक्षी बसेका व्यक्ति, र जमानत नदिएका परिवारका सदस्यलाई, कालोसूचीमा राख्न पाइने छैन। प्राकृतिक प्रकोपबाट पीडित ऋणीलाई पनि, सञ्चालक समितिले छुट दिन सक्नेछ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "नयाँ प्रक्रिया",
+   "title": "सूचना र नाम हटाउने समय",
+   "steps": [
+    {
+     "date": "कालोसूचीअघि",
+     "text": "कारणसहित [[३५ दिन]] अगावै सूचना",
+     "done": true
+    },
+    {
+     "date": "ऋण चुक्तापछि",
+     "text": "[[३ कार्यदिन]]भित्र नाम हटाउन सिफारिस",
+     "done": true
+    },
+    {
+     "date": "त्यसपछि",
+     "text": "कर्जा सूचना केन्द्रले ३ कार्यदिनभित्र अद्यावधिक",
+     "done": false
+    }
+   ],
+   "say": "कालोसूचीमा राख्नुअघि, कारणसहित पैँतीस दिनको सूचना दिनैपर्छ। ऋण चुक्ता भएपछि, तीन कार्यदिनभित्र नाम हटाउने सिफारिस, र अर्को तीन कार्यदिनभित्र अद्यावधिक गर्नुपर्छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "कालोसूचीमा रहँदा पनि",
+   "title": "आधारभूत कारोबार खुला",
+   "items": [
+    {
+     "t": "निकाल्न पाइने",
+     "d": "तलब, पेन्सन, सामाजिक सुरक्षा भत्ता, सरकारी अनुदान"
+    },
+    {
+     "t": "दैनिक खर्च",
+     "d": "सरकारले तोकेको सीमासम्म"
+    },
+    {
+     "t": "तिर्न पाइने",
+     "d": "कर, शुल्क र लघुवित्तकै ऋण"
+    }
+   ],
+   "say": "कालोसूचीमा रहेका ऋणीले पनि, तलब, पेन्सन र सामाजिक सुरक्षा भत्ता निकाल्न पाउनेछन्। कर तिर्न, र लघुवित्तकै ऋण तिर्न पनि, खाता चलाउन बाधा हुने छैन।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "अन्य व्यवस्था",
+   "title": "थप समय, सफा अभिलेख",
+   "items": [
+    {
+     "t": "धितो लिलामी",
+     "d": "भरपर्दो भुक्तानी योजना भए थप ६ महिना"
+    },
+    {
+     "t": "भूलवश सूचीमा",
+     "d": "तुरुन्तै अभिलेख हटाउने"
+    },
+    {
+     "t": "पासबुक",
+     "d": "जम्मा र किस्ता अनिवार्य अद्यावधिक"
+    }
+   ],
+   "say": "भरपर्दो भुक्तानी योजना भए, धितो लिलामीअघि थप छ महिना दिन सकिन्छ। भूलवश कालोसूचीमा परेको नाम, तुरुन्तै हटाउनुपर्छ।"
+  },
+  {
+   "type": "stat",
+   "kicker": "असोज २०८३ सम्मको अवस्था",
+   "value": "२२ हजार",
+   "accent": "लघुवित्त ऋणी",
+   "body": "कालोसूचीमा थिए (करिब)। सबै संस्था मिलाएर: २,५३,९०९ जना।",
+   "source": "बिजमाण्डू, असोज ९, २०८३",
+   "say": "बिजमाण्डूका अनुसार, असोजसम्म करिब बाइस हजार लघुवित्त ऋणी कालोसूचीमा थिए। सबै संस्था मिलाएर यो संख्या, दुई लाख त्रिपन्न हजारभन्दा बढी छ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "न्यायपूर्ण सूचीका लागि [[सही तथ्याङ्क]]",
+   "body": "साक्षी र परिवारलाई जोगाउनु ढिलो तर सही कदम हो। अब नियतवश र परिस्थितिवश ऋण नतिर्नेबीचको भेद स्पष्ट प्रमाणमा आधारित हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, साक्षी र परिवारलाई जोगाउनु सही कदम हो। तर, नियतवश र परिस्थितिवश ऋण नतिर्नेबीचको भेद, प्रमाणमै आधारित हुनुपर्छ। धन्यवाद।"
+  }
+ ]
+}
