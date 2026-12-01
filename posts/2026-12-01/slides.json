@@ -1,0 +1,235 @@
+{
+ "series": {
+  "ig": "NRB · Bank resolution · 1 Dec 2026",
+  "tt": "कर्णाली डेभलपमेन्ट बैंक · मंसिर १५, २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "A troubled bank's loans, [[shared by eight]] big banks",
+   "sub": "NRB moves part of Karnali Development Bank's loan book to commercial banks · 30 Nov 2026"
+  },
+  {
+   "type": "timeline",
+   "kicker": "How we got here",
+   "title": "Two years in resolution",
+   "steps": [
+    {
+     "date": "25 Dec 2024",
+     "text": "Declared 'problematic'; NRB takes control",
+     "done": true
+    },
+    {
+     "date": "2025",
+     "text": "Police allege ~NPR 3.2 bn embezzled; 111 people charged",
+     "done": true
+    },
+    {
+     "date": "27 Nov 2026",
+     "text": "NRB board passes [[Resolution Strategy 2083]]",
+     "done": true
+    },
+    {
+     "date": "30 Nov 2026",
+     "text": "NRB meets chairs and CEOs of 8 commercial banks",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "What is stuck",
+   "value": "NPR 4.64",
+   "accent": "billion",
+   "body": "of deposits belonging to about 107,000 depositors, according to the depositors' committee.",
+   "source": "Karobar Daily, 1 Dec 2026"
+  },
+  {
+   "type": "bullets",
+   "kicker": "The loan transfer",
+   "title": "What has been reported",
+   "items": [
+    {
+     "t": "Size",
+     "d": "About NPR 1.8 bn in total, roughly NPR 220 million per bank (NRB official to Karobar; not yet final)"
+    },
+    {
+     "t": "Purpose",
+     "d": "Liquidity, so part of the deposits can be returned soon (NRB)"
+    },
+    {
+     "t": "Borrowers",
+     "d": "Regular borrowers whose collateral was stuck can borrow again (NRB spokesperson)"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "The rescue plan",
+   "title": "Recapitalise, dilute, convert",
+   "items": [
+    {
+     "t": "Capital",
+     "d": "Paid-up capital from about NPR 503 million to [[NPR 5 bn]]"
+    },
+    {
+     "t": "Accused owners",
+     "d": "Holdings of those charged cut to 1%"
+    },
+    {
+     "t": "Depositors",
+     "d": "Those with over NPR 5 lakh may buy promoter shares up to 50% of their deposit, at NPR 100 each"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "For bankers",
+   "title": "Questions to watch",
+   "items": [
+    "Which loans move: only performing ones, at what price?",
+    "Who carries the loss if a transferred loan turns bad?",
+    "Is this a one-off, or a template for the next failure?"
+   ],
+   "note": "NRB is expected to issue a formal directive."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Fast cash for depositors, [[clear rules]] for banks",
+   "body": "Moving good loans to strong banks is the quickest way to free cash for depositors. But a request at a meeting is not a framework. NRB should publish how loans are chosen and priced, so the rescue does not quietly shift risk onto healthy banks."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Where this comes from",
+   "items": [
+    {
+     "name": "Kantipur (NRB spokesperson)",
+     "date": "30 Nov 2026"
+    },
+    {
+     "name": "Karobar Daily (Pariwartan Devkota)",
+     "date": "1 Dec 2026"
+    },
+    {
+     "name": "Ratopati (Shankar Aryal)",
+     "date": "30 Nov 2026"
+    },
+    {
+     "name": "Republica",
+     "date": "30 Nov 2026"
+    }
+   ],
+   "note": "Public information only. Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "कर्णाली डेभलपमेन्ट बैंकको कर्जा [[आठ वाणिज्य बैंक]]मा",
+   "sub": "राष्ट्र बैंकले हस्तान्तरण प्रक्रिया अघि बढायो · मंसिर १४, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। समस्याग्रस्त कर्णाली डेभलपमेन्ट बैंकको केही कर्जा, अब आठ वटा वाणिज्य बैंकमा सार्ने प्रक्रिया सुरु भएको छ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "पृष्ठभूमि",
+   "title": "दुई वर्षदेखि समस्यामा",
+   "steps": [
+    {
+     "date": "पुस १०, २०८१",
+     "text": "समस्याग्रस्त घोषणा, व्यवस्थापन राष्ट्र बैंकको हातमा",
+     "done": true
+    },
+    {
+     "date": "मंसिर ११, २०८३",
+     "text": "राष्ट्र बैंक सञ्चालक समितिबाट [[रिजोलुसन रणनीति]] पारित",
+     "done": true
+    },
+    {
+     "date": "मंसिर १४, २०८३",
+     "text": "आठ वाणिज्य बैंकका अध्यक्ष र प्रमुख कार्यकारीसँग छलफल",
+     "done": false
+    }
+   ],
+   "say": "यो बैंक, दुई हजार एकासी साल पुस दस गते समस्याग्रस्त घोषित भएको थियो। सोमबार राष्ट्र बैंकले, आठ वाणिज्य बैंकसँग छलफल गर्‍यो।"
+  },
+  {
+   "type": "stat",
+   "kicker": "रोकिएको बचत",
+   "value": "रु. ४ अर्ब ६४ करोड",
+   "accent": "",
+   "body": "करिब १ लाख ७ हजार निक्षेपकर्ताको बचत रोकिएको छ।",
+   "source": "कारोबार दैनिक, मंसिर १५, २०८३",
+   "say": "कारोबार दैनिकका अनुसार, करिब एक लाख सात हजार निक्षेपकर्ताको, चार अर्ब चौसट्ठी करोड रुपैयाँ बचत रोकिएको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "कर्जा हस्तान्तरण",
+   "title": "के भनिएको छ?",
+   "items": [
+    {
+     "t": "रकम",
+     "d": "जम्मा करिब रु. १ अर्ब ८० करोड, प्रति बैंक करिब २२ करोड (अझै अन्तिम भएको छैन)"
+    },
+    {
+     "t": "उद्देश्य",
+     "d": "तरलता जुटाएर निक्षेपको केही अंश छिट्टै फिर्ता"
+    },
+    {
+     "t": "ऋणी",
+     "d": "नियमित ऋणीको अड्किएको धितो खुकुलो, थप ऋण पाउने बाटो"
+    }
+   ],
+   "say": "राष्ट्र बैंकका एक अधिकारीका अनुसार, करिब एक अर्ब असी करोड रुपैयाँको कर्जा सारिनेछ। यसबाट निक्षेपको केही अंश छिट्टै फिर्ता हुन सक्छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "उद्धार योजना",
+   "title": "पुँजी, स्वामित्व र सेयर",
+   "items": [
+    {
+     "t": "पुँजी",
+     "d": "करिब ५० करोडबाट [[रु. ५ अर्ब]] पुर्‍याउने"
+    },
+    {
+     "t": "आरोपित",
+     "d": "मुद्दा खेपिरहेका सेयरधनीको स्वामित्व १ प्रतिशतमा"
+    },
+    {
+     "t": "निक्षेपकर्ता",
+     "d": "५ लाखभन्दा बढी बचत हुनेले बचतको ५० प्रतिशतसम्म सेयर किन्न सक्ने"
+    }
+   ],
+   "say": "बैंकको चुक्ता पुँजी पाँच अर्ब रुपैयाँ पुर्‍याइनेछ। मुद्दा खेपिरहेका सेयरधनीको स्वामित्व, एक प्रतिशतमा झारिएको छ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "बचतकर्तालाई राहत, बैंकलाई [[स्पष्ट नियम]]",
+   "body": "राम्रा कर्जा बलिया बैंकमा सार्नु बचत फिर्ताको छिटो बाटो हो। तर कुन कर्जा, कुन मूल्यमा र खराब भए जोखिम कसको भन्ने नियम सार्वजनिक हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, यो बचतकर्ताका लागि छिटो राहतको बाटो हो। तर, कुन कर्जा कुन मूल्यमा सारिन्छ, र खराब भए जोखिम कसले बोक्छ, त्यो नियम सार्वजनिक हुनुपर्छ। धन्यवाद।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "जानकारी कहाँबाट?",
+   "items": [
+    {
+     "name": "कान्तिपुर (राष्ट्र बैंक प्रवक्ता)",
+     "date": "मंसिर १४, २०८३"
+    },
+    {
+     "name": "कारोबार दैनिक",
+     "date": "मंसिर १५, २०८३"
+    },
+    {
+     "name": "रातोपाटी",
+     "date": "मंसिर १४, २०८३"
+    }
+   ],
+   "note": "सार्वजनिक जानकारीमा आधारित। विचार व्यक्तिगत हुन्।",
+   "say": "स्रोत, कान्तिपुर, कारोबार दैनिक र रातोपाटी।"
+  }
+ ]
+}
