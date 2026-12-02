@@ -1,0 +1,143 @@
+{
+ "series": {
+  "ig": "NRB · Monetary policy Q1 review · 2 Dec 2026",
+  "tt": "मौद्रिक नीति समीक्षा · मंसिर १६, २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "NRB holds rates, but [[warns of a rethink]]",
+   "sub": "First quarterly review of Monetary Policy 2026/27 · issued 30 Nov 2026"
+  },
+  {
+   "type": "bullets",
+   "kicker": "What stayed the same",
+   "title": "Every key rate unchanged",
+   "items": [
+    {"t": "Policy rate", "d": "[[4.25%]], inside a 2.75%–5.75% corridor"},
+    {"t": "CRR", "d": "4%"},
+    {"t": "SLR", "d": "12% for commercial banks; 10% for development banks and finance companies"}
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "The pressure point",
+   "title": "Inflation is running above plan",
+   "cards": [
+    {"label": "Projected", "head": "~5.5%", "body": "NRB's average inflation projection for FY 2026/27"},
+    {"label": "Actual, Q1", "head": "[[6.22%]]", "body": "Average CPI inflation, first three months (food 8.04% at mid-Oct)"}
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Money with nowhere to go",
+   "value": "NPR 1,350.8",
+   "accent": "billion",
+   "body": "of excess liquidity absorbed by NRB as of 27 Nov 2026, through deposit auctions, the standing deposit facility and NRB bonds.",
+   "source": "NRB Q1 review, 30 Nov 2026"
+  },
+  {
+   "type": "compare",
+   "kicker": "Deposits vs loans (y/y, mid-Oct)",
+   "title": "Credit growth is lagging",
+   "cards": [
+    {"label": "Deposits", "head": "13.7%", "body": "Growth in bank deposits"},
+    {"label": "Private credit", "head": "[[8.3%]]", "body": "Against NRB's ~11% projection; lending rate 6.31%"}
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "What is new for banks",
+   "title": "Measures listed in the review",
+   "items": [
+    {"t": "45-day holding", "d": "Minimum holding period for BFIs' investments in listed shares and debentures"},
+    {"t": "Share-backed loans", "d": "Loan pricing linked to the lending institution's strength"},
+    {"t": "Base rate", "d": "Calculation method revised"},
+    {"t": "Flood relief", "d": "Instalment deferral for affected borrowers extended to end-Poush 2083 (mid-Jan 2027)"}
+   ]
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "The next review is the one to watch",
+   "body": "NRB says it will revisit policy if inflation does not ease or liquidity is not used. With inflation above plan and NPR 1.35 trillion idle, banks should plan for tighter settings, not more cuts."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {"name": "Nepal Rastra Bank: Monetary Policy 2083/84, First Quarterly Review", "date": "30 Nov 2026"},
+    {"name": "RSS via Nepal Japan", "date": "1 Dec 2026"},
+    {"name": "Artha Sarokar", "date": "1 Dec 2026"}
+   ],
+   "note": "Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "ब्याजदर यथावत, तर [[पुनरावलोकनको संकेत]]",
+   "sub": "मौद्रिक नीतिको पहिलो त्रैमासिक समीक्षा · मंसिर १४, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले, चालु आर्थिक वर्षको मौद्रिक नीतिको पहिलो त्रैमासिक समीक्षा सार्वजनिक गरेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "के यथावत रह्यो",
+   "title": "मुख्य दरमा कुनै परिवर्तन छैन",
+   "items": [
+    {"t": "नीतिगत दर", "d": "[[४.२५ प्रतिशत]], करिडोर २.७५ देखि ५.७५ प्रतिशत"},
+    {"t": "अनिवार्य नगद अनुपात", "d": "४ प्रतिशत"},
+    {"t": "वैधानिक तरलता अनुपात", "d": "वाणिज्य बैंक १२, विकास बैंक र वित्त कम्पनी १० प्रतिशत"}
+   ],
+   "say": "नीतिगत दर, सवा चार प्रतिशतमै यथावत छ। अनिवार्य नगद अनुपात र वैधानिक तरलता अनुपातमा पनि, कुनै परिवर्तन गरिएको छैन।"
+  },
+  {
+   "type": "compare",
+   "kicker": "मुख्य चिन्ता",
+   "title": "मूल्यवृद्धि अनुमानभन्दा माथि",
+   "cards": [
+    {"label": "अनुमान", "head": "करिब ५.५%", "body": "चालु आर्थिक वर्षको औसत मुद्रास्फीति"},
+    {"label": "पहिलो तीन महिना", "head": "[[६.२२%]]", "body": "औसत उपभोक्ता मुद्रास्फीति"}
+   ],
+   "say": "पहिलो तीन महिनाको औसत मुद्रास्फीति, छ दशमलव दुई दुई प्रतिशत पुगेको छ। राष्ट्र बैंकको अनुमान, करिब साढे पाँच प्रतिशत थियो।"
+  },
+  {
+   "type": "stat",
+   "kicker": "उपयोग नभएको रकम",
+   "value": "रु. १३ खर्ब",
+   "accent": "५० अर्ब",
+   "body": "बराबरको अधिक तरलता राष्ट्र बैंकले प्रशोचन गरेको छ (मंसिर ११, २०८३ सम्म)।",
+   "source": "राष्ट्र बैंक, मंसिर १४, २०८३",
+   "say": "बैंकमा थुप्रिएको, करिब तेह्र खर्ब पचास अर्ब रुपैयाँ बराबरको अधिक तरलता, राष्ट्र बैंकले प्रशोचन गरेको छ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "निक्षेप र कर्जा (वार्षिक वृद्धि)",
+   "title": "कर्जा प्रवाह सुस्त",
+   "cards": [
+    {"label": "निक्षेप", "head": "१३.७%", "body": "बैंक निक्षेपको वृद्धि"},
+    {"label": "निजी क्षेत्र कर्जा", "head": "[[८.३%]]", "body": "अनुमान करिब ११ प्रतिशत थियो"}
+   ],
+   "say": "निक्षेप, तेह्र दशमलव सात प्रतिशतले बढ्दा, निजी क्षेत्रतर्फको कर्जा, आठ दशमलव तीन प्रतिशतले मात्र बढेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "बैंकका लागि नयाँ",
+   "title": "समीक्षामा उल्लेखित व्यवस्था",
+   "items": [
+    {"t": "४५ दिन", "d": "सूचीकृत सेयर र डिबेन्चरमा लगानी न्यूनतम ४५ दिन राख्नुपर्ने"},
+    {"t": "सेयर धितो कर्जा", "d": "संस्थाको सबलताका आधारमा कर्जाको मूल्य निर्धारण"},
+    {"t": "बाढी राहत", "d": "प्रभावित ऋणीको किस्ता पुस मसान्तसम्म सार्न सकिने"}
+   ],
+   "say": "बैंकले सूचीकृत सेयर र डिबेन्चरमा गरेको लगानी, कम्तीमा पैँतालीस दिन राख्नुपर्ने व्यवस्था गरिएको छ। बाढी प्रभावित ऋणीले, पुस मसान्तसम्म किस्ता सार्न पाउनेछन्।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "अर्को समीक्षामा ध्यान दिनुहोस्",
+   "body": "मूल्यवृद्धि नघटे वा तरलता उपयोग नभए नीति पुनरावलोकन गर्ने राष्ट्र बैंकको भनाइ छ। बैंकहरूले थप कटौती होइन, कडाइको तयारी गर्नुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, मूल्यवृद्धि नघटे नीति पुनरावलोकन गर्ने, राष्ट्र बैंकको संकेत महत्त्वपूर्ण छ। बैंकहरूले, थप कटौती होइन, कडाइको तयारी गर्नुपर्छ। धन्यवाद।"
+  }
+ ]
+}
