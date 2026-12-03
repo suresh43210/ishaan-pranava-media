@@ -1,0 +1,237 @@
+{
+ "series": {
+  "ig": "MoF 25-point package · Banking tasks · 3 Dec 2026",
+  "tt": "२५ बुँदे सुधार प्याकेज · मंसिर १७, २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "The 25-point package is an [[NRB to-do list]] with a clock",
+   "sub": "Ministry of Finance reform package · announced 30 Nov 2026"
+  },
+  {
+   "type": "timeline",
+   "kicker": "Deadlines for banking measures",
+   "title": "Counted from 30 Nov 2026",
+   "steps": [
+    {
+     "date": "30 days",
+     "text": "MSME revival loan, restructuring, current-account rule",
+     "done": false
+    },
+    {
+     "date": "45 days",
+     "text": "NRB procedure to separate [[wilful]] from genuine defaulters",
+     "done": false
+    },
+    {
+     "date": "60 days",
+     "text": "Rules for first-home loans: up to 80%, up to 40 years",
+     "done": false
+    },
+    {
+     "date": "90 days",
+     "text": "Framework for an online bill-discounting platform",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "First-home loans",
+   "title": "80% is not new; 40 years is",
+   "cards": [
+    {
+     "label": "Already in force",
+     "head": "80% LTV",
+     "body": "For first homes since Monetary Policy 2025/26 (Jul 2025); 70% for others; cap NPR 3 crore"
+    },
+    {
+     "label": "Package adds",
+     "head": "[[40 years]]",
+     "body": "Tenure up to 40 years, based on repayment capacity. Banks generally offer 15–25 years today"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "Illustration: NPR 50 lakh at 8%",
+   "title": "Lower instalment, double the interest",
+   "cards": [
+    {
+     "label": "20 years",
+     "head": "NPR 41,822",
+     "body": "Monthly instalment · total interest about NPR 50 lakh"
+    },
+    {
+     "label": "40 years",
+     "head": "[[NPR 34,766]]",
+     "body": "Instalment 17% lower · total interest about NPR 1.17 crore"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "For credit teams",
+   "title": "Other measures banks must deliver",
+   "items": [
+    {
+     "t": "MSME revival loan",
+     "d": "One-time; pricing capped at [[base rate + 1 pp]]"
+    },
+    {
+     "t": "Restructuring",
+     "d": "For viable firms under cash-flow stress, plus extra working capital for raw materials and inventory"
+    },
+    {
+     "t": "Current account",
+     "d": "Borrowers above NPR 10 crore to collect income only through a current account at the lender"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Also on the list",
+   "title": "Credit culture and payments",
+   "items": [
+    {
+     "t": "Wilful defaulters",
+     "d": "Separate category for those who can pay but do not"
+    },
+    {
+     "t": "Bill discounting",
+     "d": "Verified sales invoices converted to cash through banks"
+    },
+    {
+     "t": "Remittance",
+     "d": "Incentive for formal-channel senders; no deadline given"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Watch the fine print, not the headline",
+   "body": "A 40-year loan funded by short-term deposits adds liquidity and rate risk. The wilful-defaulter test will shape credit culture more than any home-loan rule. Its definition must be objective and appealable."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Ministry of Finance package, full text via Himal Press",
+     "date": "30 Nov 2026"
+    },
+    {
+     "name": "Kantipur (Yagya Banjade); Review Nepal (Goma Pokhrel)",
+     "date": "30 Nov / 1 Dec 2026"
+    },
+    {
+     "name": "Kantipur on Monetary Policy 2025/26; Arthikpati",
+     "date": "11 Jul 2025 / 1 Dec 2026"
+    }
+   ],
+   "note": "Instalments are my illustration. Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "२५ बुँदे प्याकेज: [[बैंकका लागि समयसीमा]]",
+   "sub": "अर्थ मन्त्रालयको आर्थिक सुधार प्याकेज · मंसिर १४, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। अर्थ मन्त्रालयको पच्चीस बुँदे सुधार प्याकेजका धेरै काम, राष्ट्र बैंक र बैंकहरूले तोकिएको समयभित्र गर्नुपर्नेछ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "बैंकिङसँग जोडिएका समयसीमा",
+   "title": "मंसिर १४ देखि",
+   "steps": [
+    {
+     "date": "३० दिन",
+     "text": "पुनरुत्थान कर्जा, चल्ती खाता",
+     "done": false
+    },
+    {
+     "date": "४५ दिन",
+     "text": "[[जानीजानी]] ऋण नतिर्ने ऋणी",
+     "done": false
+    },
+    {
+     "date": "६० दिन",
+     "text": "४० वर्षे आवास कर्जा",
+     "done": false
+    },
+    {
+     "date": "९० दिन",
+     "text": "बिल डिस्काउन्टिङ",
+     "done": false
+    }
+   ],
+   "say": "पैँतालीस दिनभित्र, जानीजानी ऋण नतिर्ने ऋणी छुट्याउने कार्यविधि आउनेछ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "पहिलो घरका लागि कर्जा",
+   "title": "८० प्रतिशत पुरानै, ४० वर्ष नयाँ",
+   "cards": [
+    {
+     "label": "पहिलेदेखि लागू",
+     "head": "८० प्रतिशत",
+     "body": "मौद्रिक नीति २०८२/८३ देखि पहिलो घरका लागि; अरूका लागि ७० प्रतिशत"
+    },
+    {
+     "label": "प्याकेजमा थप",
+     "head": "[[४० वर्ष]]",
+     "body": "तिर्ने क्षमताका आधारमा ४० वर्षसम्मको कर्जा"
+    }
+   ],
+   "say": "पहिलो घरका लागि अस्सी प्रतिशत कर्जा, पहिलेदेखि नै लागू छ। नयाँ कुरा, चालीस वर्षसम्मको अवधि हो।"
+  },
+  {
+   "type": "compare",
+   "kicker": "उदाहरण: रु. ५० लाख, ८ प्रतिशत ब्याज",
+   "title": "किस्ता घट्छ, कुल ब्याज दोब्बर",
+   "cards": [
+    {
+     "label": "२० वर्ष",
+     "head": "रु. ४१,८२२",
+     "body": "मासिक किस्ता · कुल ब्याज करिब ५० लाख"
+    },
+    {
+     "label": "४० वर्ष",
+     "head": "[[रु. ३४,७६६]]",
+     "body": "मासिक किस्ता · कुल ब्याज करिब १ करोड १७ लाख"
+    }
+   ],
+   "say": "पचास लाखको कर्जामा, चालीस वर्ष अवधि हुँदा, किस्ता करिब सात हजार घट्छ, तर कुल ब्याज दोब्बरभन्दा बढी हुन्छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "ऋण प्रवाहका नयाँ व्यवस्था",
+   "title": "बैंकले के गर्नुपर्छ",
+   "items": [
+    {
+     "t": "पुनरुत्थान कर्जा",
+     "d": "आधार दरमा [[बढीमा १ प्रतिशत]] बिन्दु मात्र थप"
+    },
+    {
+     "t": "चल्ती खाता",
+     "d": "रु. १० करोडभन्दा बढी ऋण लिनेको आम्दानी ऋण दिने संस्थाकै खाताबाट"
+    },
+    {
+     "t": "बिल डिस्काउन्टिङ",
+     "d": "प्रमाणित बिक्री बिल बैंकमार्फत नगदमा"
+    }
+   ],
+   "say": "दस करोडभन्दा बढी ऋण लिनेले, आम्दानी ऋण दिने संस्थाकै चल्ती खातामा जम्मा गर्नुपर्नेछ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "शीर्षक होइन, विवरण हेर्नुहोस्",
+   "body": "छोटो अवधिको निक्षेपबाट ४० वर्षे कर्जा दिँदा तरलता र ब्याजदरको जोखिम बढ्छ। जानीजानी ऋण नतिर्नेको परिभाषा स्पष्ट र निष्पक्ष हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, चालीस वर्षे कर्जाले बैंकको जोखिम बढाउँछ। जानीजानी ऋण नतिर्नेको परिभाषा, स्पष्ट हुनुपर्छ। धन्यवाद।"
+  }
+ ]
+}
