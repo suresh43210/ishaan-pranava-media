@@ -1,0 +1,212 @@
+{
+ "series": {
+  "ig": "NRB real estate report · Q1 2026/27",
+  "tt": "घरजग्गा कारोबार · पहिलो त्रैमास २०८३/८४"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "Property deals [[+53%]]. Bank lending to property [[+7%]].",
+   "sub": "NRB report on real estate trends · Q1 FY 2026/27 (mid-Jul to mid-Oct 2026)"
+  },
+  {
+   "type": "stat",
+   "kicker": "Transaction value, first quarter",
+   "value": "NPR 163.09",
+   "accent": "billion",
+   "body": "Up 53.48% from NPR 106.26 billion a year earlier. The number of transactions rose 38.37%, after a 16.52% fall last year.",
+   "source": "NRB Economic Research Dept, via Republica, Karobar, 3 Dec 2026"
+  },
+  {
+   "type": "compare",
+   "kicker": "The gap bankers should read",
+   "title": "Deals surged, credit did not",
+   "cards": [
+    {
+     "label": "Transaction value",
+     "head": "[[+53.48%]]",
+     "body": "Q1 2026/27, year on year"
+    },
+    {
+     "label": "Bank lending to real estate",
+     "head": "+7.23%",
+     "body": "Incl. home loans; +7.62% a year earlier"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Where the deals rose most",
+   "title": "Outside the Valley",
+   "items": [
+    {
+     "t": "Pokhara",
+     "d": "Deals up about [[139%]], value up 119.43%"
+    },
+    {
+     "t": "Bharatpur",
+     "d": "Deals up 84.24%"
+    },
+    {
+     "t": "Kathmandu",
+     "d": "Deals up 16.53%; Biratnagar value down 1%"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "The state's share",
+   "title": "Revenue rose faster than deals",
+   "items": [
+    {
+     "t": "Property revenue",
+     "d": "Up 69.49%"
+    },
+    {
+     "t": "Capital gains tax",
+     "d": "Up [[109.46%]]"
+    },
+    {
+     "t": "Land area traded",
+     "d": "Up 24.18%"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "For credit and risk teams",
+   "title": "Questions worth asking",
+   "items": [
+    "If not new bank credit, what is funding these deals?",
+    "Are collateral values keeping pace with transaction prices?",
+    "How will 40-year first-home loans, now proposed, change the mix?"
+   ],
+   "note": "The report does not break down how purchases were funded."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "A recovery in deals is not yet a [[credit cycle]]",
+   "body": "Low rates helped, but lending grew slower than last year. Banks should track source of funds and valuations before property credit picks up."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "NRB Economic Research Dept, real estate trends report (as reported)",
+     "date": "3 Dec 2026"
+    },
+    {
+     "name": "Republica; Karobar Daily; Banking Khabar",
+     "date": "3 Dec 2026"
+    },
+    {
+     "name": "The Kathmandu Post (Seema Tamang)",
+     "date": "4 Dec 2026"
+    }
+   ],
+   "note": "Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "घरजग्गा कारोबार [[५३% बढ्यो]], बैंक कर्जा ७% मात्र",
+   "sub": "राष्ट्र बैंकको प्रतिवेदन · पहिलो त्रैमास २०८३/८४",
+   "say": "नमस्कार, म इशान प्रणव। घरजग्गा कारोबार ह्वात्तै बढेको छ, तर बैंक कर्जा त्यति बढेको छैन।"
+  },
+  {
+   "type": "stat",
+   "kicker": "साउनदेखि असोजसम्मको कारोबार",
+   "value": "रु. १ खर्ब ६३",
+   "accent": "अर्ब",
+   "body": "गत वर्षको रु. १ खर्ब ६ अर्ब २६ करोडभन्दा ५३.४८ प्रतिशत बढी। कारोबार संख्या ३८.३७ प्रतिशतले बढ्यो।",
+   "source": "नेपाल राष्ट्र बैंक, मंसिर १७, २०८३ (समाचारमार्फत)",
+   "say": "राष्ट्र बैंकका अनुसार, साउनदेखि असोजसम्म, एक खर्ब त्रिसट्ठी अर्ब रुपैयाँको घरजग्गा कारोबार भयो, जुन गत वर्षभन्दा त्रिपन्न प्रतिशत बढी हो।"
+  },
+  {
+   "type": "compare",
+   "kicker": "बैंकरले बुझ्नुपर्ने अन्तर",
+   "title": "कारोबार उकालो, कर्जा सुस्त",
+   "cards": [
+    {
+     "label": "कारोबार रकम",
+     "head": "[[+५३.४८%]]",
+     "body": "गत वर्षको सोही अवधिको तुलनामा"
+    },
+    {
+     "label": "घरजग्गा क्षेत्रमा बैंक कर्जा",
+     "head": "+७.२३%",
+     "body": "आवास कर्जासमेत; गत वर्ष ७.६२%"
+    }
+   ],
+   "say": "तर, घरजग्गा क्षेत्रमा बैंक कर्जा, सात प्रतिशतले मात्र बढेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "महानगरमा कारोबार संख्या",
+   "title": "उपत्यकाबाहिर बढी चहलपहल",
+   "items": [
+    {
+     "t": "पोखरा",
+     "d": "करिब [[१३९%]] वृद्धि"
+    },
+    {
+     "t": "भरतपुर",
+     "d": "८४.२४% वृद्धि"
+    },
+    {
+     "t": "काठमाडौं",
+     "d": "१६.५३% वृद्धि"
+    }
+   ],
+   "say": "पोखरामा कारोबार करिब एक सय उनन्चालीस प्रतिशत, भरतपुरमा चौरासी प्रतिशत, र काठमाडौंमा सोह्र प्रतिशतले बढेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "सरकारी राजस्व",
+   "title": "राजस्व कारोबारभन्दा छिटो बढ्यो",
+   "items": [
+    {
+     "t": "घरजग्गा राजस्व",
+     "d": "६९.४९% वृद्धि"
+    },
+    {
+     "t": "पुँजीगत लाभकर",
+     "d": "[[१०९.४६%]] वृद्धि"
+    }
+   ],
+   "say": "पुँजीगत लाभकर भने, दोब्बरभन्दा बढीले बढेको छ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "कारोबार बढ्दैमा [[कर्जा चक्र]] फर्किएको होइन",
+   "body": "कारोबारमा पैसा कहाँबाट आयो, प्रतिवेदनले खुलाएको छैन। बैंकले रकमको स्रोत र धितो मूल्याङ्कनमा ध्यान दिनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, कारोबार बढ्दैमा कर्जाको चक्र फर्किएको होइन। बैंकले रकमको स्रोत, र धितो मूल्याङ्कनमा ध्यान दिनुपर्छ। धन्यवाद।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक जानकारी मात्र",
+   "items": [
+    {
+     "name": "नेपाल राष्ट्र बैंक, आर्थिक अनुसन्धान विभाग (समाचारमार्फत)",
+     "date": "मंसिर १७, २०८३"
+    },
+    {
+     "name": "कारोबार दैनिक, बैंकिङ खबर, रिपब्लिका",
+     "date": "मंसिर १७, २०८३"
+    },
+    {
+     "name": "द काठमान्डु पोस्ट",
+     "date": "मंसिर १८, २०८३"
+    }
+   ],
+   "note": "विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।",
+   "say": "स्रोत, नेपाल राष्ट्र बैंकको प्रतिवेदन, र प्रमुख समाचार माध्यम।"
+  }
+ ]
+}
