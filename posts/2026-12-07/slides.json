@@ -1,0 +1,49 @@
+{
+ "series": {"ig": "NRB bonds · Liquidity · Dec 2026", "tt": "राष्ट्र बैंक ऋणपत्र · तरलता"},
+ "ig": [
+  {"type":"cover","title":"NRB offers [[NPR 100 billion]] in one-year bonds in five days","sub":"3, 4 and 7 December 2026 · what it says about bank liquidity"},
+  {"type":"timeline","kicker":"Three auctions, one tool","title":"NRB Bond 2084 series","steps":[
+    {"date":"3 Dec","text":"Series 'Jha' · NPR 40 billion · 1 year","done":true},
+    {"date":"4 Dec","text":"Series 'Nya' · NPR 30 billion · 1 year","done":true},
+    {"date":"7 Dec","text":"Series 'Ta' · NPR 30 billion · matures Mangsir 21, 2084","done":true}]},
+  {"type":"bullets","kicker":"How today's issue works","title":"The terms","items":[
+    {"t":"Who can bid","d":"Only class A, B and C banks and financial institutions"},
+    {"t":"Price","d":"Rate set by bids; one [[cut-off rate]] for all; interest twice a year"},
+    {"t":"Bid size","d":"Min NPR 10 crore, in steps of 10 crore"}]},
+  {"type":"compare","kicker":"Regulatory treatment","title":"Locked, but not dead money","cards":[
+    {"label":"Counts toward","head":"[[SLR · NLA]]","body":"Statutory liquidity and net liquid assets; usable as collateral"},
+    {"label":"Does not count toward","head":"CRR","body":"No early redemption; 2.5% penalty if funds fall short"}]},
+  {"type":"stat","kicker":"Why NRB is doing this","value":"8.3%","accent":"credit growth","body":"Private credit grew 8.3% vs deposits 13.7% (year on year), per NRB's first quarterly review, 30 Nov 2026. Money is piling up faster than it is lent.","source":"NRB Q1 review via RSS / Nepal Japan, 1 Dec 2026"},
+  {"type":"questions","kicker":"For treasury and ALM teams","title":"Questions worth asking","items":["Lock funds for a year, or keep them for credit that may come?","What cut-off rate would make a one-year bond beat lending?","If credit picks up, how do you fund it with bonds locked?"],"note":"Cut-off rates for these auctions were not public when this was written."},
+  {"type":"view","label":"My view","title":"Bonds manage the surplus, they do not [[cure]] it","body":"One-year paper suggests NRB expects excess liquidity to last. The real fix is credit demand. Watch the cut-off rates: they will show how much banks value a safe year."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"Nepal Rastra Bank, bond notices (nrb.org.np)","date":"4 and 7 Dec 2026"},
+    {"name":"Karobar Daily; Ratopati; Onlinekhabar","date":"3, 4 and 7 Dec 2026"},
+    {"name":"NRB Q1 monetary policy review via RSS / Nepal Japan","date":"1 Dec 2026"}],
+   "note":"Views are personal. Not investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"पाँच दिनमा [[रु. १ खर्ब]]को ऋणपत्र","sub":"राष्ट्र बैंकले बैंकको अधिक तरलता एक वर्षका लागि खिच्दै","say":"नमस्कार, म इशान प्रणव। राष्ट्र बैंकले पाँच दिनमा, एक खर्ब रुपैयाँ बराबरको एकवर्षे ऋणपत्र बिक्रीमा राखेको छ।"},
+  {"type":"timeline","kicker":"नेपाल राष्ट्र बैंक ऋणपत्र २०८४","title":"तीन बोलकबोल","steps":[
+    {"date":"मंसिर १७","text":"श्रृंखला 'झ' · रु. ४० अर्ब","done":true},
+    {"date":"मंसिर १८","text":"श्रृंखला 'ञ' · रु. ३० अर्ब","done":true},
+    {"date":"मंसिर २१","text":"श्रृंखला 'ट' · रु. ३० अर्ब","done":true}],
+   "say":"मंसिर सत्र गते चालीस अर्ब, अठार गते तीस अर्ब, र आज एक्काइस गते, थप तीस अर्ब रुपैयाँको ऋणपत्र जारी गरिएको हो।"},
+  {"type":"bullets","kicker":"आजको ऋणपत्रका सर्त","title":"कसले, कसरी किन्ने","items":[
+    {"t":"खरिदकर्ता","d":"क, ख र ग वर्गका बैंक तथा वित्तीय संस्था मात्र"},
+    {"t":"ब्याजदर","d":"बोलकबोलबाट एउटै [[कट अफ दर]]; ब्याज वर्षमा दुई पटक"},
+    {"t":"अवधि","d":"एक वर्ष; समयअगावै फिर्ता नहुने"}],
+   "say":"यो ऋणपत्र बैंक तथा वित्तीय संस्थाले मात्र किन्न पाउँछन्। ब्याजदर बोलकबोलबाट तय हुन्छ, र एक वर्षअघि रकम फिर्ता लिन पाइँदैन।"},
+  {"type":"compare","kicker":"नियामकीय गणना","title":"पैसा थुनिन्छ, तर काम लाग्छ","cards":[
+    {"label":"गणना हुने","head":"[[वैधानिक तरलता]]","body":"खुद तरल सम्पत्तिमा पनि; धितो राख्न मिल्ने"},
+    {"label":"गणना नहुने","head":"अनिवार्य नगद मौज्दात","body":"रकम नपुगे २.५% जरिवाना"}],
+   "say":"यसलाई वैधानिक तरलता अनुपातमा गणना गर्न मिल्छ, तर अनिवार्य नगद मौज्दातमा गणना हुँदैन।"},
+  {"type":"stat","kicker":"किन यस्तो भयो","value":"८.३%","accent":"कर्जा वृद्धि","body":"निक्षेप १३.७% बढ्दा निजी क्षेत्र कर्जा ८.३% मात्र बढ्यो। बचत आउँछ, कर्जा जाँदैन।","source":"राष्ट्र बैंक, मौद्रिक नीतिको त्रैमासिक समीक्षा, मंसिर १४, २०८३","say":"किनकि, निक्षेप तेह्र दशमलव सात प्रतिशतले बढ्दा, निजी क्षेत्रतर्फको कर्जा आठ दशमलव तीन प्रतिशतले मात्र बढेको छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"ऋणपत्रले तरलता [[व्यवस्थापन]] गर्छ, समाधान गर्दैन","body":"एकवर्षे ऋणपत्रले अधिक तरलता लामो समय रहने संकेत दिन्छ। वास्तविक समाधान कर्जाको माग बढ्नु हो।","say":"मेरो दृष्टिकोणमा, ऋणपत्रले अधिक तरलता व्यवस्थापन गर्छ, तर समाधान गर्दैन। वास्तविक समाधान भनेको, कर्जाको माग बढ्नु हो। धन्यवाद।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"नेपाल राष्ट्र बैंक, ऋणपत्र सूचना","date":"मंसिर १८ र २१, २०८३"},
+    {"name":"कारोबार दैनिक, रातोपाटी, अनलाइनखबर","date":"मंसिर १७–२१, २०८३"},
+    {"name":"राष्ट्र बैंक त्रैमासिक समीक्षा (रासस मार्फत)","date":"मंसिर १५, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"स्रोत, नेपाल राष्ट्र बैंकका सूचना, र प्रमुख समाचार माध्यम।"}
+ ]
+}
