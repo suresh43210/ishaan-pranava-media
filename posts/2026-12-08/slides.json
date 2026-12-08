@@ -1,0 +1,50 @@
+{
+ "series": {"ig": "Nepal–India QR · Dec 2026", "tt": "भारतमा क्युआर भुक्तानी"},
+ "ig": [
+  {"type":"cover","title":"Nepalis may soon [[scan and pay in India]], but only through bank apps","sub":"Phase two of Nepal–India QR payments · what bankers should prepare for"},
+  {"type":"timeline","kicker":"How we got here","title":"A one-way street, so far","steps":[
+    {"date":"Mar 2024","text":"Indians start paying by QR in Nepal","done":true},
+    {"date":"24–25 Nov 2026","text":"Fonepay and NPCI talks after PM's India visit","done":true},
+    {"date":"2 Dec 2026","text":"FM Khanal: testing done, fee issue settled","done":true},
+    {"date":"Next few weeks","text":"Nepalis paying in India (no date yet)","done":false}]},
+  {"type":"compare","kicker":"Who can offer it","title":"Banks in, wallets out","cards":[
+    {"label":"Eligible","head":"[[Bank apps]]","body":"Commercial banks and certain authorised development banks"},
+    {"label":"Not eligible","head":"Wallets","body":"eSewa, Khalti and others, due to foreign exchange rules"}]},
+  {"type":"stat","kicker":"The limit is not set yet","value":"INR 1 lakh","accent":"a month","body":"NRB's April 2024 draft proposed this cap for QR payments in India. NRB has not yet fixed the final limit.","source":"The Kathmandu Post (Sajana Baral), 3 Dec 2026"},
+  {"type":"bullets","kicker":"Still not announced","title":"What customers will ask","items":[
+    {"t":"Limits","d":"Per payment and per month"},
+    {"t":"Cost","d":"Exchange rate and any service fee"},
+    {"t":"Disputes","d":"Who refunds a failed or wrong payment, and how fast"}]},
+  {"type":"questions","kicker":"For bank teams","title":"Get ready before launch","items":["Is your app certified, and are KYC records complete?","Can branch and call-centre staff answer limit and fee questions?","How will cross-border disputes be logged and tracked?"],"note":"Based on news reports; NRB has not issued the final rules."},
+  {"type":"view","label":"My view","title":"Publish the [[limits and costs]] on day one","body":"Two-way QR can pull border spending into banks. But if limits, rates and refunds stay unclear, customers will keep using cash and informal channels."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"The Kathmandu Post (Sajana Baral)","date":"3 Dec 2026"},
+    {"name":"Onlinekhabar English (Shashwat Pant)","date":"24 Nov 2026"},
+    {"name":"Banking Khabar; NepaliTelecom","date":"25 Nov and 3 Dec 2026"}],
+   "note":"Views are personal. Not investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"भारतमा पनि [[क्युआर स्क्यान]] गरेर भुक्तानी","sub":"तर वालेटबाट होइन, बैंकको एपबाट मात्र","say":"नमस्कार, म इशान प्रणव। नेपालीले छिट्टै भारतमा पनि, क्युआर स्क्यान गरेर भुक्तानी गर्न सक्ने तयारी भएको छ।"},
+  {"type":"timeline","kicker":"अहिलेसम्मको यात्रा","title":"अहिलेसम्म एकतर्फी","steps":[
+    {"date":"२०८० फागुन","text":"भारतीयले नेपालमा क्युआर भुक्तानी सुरु","done":true},
+    {"date":"मंसिर ८–९","text":"फोनपे र एनपीसीआईबीच छलफल","done":true},
+    {"date":"केही हप्तामा","text":"नेपालीले भारतमा भुक्तानी (मिति तोकिएको छैन)","done":false}],
+   "say":"भारतीयले नेपालमा क्युआरबाट भुक्तानी गर्न थालेको, करिब पौने तीन वर्ष भयो। तर नेपालीले भारतमा, अझै यो सुविधा पाएका छैनन्।"},
+  {"type":"compare","kicker":"कसले दिन पाउने","title":"बैंक हो, वालेट होइन","cards":[
+    {"label":"पाउने","head":"[[बैंकको एप]]","body":"वाणिज्य बैंक र अधिकारप्राप्त केही विकास बैंक"},
+    {"label":"नपाउने","head":"डिजिटल वालेट","body":"विदेशी विनिमय नियमका कारण"}],
+   "say":"यो सुविधा बैंकको मोबाइल एपबाट मात्र पाइनेछ। विदेशी विनिमयसम्बन्धी नियमका कारण, डिजिटल वालेटबाट भने पाइने छैन।"},
+  {"type":"stat","kicker":"सीमा अझै तय भएन","value":"१ लाख","accent":"भारु मासिक","body":"२०२४ अप्रिलको राष्ट्र बैंकको मस्यौदामा प्रस्तावित सीमा। अन्तिम सीमा अझै तोकिएको छैन।","source":"द काठमान्डु पोस्ट, मंसिर १७, २०८३","say":"राष्ट्र बैंकको पुरानो मस्यौदामा, मासिक एक लाख भारतीय रुपैयाँको सीमा प्रस्ताव गरिएको थियो। तर अन्तिम सीमा, अझै तोकिएको छैन।"},
+  {"type":"bullets","kicker":"अझै सार्वजनिक नभएका कुरा","title":"ग्राहकले सोध्ने प्रश्न","items":[
+    {"t":"सीमा","d":"एक पटक र एक महिनामा कति"},
+    {"t":"लागत","d":"विनिमय दर र सेवा शुल्क"},
+    {"t":"गुनासो","d":"गलत भुक्तानीको रकम कसले, कति दिनमा फिर्ता गर्ने"}],
+   "say":"सेवा सुरु हुने मिति, सीमा, विनिमय दर, शुल्क, र गुनासो सुनुवाइको व्यवस्था, अझै सार्वजनिक भएका छैनन्।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"पहिलो दिनदेखि नै [[सीमा र लागत]] सार्वजनिक गरियोस्","body":"नियम स्पष्ट भए सीमापारको खर्च बैंकिङ प्रणालीमा आउँछ। अस्पष्ट भए मानिस नगद र अनौपचारिक बाटोमै रहन्छन्।","say":"मेरो दृष्टिकोणमा, सीमा, लागत, र रकम फिर्ताको नियम, पहिलो दिनदेखि नै स्पष्ट हुनुपर्छ। नत्र मानिसहरू, नगद र अनौपचारिक बाटोमै रहनेछन्। धन्यवाद।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"द काठमान्डु पोस्ट","date":"मंसिर १७, २०८३"},
+    {"name":"अनलाइनखबर अंग्रेजी","date":"मंसिर ८, २०८३"},
+    {"name":"बैंकिङ खबर, नेपाली टेलिकम","date":"मंसिर ९ र १७, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"स्रोत, प्रमुख समाचार माध्यम। विचार व्यक्तिगत हुन्।"}
+ ]
+}
