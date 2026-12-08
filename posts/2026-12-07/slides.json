@@ -6,7 +6,7 @@
     {"date":"3 Dec","text":"Series 'Jha' · NPR 40 billion · 1 year","done":true},
     {"date":"4 Dec","text":"Series 'Nya' · NPR 30 billion · 1 year","done":true},
     {"date":"7 Dec","text":"Series 'Ta' · NPR 30 billion · matures Mangsir 21, 2084","done":true}]},
-  {"type":"bullets","kicker":"How today's issue works","title":"The terms","items":[
+  {"type":"bullets","kicker":"How the 7 Dec issue works","title":"The terms","items":[
     {"t":"Who can bid","d":"Only class A, B and C banks and financial institutions"},
     {"t":"Price","d":"Rate set by bids; one [[cut-off rate]] for all; interest twice a year"},
     {"t":"Bid size","d":"Min NPR 10 crore, in steps of 10 crore"}]},
@@ -28,7 +28,7 @@
     {"date":"मंसिर १७","text":"श्रृंखला 'झ' · रु. ४० अर्ब","done":true},
     {"date":"मंसिर १८","text":"श्रृंखला 'ञ' · रु. ३० अर्ब","done":true},
     {"date":"मंसिर २१","text":"श्रृंखला 'ट' · रु. ३० अर्ब","done":true}],
-   "say":"मंसिर सत्र गते चालीस अर्ब, अठार गते तीस अर्ब, र आज एक्काइस गते, थप तीस अर्ब रुपैयाँको ऋणपत्र जारी गरिएको हो।"},
+   "say":"मंसिर सत्र गते चालीस अर्ब, अठार गते तीस अर्ब, र मंसिर एक्काइस गते, थप तीस अर्ब रुपैयाँको ऋणपत्र जारी गरिएको हो।"},
   {"type":"bullets","kicker":"आजको ऋणपत्रका सर्त","title":"कसले, कसरी किन्ने","items":[
     {"t":"खरिदकर्ता","d":"क, ख र ग वर्गका बैंक तथा वित्तीय संस्था मात्र"},
     {"t":"ब्याजदर","d":"बोलकबोलबाट एउटै [[कट अफ दर]]; ब्याज वर्षमा दुई पटक"},
