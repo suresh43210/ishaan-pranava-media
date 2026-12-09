@@ -1,0 +1,47 @@
+{
+ "series": {"ig": "Infrastructure finance · Dec 2026", "tt": "पूर्वाधारमा बैंक लगानी"},
+ "ig": [
+  {"type":"cover","title":"Banks say they can put [[NPR 600 billion]] into infrastructure","sub":"Nepal Infrastructure Summit 2026 · why tenor, not cash, is the real test"},
+  {"type":"stat","kicker":"The claim","value":"NPR 600","accent":"billion in 5 years","body":"About NPR 120 billion a year, said Global IME Bank CEO Surendra Raj Regmi, if policy, risk sharing and bankable projects are in place.","source":"Karobar Daily; Setopati via Hamro Patro, 9 Dec 2026"},
+  {"type":"compare","kicker":"The mismatch","title":"Long projects, short money","cards":[
+    {"label":"Projects need","head":"[[12–20 year]] loans","body":"Roads, power and other infrastructure repay slowly"},
+    {"label":"Banks hold","head":"Short-term deposits","body":"Mostly savings and fixed deposits of shorter terms"}]},
+  {"type":"bullets","kicker":"On the table","title":"What the summit is showcasing","items":[
+    {"t":"45 projects","d":"About USD 25 billion, federal, provincial, local and private"},
+    {"t":"22 federal projects","d":"10 PPP with credit enhancement, 7 regular PPP, 5 hybrid annuity"}]},
+  {"type":"bullets","kicker":"Hybrid annuity model","title":"Who carries which risk","items":[
+    {"t":"Government","d":"Political and force-majeure risk (IBN CEO Yanki Ukyab)"},
+    {"t":"Private side","d":"Market risk"},
+    {"t":"India's version","d":"Govt 40%, private 60% of cost during construction (FCAN's Nicholas Pandey)"}]},
+  {"type":"questions","kicker":"For credit teams","title":"Questions before any big ticket","items":["Does the project's cash flow, not the promoter, repay the loan?","Who pays if annuity or guarantee payments are late?","How will a 15-year loan be funded without stretching ALM limits?"],"note":"Speakers' proposals; no new NRB rule has been issued."},
+  {"type":"view","label":"My view","title":"The gap is [[long-term funding]], not liquidity","body":"Banks hold surplus cash, yet project loans need matching long money: infrastructure bonds, takeout finance and credible payment guarantees. Without them, NPR 600 billion stays a ceiling, not a pipeline."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"Karobar Daily; KTM Voice","date":"9 Dec 2026"},
+    {"name":"Setopati (via Hamro Patro); Bizmandu","date":"9 Dec 2026"},
+    {"name":"Ratopati","date":"7 Dec 2026"}],
+   "note":"Views are personal. Not investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"पूर्वाधारमा बैंकको [[६ खर्ब]] लगानी सम्भव?","sub":"समस्या पैसाको होइन, लामो अवधिको स्रोतको","say":"नमस्कार, म इशान प्रणव। बैंकहरूले आगामी पाँच वर्षमा, पूर्वाधारमा करिब छ खर्ब रुपैयाँ लगानी गर्न सक्ने दाबी गरेका छन्।"},
+  {"type":"stat","kicker":"बैंकको दाबी","value":"६ खर्ब","accent":"पाँच वर्षमा","body":"वार्षिक करिब १ खर्ब २० अर्ब। नीति, जोखिम बाँडफाँट र लगानीयोग्य आयोजना भए मात्र।","source":"कारोबार दैनिक, सेतोपाटी, मंसिर २३, २०८३","say":"ग्लोबल आइएमई बैंकका प्रमुख कार्यकारी अधिकृत सुरेन्द्रराज रेग्मीका अनुसार, यो वार्षिक करिब एक खर्ब बीस अर्ब रुपैयाँ हो। तर नीति, जोखिमको बाँडफाँट, र लगानीयोग्य आयोजना चाहिन्छ।"},
+  {"type":"compare","kicker":"मुख्य समस्या","title":"लामो आयोजना, छोटो निक्षेप","cards":[
+    {"label":"आयोजनालाई चाहिने","head":"[[१२–२० वर्षे]] कर्जा","body":"सडक, बिजुलीजस्ता आयोजनाले बिस्तारै तिर्छन्"},
+    {"label":"बैंकसँग रहेको","head":"छोटो अवधिको निक्षेप","body":"बचत र छोटो अवधिको मुद्दती निक्षेप"}],
+   "say":"पूर्वाधार आयोजनालाई, बाह्रदेखि बीस वर्षसम्मको कर्जा चाहिन्छ। तर बैंकसँग रहेको निक्षेप, प्रायः छोटो अवधिको हुन्छ।"},
+  {"type":"bullets","kicker":"सम्मेलनमा प्रस्तुत","title":"कति आयोजना, कति लगानी","items":[
+    {"t":"४५ आयोजना","d":"करिब २५ अर्ब अमेरिकी डलर बराबर"},
+    {"t":"संघीय २२ आयोजना","d":"१० ऋण सुरक्षासहितको साझेदारी, ७ साझेदारी, ५ मिश्रित वार्षिकी"}],
+   "say":"मंसिर तेइसदेखि सुरु भएको नेपाल पूर्वाधार सम्मेलनमा, करिब पच्चीस अर्ब अमेरिकी डलर बराबरका, पैँतालीस आयोजना प्रस्तुत गरिँदैछन्।"},
+  {"type":"bullets","kicker":"मिश्रित वार्षिकी मोडल","title":"कसले कुन जोखिम बोक्ने","items":[
+    {"t":"सरकार","d":"राजनीतिक र अप्रत्याशित जोखिम"},
+    {"t":"निजी क्षेत्र","d":"बजार जोखिम"},
+    {"t":"भारतको अभ्यास","d":"निर्माणमा सरकार ४० र निजी ६० प्रतिशत"}],
+   "say":"मिश्रित वार्षिकी मोडलमा, सरकारले राजनीतिक र अप्रत्याशित जोखिम, र निजी क्षेत्रले बजार जोखिम बोक्ने प्रस्ताव छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"कमी [[लामो अवधिको स्रोत]]को हो","body":"बैंकमा पैसा थुप्रिएको छ, तर लामो कर्जाका लागि पूर्वाधार ऋणपत्र र भरपर्दो भुक्तानी ग्यारेन्टी चाहिन्छ।","say":"मेरो दृष्टिकोणमा, कमी पैसाको होइन, लामो अवधिको स्रोतको हो। पूर्वाधार ऋणपत्र र भरपर्दो भुक्तानी ग्यारेन्टीबिना, छ खर्ब केवल सम्भावना मात्र रहन्छ। धन्यवाद।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"कारोबार दैनिक, केटीएम भ्वाइस","date":"मंसिर २३, २०८३"},
+    {"name":"सेतोपाटी, बिजमाण्डु","date":"मंसिर २३, २०८३"},
+    {"name":"रातोपाटी","date":"मंसिर २१, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"स्रोत, प्रमुख समाचार माध्यम। विचार व्यक्तिगत हुन्।"}
+ ]
+}
