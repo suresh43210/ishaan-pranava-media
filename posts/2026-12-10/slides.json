@@ -1,0 +1,46 @@
+{
+ "series": {"ig": "BAFIA ordinance · Dec 2026", "tt": "बैंक ऐन संशोधन अध्यादेश"},
+ "ig": [
+  {"type":"cover","title":"No more loans to your [[own people]]: BAFIA amended by ordinance","sub":"Issued 9 Dec 2026 · what changes for credit, compliance and recovery teams"},
+  {"type":"stat","kicker":"Significant ownership","value":"1%","accent":"down from 2%","body":"A shareholder with 1% or more of a bank's paid-up capital now counts as a significant owner, and is brought into the related-person net.","source":"Kantipur; Bizness News, 10 Dec 2026"},
+  {"type":"bullets","kicker":"Who is a related person","title":"A much wider net","items":[
+    {"t":"Insiders and family","d":"Founders, directors, officers and their families"},
+    {"t":"Their companies","d":"Firms they own 10%+ of, and firms those own 10%+ of"},
+    {"t":"Influencers","d":"Those who can appoint or remove directors, or guaranteed an insider"}]},
+  {"type":"compare","kicker":"The rule","title":"Ban, with narrow exceptions","cards":[
+    {"label":"Not allowed","head":"Loans, guarantees, [[any facility]]","body":"To directors, CEO, officers and related persons, directly or indirectly"},
+    {"label":"Still allowed","head":"Fully secured cases","body":"100% cash margin, own FD, GoN or NRB bonds, NRB-specified household loans"}]},
+  {"type":"bullets","kicker":"Also in the ordinance","title":"Two recovery fixes","items":[
+    {"t":"PPP step-in","d":"Banks may temporarily run a troubled PPP project or propose a new operator"},
+    {"t":"Auctioned assets","d":"Transfer can't be blocked over the old owner's personal liabilities; local bodies get 7 days for documents"}]},
+  {"type":"questions","kicker":"For compliance teams","title":"Questions to settle early","items":["Do our systems capture 10%-on-10% ownership chains?","What happens to existing loans that now fall under the ban?","How will monthly related-party reports to NRB be built?"],"note":"Transition rules and penalties were not reported; full text not yet seen."},
+  {"type":"view","label":"My view","title":"The rule is strong; [[data]] will decide it","body":"Banning insider loans is overdue. But enforcement depends on mapping beneficial owners across group companies. NRB should issue clear reporting formats and a transition plan quickly."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"Kantipur (Bijayraj Khanal); Onlinekhabar","date":"10 Dec 2026"},
+    {"name":"Banking Khabar; Bizness News","date":"9–10 Dec 2026"},
+    {"name":"Onlinekhabar English","date":"8 Dec 2026"}],
+   "note":"Views are personal. Not investment or legal advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"आफ्नै मान्छेलाई [[बैंक कर्जा]] बन्द","sub":"अध्यादेशमार्फत बैंक तथा वित्तीय संस्था ऐन संशोधन","say":"नमस्कार, म इशान प्रणव। अब बैंकले, आफ्ना सञ्चालक र उनीहरूसँग सम्बद्ध व्यक्तिलाई कर्जा दिन पाउने छैन।"},
+  {"type":"stat","kicker":"उल्लेख्य स्वामित्व","value":"१ प्रतिशत","accent":"पहिले २ प्रतिशत","body":"बैंकको चुक्ता पुँजीमा १ प्रतिशत वा बढी सेयर हुने व्यक्ति अब उल्लेख्य सेयरधनी मानिने।","source":"कान्तिपुर, मंसिर २४, २०८३","say":"मंसिर तेइस, दुई हजार त्रियासीमा जारी अध्यादेशअनुसार, बैंकको एक प्रतिशत वा बढी सेयर हुनेलाई, उल्लेख्य स्वामित्व मानिनेछ। पहिले यो सीमा दुई प्रतिशत थियो।"},
+  {"type":"bullets","kicker":"सम्बद्ध व्यक्ति को","title":"दायरा फराकिलो","items":[
+    {"t":"संस्थापक र सञ्चालक","d":"पदाधिकारी र उनीहरूको परिवार"},
+    {"t":"उनीहरूका कम्पनी","d":"१० प्रतिशत वा बढी स्वामित्व भएका फर्म"},
+    {"t":"प्रभाव पार्ने","d":"सञ्चालक नियुक्ति वा हटाउन सक्ने, जमानी दिने"}],
+   "say":"संस्थापक, सञ्चालक, पदाधिकारी र उनीहरूको परिवार, उनीहरूको दस प्रतिशत वा बढी स्वामित्व भएका कम्पनी, र सञ्चालक नियुक्त गर्न सक्ने व्यक्ति पनि, सम्बद्ध व्यक्ति मानिनेछन्।"},
+  {"type":"compare","kicker":"नियम","title":"रोक र सीमित छुट","cards":[
+    {"label":"पाइँदैन","head":"कर्जा, [[जमानत]], सुविधा","body":"प्रत्यक्ष वा अप्रत्यक्ष रूपमा"},
+    {"label":"पाइन्छ","head":"पूर्ण सुरक्षित कर्जा","body":"शतप्रतिशत नगद मार्जिन, मुद्दती रसिद, सरकारी ऋणपत्र"}],
+   "say":"यस्ता व्यक्तिलाई कर्जा, जमानत वा अन्य सुविधा दिन रोक लगाइएको छ। तर शतप्रतिशत नगद मार्जिन, मुद्दती रसिद, वा सरकारी ऋणपत्रको धितोमा भने छुट छ।"},
+  {"type":"bullets","kicker":"अन्य व्यवस्था","title":"कर्जा असुलीमा सहजता","items":[
+    {"t":"मासिक प्रतिवेदन","d":"सम्बद्ध व्यक्तिको कर्जा जोखिम राष्ट्र बैंकमा"},
+    {"t":"लिलाम सम्पत्ति","d":"पुरानो धनीको दायित्वले हस्तान्तरण नरोकिने"}],
+   "say":"बैंकले सम्बद्ध व्यक्तिसँगको जोखिम, हरेक महिना राष्ट्र बैंकलाई बुझाउनुपर्नेछ। लिलाम गरिएको सम्पत्तिको हस्तान्तरण, पुरानो धनीको व्यक्तिगत दायित्वका कारण रोकिने छैन।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"नियम बलियो, कार्यान्वयन [[तथ्याङ्क]]मा","body":"समूह कम्पनीको वास्तविक धनी पहिचान नभए नियम कागजमै सीमित हुन्छ। राष्ट्र बैंकले छिट्टै स्पष्ट निर्देशन दिनुपर्छ।","say":"मेरो दृष्टिकोणमा, यो सुधार आवश्यक थियो। तर समूह कम्पनीका वास्तविक धनी नचिनिए, नियम कागजमै सीमित हुन्छ। धन्यवाद।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"कान्तिपुर, अनलाइनखबर","date":"मंसिर २४, २०८३"},
+    {"name":"बैंकिङ खबर, बिजनेस न्युज","date":"मंसिर २३–२४, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। कानुनी वा लगानी सल्लाह होइन।","say":"स्रोत, प्रमुख समाचार माध्यम। विचार व्यक्तिगत हुन्।"}
+ ]
+}
