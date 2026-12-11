@@ -1,0 +1,44 @@
+{
+ "series": {"ig": "NRB FX circular · Dec 2026", "tt": "विदेशी विनिमय परिपत्र संशोधन"},
+ "ig": [
+  {"type":"cover","title":"Remittance data to NRB, now [[every day]]","sub":"NRB FX circular 3/2083-84 (10 Dec 2026) · what changes for banks, remitters and IT exporters"},
+  {"type":"stat","kicker":"New reporting deadline","value":"12 noon","accent":"next working day","body":"Licensed banks and firms must upload sender-wise inward remittance details to NRB's portal daily. Earlier, only when NRB asked.","source":"NRB circular 3/2083-84, Schedule 24.3"},
+  {"type":"bullets","kicker":"What each record carries","title":"Sender, channel, receiver","items":[
+    {"t":"Actual sender","d":"Name, nationality, ID type and number, Nepal district, country, occupation, contact"},
+    {"t":"Channel","d":"Foreign partner, payout mode, purpose of remittance"},
+    {"t":"Receiver and money","d":"Receiver details, currency, foreign and NPR amount, paid, cancelled or reversed"}]},
+  {"type":"compare","kicker":"IT service exporters","title":"More room to pay abroad","cards":[
+    {"label":"Prepaid card","head":"USD 5,000 → [[10,000]]","body":"Annual limit for buying software and IT services online (as reported)"},
+    {"label":"Above USD 100,000","head":"Up to [[30%]] of export earnings","body":"Extra payments allowed against IT service export income (as reported)"}]},
+  {"type":"bullets","kicker":"Services counted","title":"What IT payments cover","items":[
+    {"t":"Core tech","d":"Software, cloud, data storage, servers, domains, hosting, cybersecurity"},
+    {"t":"Digital business","d":"Digital ads, online marketing, APIs, digital subscriptions"},
+    {"t":"Platforms and R&D","d":"International platform fees; R&D and testing linked to IT exports"}]},
+  {"type":"questions","kicker":"For remittance and compliance teams","title":"Questions to settle now","items":["Can our systems and partner feeds fill every field by noon?","Who checks data quality before upload, operations or compliance?","How are cancelled or reversed entries corrected?"],"note":"Card and 30% figures are from news reports; the circular PDF table was not fully legible."},
+  {"type":"view","label":"My view","title":"Daily data helps only if [[someone uses it]]","body":"Sender-level data each day can help NRB spot hundi-like patterns sooner. But it is a new daily load. Clear field definitions and feedback to banks will matter more than the deadline."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"NRB FX circular 3/2083-84","date":"10 Dec 2026"},
+    {"name":"Ratopati; Bizness News","date":"10 Dec 2026"},
+    {"name":"Peoples' Review","date":"11 Dec 2026"}],
+   "note":"Views are personal. Not investment or legal advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"रेमिट्यान्सको विवरण अब [[हरेक दिन]] राष्ट्र बैंकमा","sub":"विदेशी विनिमय एकीकृत परिपत्र संशोधन, मंसिर २४, २०८३","say":"नमस्कार, म इशान प्रणव। विदेशबाट आएको रेमिट्यान्सको विवरण, अब बैंकहरूले हरेक दिन राष्ट्र बैंकमा पठाउनुपर्ने भएको छ।"},
+  {"type":"stat","kicker":"नयाँ समयसीमा","value":"१२ बजे","accent":"अर्को कार्यदिन","body":"विप्रेषणको प्रेषकअनुसार विवरण राष्ट्र बैंकको रिपोर्टिङ पोर्टलमा दैनिक पठाउनुपर्ने। पहिले माग गरेका बेला मात्र।","source":"राष्ट्र बैंक परिपत्र ३/२०८३-८४","say":"मंसिर चौबीस, दुई हजार त्रियासीको परिपत्रअनुसार, अघिल्लो दिनको विवरण, अर्को कार्यदिनको दिउँसो बाह्र बजेसम्म पठाउनुपर्छ। पहिले राष्ट्र बैंकले माग गरेका बेला मात्र दिए पुग्थ्यो।"},
+  {"type":"bullets","kicker":"विवरणमा के के","title":"पठाउने, माध्यम, पाउने","items":[
+    {"t":"वास्तविक पठाउने व्यक्ति","d":"नाम, नागरिकता, परिचयपत्र नम्बर, जिल्ला, पेसा"},
+    {"t":"माध्यम र उद्देश्य","d":"विदेशी साझेदार, भुक्तानी तरिका, पठाउनुको कारण"},
+    {"t":"पाउने र रकम","d":"पाउनेको विवरण, मुद्रा, रकम, भुक्तानी वा रद्द"}],
+   "say":"हरेक कारोबारमा, वास्तविक पठाउने व्यक्तिको नाम, परिचयपत्र, पेसा, पठाउनुको उद्देश्य, पाउने व्यक्ति र रकम खुलाउनुपर्छ।"},
+  {"type":"compare","kicker":"सूचना प्रविधि सेवा निर्यातकर्ता","title":"विदेशी भुक्तानीमा सहुलियत","cards":[
+    {"label":"प्रिपेड कार्ड","head":"५ हजारबाट [[१० हजार]] डलर","body":"सफ्टवेयर र अनलाइन सेवा किन्न वार्षिक सीमा"},
+    {"label":"१ लाख डलरभन्दा माथि","head":"निर्यात आम्दानीको [[३० प्रतिशत]]","body":"सम्म थप भुक्तानी गर्न पाइने"}],
+   "say":"सूचना प्रविधि सेवा निर्यात गर्ने कम्पनीको प्रिपेड कार्ड सीमा, पाँच हजारबाट दस हजार डलर पुगेको समाचार छ। एक लाख डलरभन्दा बढी चाहिए, निर्यात आम्दानीको तीस प्रतिशतसम्म तिर्न पाइने बताइएको छ।"},
+  {"type":"questions","kicker":"बैंकका लागि","title":"अहिले नै सोच्नुपर्ने","items":["हरेक विवरण बाह्र बजेअघि भर्न प्रणाली तयार छ?","पठाउनुअघि गुणस्तर कसले जाँच्ने?","रद्द वा फिर्ता भएको कारोबार कसरी सच्याउने?"],"say":"बैंकले सोच्नुपर्ने प्रश्न, के प्रणालीले हरेक विवरण समयमै भर्न सक्छ, र पठाउनुअघि गुणस्तर कसले जाँच्छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"दैनिक तथ्यांक [[प्रयोग]] भए मात्र काम","body":"दैनिक विवरणले हुन्डी जस्ता ढाँचा छिटो पत्ता लगाउन मद्दत गर्न सक्छ। तर बैंकलाई नयाँ दैनिक भार पनि हो। स्पष्ट परिभाषा र प्रतिक्रिया आवश्यक छ।","say":"मेरो दृष्टिकोणमा, दैनिक विवरणले हुन्डी जस्ता ढाँचा छिटो पत्ता लगाउन मद्दत गर्न सक्छ। तर यसको फाइदा, राष्ट्र बैंकले तथ्यांक कति प्रयोग गर्छ, त्यसमा भर पर्छ।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक सूचना मात्र","items":[
+    {"name":"राष्ट्र बैंक परिपत्र ३/२०८३-८४","date":"मंसिर २४, २०८३"},
+    {"name":"रातोपाटी; बिजनेस न्युज","date":"मंसिर २४, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी वा कानुनी सल्लाह होइन।","say":"स्रोत, नेपाल राष्ट्र बैंकको परिपत्र र समाचार। धन्यवाद।"}
+ ]
+}
