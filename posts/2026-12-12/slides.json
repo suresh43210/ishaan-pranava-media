@@ -1,0 +1,222 @@
+{
+ "series": {
+  "ig": "Dormant deposits · BAFIA s.112",
+  "tt": "निष्क्रिय खाता · नयाँ नियम"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "Unclaimed deposits: [[20 years → 10]]",
+   "sub": "Finance ordinance 2083 replaces BAFIA section 112 · what changes for banks and depositors"
+  },
+  {
+   "type": "stat",
+   "kicker": "Scale (NRB data, as reported)",
+   "value": "~NPR 20",
+   "accent": "billion",
+   "body": "Held in accounts inactive for 10+ years. Only about NPR 70 million had reached NRB's fund under the old 20-year rule.",
+   "source": "Banking Khabar 10 Dec; Himalaya Times 11 Dec 2026"
+  },
+  {
+   "type": "timeline",
+   "kicker": "The new clock",
+   "title": "From silence to the fund",
+   "steps": [
+    {
+     "date": "Year 8",
+     "text": "No transaction or claim: bank reports the account to NRB (each Shrawan)",
+     "done": true
+    },
+    {
+     "date": "Every year",
+     "text": "Public notice in a national daily + details on the bank's website",
+     "done": true
+    },
+    {
+     "date": "+2 years",
+     "text": "Still unclaimed after the first notice: money moves to NRB's Banking Development Fund",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "Use of the fund",
+   "title": "What changed",
+   "cards": [
+    {
+     "label": "Before",
+     "head": "Banking sector only",
+     "body": "Fund used for banking development; transfer after 20 years"
+    },
+    {
+     "label": "Now",
+     "head": "Government [[can spend]]",
+     "body": "On specified works, development and public purposes"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Depositor rights",
+   "title": "The money is still yours",
+   "items": [
+    {
+     "t": "Claim any time",
+     "d": "Account holder or legal heir with valid documents"
+    },
+    {
+     "t": "Bank pays promptly",
+     "d": "NRB reimburses the bank; MoF reimburses NRB"
+    },
+    {
+     "t": "Open point",
+     "d": "Interest on reclaimed money is not clear in reports"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "For branch and operations teams",
+   "title": "Questions to settle now",
+   "items": [
+    "Are 8-year inactive lists clean, with KYC and heir details traced?",
+    "Can a migrant or heir reclaim at any branch, quickly?",
+    "Who reconciles reclaims with NRB?"
+   ],
+   "note": "Ordinance text not opened; figures from news citing NRB."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Reach the owner [[before]] the fund does",
+   "body": "Ten years is reasonable. But it works only if banks actually find owners: SMS, migrant networks, heirs. A searchable public list and a simple claim process matter more than the deadline."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Banking Khabar",
+     "date": "10 Dec 2026"
+    },
+    {
+     "name": "Himalaya Times (Lekhnath Pokharel)",
+     "date": "11 Dec 2026"
+    },
+    {
+     "name": "Himalaya Post",
+     "date": "12 Dec 2026"
+    }
+   ],
+   "note": "Views are personal. Not investment or legal advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "निष्क्रिय खाताको रकम [[१० वर्षमै]] कोषमा",
+   "sub": "अर्थसम्बन्धी अध्यादेश, २०८३ · बैंक तथा वित्तीय संस्था ऐनको दफा ११२",
+   "say": "नमस्कार, म इशान प्रणव। बैंकमा लामो समय नचलाइएको खाताको रकम, अब बीस होइन, दश वर्षमै राष्ट्र बैंकको कोषमा जाने भएको छ।"
+  },
+  {
+   "type": "stat",
+   "kicker": "राष्ट्र बैंकको तथ्याङ्क",
+   "value": "करिब रु. २०",
+   "accent": "अर्ब",
+   "body": "दश वर्षभन्दा बढी निष्क्रिय खातामा। पुरानो बीस वर्षे नियममा कोषमा पुगेको करिब सात करोड मात्र।",
+   "source": "बैंकिङ खबर, मंसिर २४, २०८३",
+   "say": "राष्ट्र बैंकको तथ्याङ्कअनुसार, दश वर्षभन्दा बढी निष्क्रिय खातामा, करिब बीस अर्ब रुपैयाँ छ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "नयाँ प्रक्रिया",
+   "title": "खाता निष्क्रियदेखि कोषसम्म",
+   "steps": [
+    {
+     "date": "आठ वर्ष",
+     "text": "कारोबार वा दाबी नभए बैंकले राष्ट्र बैंकलाई विवरण पठाउने",
+     "done": true
+    },
+    {
+     "date": "हरेक वर्ष",
+     "text": "राष्ट्रिय दैनिक र बैंकको वेबसाइटमा सूचना",
+     "done": true
+    },
+    {
+     "date": "थप दुई वर्ष",
+     "text": "दाबी नआए रकम बैंकिङ विकास कोषमा",
+     "done": false
+    }
+   ],
+   "say": "आठ वर्षसम्म कारोबार नभएको खाताको विवरण, बैंकले राष्ट्र बैंकलाई पठाउनुपर्छ। सूचनापछि दुई वर्षसम्म दाबी नआए, रकम कोषमा जान्छ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "कोषको प्रयोग",
+   "title": "के फेरियो",
+   "cards": [
+    {
+     "label": "पहिले",
+     "head": "बैंकिङ विकासमा मात्र",
+     "body": "बीस वर्षपछि मात्र कोषमा"
+    },
+    {
+     "label": "अब",
+     "head": "सरकारले [[खर्च गर्न पाउने]]",
+     "body": "विकास निर्माण र सार्वजनिक काममा"
+    }
+   ],
+   "say": "अब नेपाल सरकारले, यो कोषको रकम, विकास निर्माण र सार्वजनिक काममा खर्च गर्न पाउनेछ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "निक्षेपकर्ताको अधिकार",
+   "title": "रकममाथिको हक रहन्छ",
+   "items": [
+    {
+     "t": "जुनसुकै बेला दाबी",
+     "d": "खातावाला वा हकवालाले कानुनी प्रमाणसहित"
+    },
+    {
+     "t": "बैंकले तुरुन्त भुक्तानी",
+     "d": "राष्ट्र बैंक र अर्थ मन्त्रालयले सोधभर्ना"
+    },
+    {
+     "t": "अस्पष्ट",
+     "d": "फिर्ता रकममा ब्याज पाइने वा नपाइने"
+    }
+   ],
+   "say": "तर रकममाथिको हक समाप्त हुँदैन। खातावाला वा हकवालाले, प्रमाणसहित जुनसुकै बेला दाबी गर्न सक्छन्।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "कोषमा जानुअघि [[धनीसम्म]] पुग्नुपर्छ",
+   "body": "दश वर्षको अवधि उचित छ। तर बैंकले खातावाला, वैदेशिक रोजगारीमा रहेका र हकवालासम्म सूचना पुर्‍याउनुपर्छ। दाबी प्रक्रिया सरल हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, दश वर्षको अवधि उचित छ। तर कोषमा पठाउनुअघि, बैंकले खातावाला र हकवालासम्म सूचना पुर्‍याउनुपर्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक जानकारी मात्र",
+   "items": [
+    {
+     "name": "बैंकिङ खबर",
+     "date": "मंसिर २४, २०८३"
+    },
+    {
+     "name": "हिमालय टाइम्स",
+     "date": "मंसिर २५, २०८३"
+    },
+    {
+     "name": "हिमालय पोस्ट",
+     "date": "मंसिर २६, २०८३"
+    }
+   ],
+   "note": "विचार व्यक्तिगत हुन्। लगानी वा कानुनी सल्लाह होइन।",
+   "say": "तपाईंको परिवारमा कसैको पुरानो खाता छ भने, समयमै बैंकमा सम्पर्क गर्नुहोस्। धन्यवाद।"
+  }
+ ]
+}
