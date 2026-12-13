@@ -1,0 +1,58 @@
+{
+ "series": {"ig": "BFI consolidation · Mangsir 2083", "tt": "बैंक प्राप्ति · मंसिर २०८३"},
+ "ig": [
+  {"type":"cover","title":"Muktinath to acquire [[Sindhu + Janaki]]","sub":"NRB gave conditional in-principle approval on 9 Dec 2026. What it means, and what is still open."},
+  {"type":"bullets","kicker":"The deal","title":"Who is involved","items":[
+    {"t":"Acquirer","d":"Muktinath Bikas Bank Ltd"},
+    {"t":"Targets","d":"Sindhu Bikas Bank Ltd and Janaki Finance Company Ltd"},
+    {"t":"Approval","d":"NRB in-principle consent, Mangsir 23, 2083 (9 Dec 2026)"}]},
+  {"type":"timeline","kicker":"The process","title":"From nod to final approval","steps":[
+    {"date":"Earlier","text":"Preliminary agreement signed; application filed with NRB","done":true},
+    {"date":"9 Dec 2026","text":"NRB conditional in-principle approval","done":true},
+    {"date":"Within 3 months","text":"Special resolution at each institution's general meeting","done":false},
+    {"date":"Then","text":"Apply to NRB for final approval; integration after that","done":false}]},
+  {"type":"stat","kicker":"Proposed share swap (not final)","value":"100:70","accent":"& 100:30","body":"Reported for Sindhu and Janaki respectively. Ratios may change after due diligence on actual financial position.","source":"Banking Khabar, 13 Dec 2026"},
+  {"type":"compare","kicker":"Read the approval correctly","title":"Decided vs open","cards":[
+    {"label":"Decided","head":"Process can [[move ahead]]","body":"NRB allowed the three to proceed, with conditions"},
+    {"label":"Open","head":"Final ratio and approval","body":"Due diligence, shareholder votes and NRB's final permission"}]},
+  {"type":"questions","kicker":"For bankers watching consolidation","title":"Questions that matter","items":[
+    "What does due diligence find on asset quality?",
+    "How are staff, branches and systems integrated?",
+    "How clearly are customers told what changes?"],
+   "note":"Figures on capital, deposits and loans were not in the reports opened."},
+  {"type":"view","label":"My view","title":"Publish the [[basis]] of the swap","body":"Consolidation of small BFIs can strengthen the system. A short public summary of due-diligence findings and how the swap ratio was set would build trust with depositors and minority shareholders."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"Banking Khabar","date":"13 Dec 2026"},
+    {"name":"Artha Sarokar","date":"9 Dec 2026"},
+    {"name":"Banking Sansar","date":"9 Dec 2026"}],
+   "note":"Views are personal. Not investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"मुक्तिनाथले [[सिन्धु र जानकी]] प्राप्ति गर्दै","sub":"राष्ट्र बैंकको सर्तसहित सैद्धान्तिक सहमति · मंसिर २३, २०८३",
+   "say":"नमस्कार, म इशान प्रणव। मुक्तिनाथ विकास बैंकले, सिन्धु विकास बैंक र जानकी फाइनान्सलाई प्राप्ति गर्न, राष्ट्र बैंकको सैद्धान्तिक सहमति पाएको छ।"},
+  {"type":"bullets","kicker":"को को संलग्न","title":"तीन संस्था","items":[
+    {"t":"प्राप्ति गर्ने","d":"मुक्तिनाथ विकास बैंक लिमिटेड"},
+    {"t":"प्राप्त हुने","d":"सिन्धु विकास बैंक र जानकी फाइनान्स कम्पनी"},
+    {"t":"सहमति","d":"मंसिर २३, २०८३ मा सर्तसहित"}],
+   "say":"नेपाल राष्ट्र बैंकले, मंसिर तेइस गते, तीनवटै संस्थाको प्राप्ति प्रक्रिया अघि बढाउन, सर्तसहित सहमति दिएको हो।"},
+  {"type":"timeline","kicker":"अबको प्रक्रिया","title":"सहमतिदेखि अन्तिम स्वीकृतिसम्म","steps":[
+    {"date":"मंसिर २३","text":"राष्ट्र बैंकको सैद्धान्तिक सहमति","done":true},
+    {"date":"तीन महिनाभित्र","text":"हरेक संस्थाको साधारणसभाबाट विशेष प्रस्ताव पारित","done":false},
+    {"date":"त्यसपछि","text":"राष्ट्र बैंकमा अन्तिम स्वीकृतिका लागि निवेदन","done":false}],
+   "say":"अब तीन महिनाभित्र, तीनवटै संस्थाले साधारणसभाबाट विशेष प्रस्ताव पारित गर्नुपर्छ। त्यसपछि मात्र, अन्तिम स्वीकृतिका लागि राष्ट्र बैंकमा निवेदन दिइन्छ।"},
+  {"type":"stat","kicker":"प्रस्तावित सेयर स्वाप अनुपात","value":"१००:७०","accent":"र १००:३०","body":"सिन्धु र जानकीसँग क्रमशः। अन्तिम होइन, वित्तीय अवस्थाको मूल्याङ्कनपछि फेरिन सक्छ।","source":"बैंकिङ खबर, मंसिर २७, २०८३",
+   "say":"सिन्धुसँग सय अनुपात सत्तरी, र जानकीसँग सय अनुपात तीसको सेयर स्वाप अनुपात प्रस्तावित छ। तर यो अनुपात अन्तिम होइन।"},
+  {"type":"compare","kicker":"सहमतिको अर्थ","title":"के भयो, के बाँकी","cards":[
+    {"label":"भयो","head":"प्रक्रिया [[अघि बढ्न]] पाउने","body":"राष्ट्र बैंकले सर्तसहित बाटो खोल्यो"},
+    {"label":"बाँकी","head":"अन्तिम अनुपात र स्वीकृति","body":"मूल्याङ्कन, साधारणसभा र राष्ट्र बैंकको अन्तिम अनुमति"}],
+   "say":"सैद्धान्तिक सहमति पाउँदैमा, प्राप्ति पूरा भएको मानिँदैन। सेयरधनीको स्वीकृति, र राष्ट्र बैंकको अन्तिम अनुमति बाँकी छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"स्वाप अनुपातको [[आधार]] सार्वजनिक गरौँ","body":"साना संस्थाको एकीकरणले प्रणाली बलियो बनाउन सक्छ। मूल्याङ्कनको सारांश र अनुपातको आधार सार्वजनिक गर्दा निक्षेपकर्ता र साना सेयरधनीको विश्वास बढ्छ।",
+   "say":"मेरो दृष्टिकोणमा, मूल्याङ्कनको सारांश, र स्वाप अनुपातको आधार सार्वजनिक गर्दा, निक्षेपकर्ता र साना सेयरधनीको विश्वास बढ्छ।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"बैंकिङ खबर","date":"मंसिर २७, २०८३"},
+    {"name":"अर्थ सरोकार","date":"मंसिर २४, २०८३"},
+    {"name":"बैंकिङ संसार","date":"मंसिर २४, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।",
+   "say":"यो जानकारी सार्वजनिक स्रोतमा आधारित छ, र लगानी सल्लाह होइन। धन्यवाद।"}
+ ]
+}
