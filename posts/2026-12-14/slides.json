@@ -1,0 +1,55 @@
+{
+ "series": {"ig": "Cyber fraud watch · Dec 2026", "tt": "साइबर ठगी सचेतना · मंसिर २०८३"},
+ "ig": [
+  {"type":"cover","title":"The scammer now [[watches you type]]","sub":"Fake 'bank staff' video calls on WhatsApp, a KYC pretext, and a shared screen. What changed, and what banks and customers can do."},
+  {"type":"bullets","kicker":"How it works","title":"The new playbook","items":[
+    {"t":"The call","d":"WhatsApp video call from someone posing as bank staff, often from an office-like setting"},
+    {"t":"The pretext","d":"'Update your KYC' or 'fix your mobile banking / ConnectIPS'"},
+    {"t":"The trap","d":"Victim opens the banking app on camera or shares the screen; passwords are seen"}]},
+  {"type":"timeline","kicker":"Reported cases","title":"Within one week","steps":[
+    {"date":"27 Nov 2026","text":"Kalanki: Rs 200,000 withdrawn minutes after the call; Rs 170,000 frozen","done":true},
+    {"date":"3 Dec 2026","text":"ConnectIPS 'update' call: Rs 19 million taken; almost all frozen by next day","done":true},
+    {"date":"3 Dec 2026","text":"Achham: Rs 3.5 million moved through 20 accounts; frozen","done":true}]},
+  {"type":"stat","kicker":"Freeze rate in reported cases","value":"60–70%","accent":"","body":"Share of stolen money the Integrated Cyber Scam Response Centre freezes, per an official. Spending and multiple accounts make full recovery harder.","source":"Kathmandu Post, 6 Dec 2026"},
+  {"type":"compare","kicker":"Why old controls fall short","title":"OTP era vs video-call era","cards":[
+    {"label":"Then","head":"Steal the OTP","body":"Customers learned not to share OTPs; banks added SIM verification"},
+    {"label":"Now","head":"[[Watch]] the password","body":"Screenshot blocking does not stop a camera pointed at the phone"}]},
+  {"type":"questions","kicker":"For bankers","title":"What to act on","items":[
+    "Tell customers plainly: we never video-call for KYC",
+    "Flag large transfers soon after a new-device login",
+    "Report fast: hotline 1247, first 24 hours matter most"],
+   "note":"Cyber Bureau: the first 24 hours are the 'golden hour'."},
+  {"type":"view","label":"My view","title":"Fraud has moved from [[tech to trust]]","body":"App controls alone cannot close this gap. A single, repeated message from all banks, plus faster mule-account detection, would do more than another security feature."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"The Kathmandu Post (Bijayraj Khanal)","date":"6 Dec 2026"},
+    {"name":"Banking Khabar","date":"14 Dec 2026"}],
+   "note":"Views are personal. Not investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"ठग अब [[भिडियो कलमा]] पासवर्ड हेर्छ","sub":"बैंक कर्मचारी भनेर ह्वाट्सएप भिडियो कल · केवाइसीको बहाना",
+   "say":"नमस्कार, म इशान प्रणव। बैंक कर्मचारी भनेर, ह्वाट्सएपमा भिडियो कल गर्ने, र मोबाइल बैंकिङको पासवर्ड हेरेर रकम झिक्ने ठगी बढेको छ।"},
+  {"type":"bullets","kicker":"ठगी कसरी हुन्छ","title":"तीन चरण","items":[
+    {"t":"कल","d":"बैंक कर्मचारी भनेर ह्वाट्सएप भिडियो कल"},
+    {"t":"बहाना","d":"केवाइसी अद्यावधिक वा कनेक्टआइपिएस मिलाउने"},
+    {"t":"जाल","d":"क्यामेराअगाडि एप खोलाउने, स्क्रिन देखाउन लगाउने"}],
+   "say":"ठगले केवाइसी अद्यावधिक गर्ने बहानामा, क्यामेराअगाडि मोबाइल बैंकिङ एप खोल्न लगाउँछ, र पासवर्ड टाइप गरेको हेर्छ।"},
+  {"type":"timeline","kicker":"सार्वजनिक भएका घटना","title":"एक हप्ताभित्र","steps":[
+    {"date":"मंसिर ११","text":"कलंकी: २ लाख झिकियो, १ लाख ७० हजार रोक्का","done":true},
+    {"date":"मंसिर १७","text":"कनेक्टआइपिएसको बहाना: १ करोड ९० लाख, लगभग सबै रोक्का","done":true},
+    {"date":"मंसिर १७","text":"अछाम: ३५ लाख, २० खाता हुँदै सारियो, रोक्का","done":true}],
+   "say":"मंसिर एघार गते कलंकीमा, कल सकिएको केही मिनेटमै दुई लाख रुपैयाँ झिकियो। मंसिर सत्र गते, एक जनाको एक करोड नब्बे लाख रुपैयाँ लगियो, तर लगभग सबै रोक्का भयो।"},
+  {"type":"stat","kicker":"रिपोर्ट भएका घटनामा","value":"६०–७०%","accent":"","body":"ठगिएको रकममध्ये यति हिस्सा रोक्का हुने गरेको केन्द्रका अधिकारीको भनाइ।","source":"काठमाडौं पोस्ट, मंसिर २०, २०८३",
+   "say":"एकीकृत साइबर ठगी प्रतिकार्य केन्द्रका अनुसार, रिपोर्ट भएका घटनामा, ठगिएको रकमको साठीदेखि सत्तरी प्रतिशत रोक्का हुने गरेको छ।"},
+  {"type":"compare","kicker":"किन पुराना उपाय अपुग","title":"पहिले र अहिले","cards":[
+    {"label":"पहिले","head":"ओटीपी माग्ने","body":"ग्राहक सचेत भए, बैंकले सिम प्रमाणीकरण थपे"},
+    {"label":"अहिले","head":"पासवर्ड [[हेर्ने]]","body":"स्क्रिनसट रोक्दैमा क्यामेराबाट हेर्न रोकिँदैन"}],
+   "say":"ग्राहक ओटीपी नदिने भएपछि, ठगले तरिका बदलेको छ। स्क्रिनसट रोकिए पनि, भिडियो कलमा पासवर्ड हेर्न सकिन्छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"ठगी [[प्रविधिबाट विश्वासतर्फ]] सरेको छ","body":"एपको सुरक्षाले मात्र पुग्दैन। सबै बैंकले एउटै स्पष्ट सन्देश दोहोर्याउनुपर्छ: बैंकले भिडियो कलमा केवाइसी माग्दैन।",
+   "say":"मेरो दृष्टिकोणमा, सबै बैंकले एउटै सन्देश दोहोर्याउनुपर्छ, बैंकले भिडियो कलमा केवाइसी माग्दैन। शंका लागे, तुरुन्तै एक दुई चार सात मा फोन गर्नुहोस्।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"काठमाडौं पोस्ट","date":"मंसिर २०, २०८३"},
+    {"name":"बैंकिङ खबर","date":"मंसिर २८, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। हटलाइन: १२४७",
+   "say":"यो जानकारी सार्वजनिक स्रोतमा आधारित छ। सचेत रहनुहोस्, धन्यवाद।"}
+ ]
+}
