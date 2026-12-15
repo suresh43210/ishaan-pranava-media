@@ -1,0 +1,65 @@
+{
+ "series": {"ig": "Courts & banking · Dec 2026", "tt": "अदालत र बैंकिङ · मंसिर २०८३"},
+ "ig": [
+  {"type":"cover","title":"Bank-seized land: [[no government nod]] needed to sell","sub":"Supreme Court voids a Land Act rule on non-banking assets. Full text made public on 10 Dec 2026."},
+  {"type":"bullets","kicker":"What was struck down","title":"The three-year rule","items":[
+    {"t":"Where","d":"Provision added to the Land Act, 2021 by the Investment Facilitation Act, 2081 (2024)"},
+    {"t":"Rule","d":"Land taken over above the land ceiling had to be sold within 3 years; after that, government approval needed"},
+    {"t":"Ruling","d":"Void from the start, by a five-member constitutional bench"}]},
+  {"type":"timeline","kicker":"Key dates","title":"From law to verdict","steps":[
+    {"date":"2024 (2081 BS)","text":"Provision added through the investment facilitation amendment","done":true},
+    {"date":"21 Baisakh 2083","text":"Constitutional bench decision (early May 2026)","done":true},
+    {"date":"10 Dec 2026","text":"Full text made public; now to be implemented","done":true},
+    {"date":"Next","text":"NRB to study a time limit for NBA sales","done":false}]},
+  {"type":"bullets","kicker":"The court's reasoning","title":"Why the rule fell","items":[
+    {"t":"Special law","d":"Banks are governed by BAFIA and the NRB Act; NRB, not the Land Act, regulates their assets"},
+    {"t":"Not a purchase","d":"Such land comes from unpaid loans, not a voluntary buy"},
+    {"t":"Depositors","d":"Slow recovery puts public deposits at risk"}]},
+  {"type":"stat","kicker":"Non-banking assets (NBA)","value":"NPR 57.85","accent":"billion","body":"Held by banks and financial institutions, latest NRB data. Commercial banks alone: NPR 48.47 billion as of mid-October; 19 of 20 hold NBA.","source":"Kathmandu Post, 11 Dec 2026, citing NRB data"},
+  {"type":"bullets","kicker":"Directions to NRB","title":"What the court asked","items":[
+    {"t":"Study","d":"Whether a time limit for selling NBA is needed"},
+    {"t":"Amend","d":"BAFIA or the NRB Act, if a limit is justified"},
+    {"t":"Supervise","d":"Regularly, so auctions and sales finish quickly"}]},
+  {"type":"view","label":"My view","title":"Legal hurdle gone, [[market hurdle]] remains","body":"NBA piles up mainly because auctions fail to draw fair prices. Transparent valuation and a clear NRB disposal timeline will decide whether this ruling actually cuts the stock."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"The Kathmandu Post (Durga Dulal)","date":"11 Dec 2026"},
+    {"name":"Ratopati (full text report)","date":"10 Dec 2026"},
+    {"name":"Onlinekhabar","date":"10 Dec 2026"}],
+   "note":"Views are personal. Not legal or investment advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"बैंकले सकारेको जग्गा बेच्न [[सरकारी स्वीकृति]] नचाहिने","sub":"सर्वोच्च अदालतको फैसला · पूर्णपाठ मंसिर २४, २०८३",
+   "say":"नमस्कार, म इशान प्रणव। बैंकले ऋण असुलीका क्रममा सकार गरेको जग्गा बेच्न, अब सरकारको स्वीकृति चाहिँदैन। सर्वोच्च अदालतको फैसलाको पूर्णपाठ, मंसिर चौबीस गते सार्वजनिक भएको छ।"},
+  {"type":"bullets","kicker":"के बदर भयो","title":"तीन वर्षे बाध्यता","items":[
+    {"t":"कहाँ","d":"लगानी सहजीकरण ऐन, २०८१ ले भूमिसम्बन्धी ऐनमा थपेको व्यवस्था"},
+    {"t":"नियम","d":"हदबन्दीभन्दा बढी सकारेको जग्गा ३ वर्षभित्र बेच्नुपर्ने, नत्र सरकारी स्वीकृति"},
+    {"t":"फैसला","d":"पाँच सदस्यीय संवैधानिक इजलासले सुरुदेखि नै बदर"}],
+   "say":"पहिले, हदबन्दीभन्दा बढी सकारेको जग्गा तीन वर्षभित्र बेच्नुपर्थ्यो, नत्र सरकारी स्वीकृति चाहिन्थ्यो। संवैधानिक इजलासले यो व्यवस्था सुरुदेखि नै बदर गरेको छ।"},
+  {"type":"timeline","kicker":"मुख्य मिति","title":"कानुनदेखि फैसलासम्म","steps":[
+    {"date":"२०८१","text":"व्यवस्था थपियो","done":true},
+    {"date":"वैशाख २१, २०८३","text":"संवैधानिक इजलासको फैसला","done":true},
+    {"date":"मंसिर २४, २०८३","text":"पूर्णपाठ सार्वजनिक","done":true},
+    {"date":"अब","text":"राष्ट्र बैंकले समयसीमा अध्ययन गर्ने","done":false}],
+   "say":"फैसला वैशाख एक्काइस गते भएको थियो। पूर्णपाठ आएपछि, अब यो कार्यान्वयनमा जानेछ।"},
+  {"type":"bullets","kicker":"अदालतको तर्क","title":"किन बदर भयो","items":[
+    {"t":"विशेष कानुन","d":"बैंकलाई बैंक तथा वित्तीय संस्था ऐन र राष्ट्र बैंक ऐनले नियमन गर्छ"},
+    {"t":"खरिद होइन","d":"यस्तो जग्गा नतिरिएको कर्जाबाट आउँछ, स्वेच्छाले किनेको होइन"},
+    {"t":"निक्षेपकर्ता","d":"असुली ढिलो हुँदा निक्षेपकर्ताको हितमा जोखिम"}],
+   "say":"अदालतका अनुसार, बैंकलाई विशेष कानुनले नियमन गर्छ, र सकारेको जग्गा स्वेच्छाले किनेको होइन। असुली ढिलो हुँदा, निक्षेपकर्ताको हितमा असर पर्छ।"},
+  {"type":"stat","kicker":"गैरबैंकिङ सम्पत्ति","value":"रु. ५७.८५","accent":"अर्ब","body":"बैंक तथा वित्तीय संस्थासँग, राष्ट्र बैंकको पछिल्लो तथ्याङ्क। वाणिज्य बैंकसँग मात्र रु. ४८.४७ अर्ब, असोज मसान्तसम्म।","source":"काठमाडौं पोस्ट, मंसिर २५, २०८३",
+   "say":"बैंक तथा वित्तीय संस्थासँग, सन्तान्न अर्ब पचासी करोड रुपैयाँ बराबरको गैरबैंकिङ सम्पत्ति छ।"},
+  {"type":"bullets","kicker":"राष्ट्र बैंकलाई निर्देशन","title":"अदालतले के भन्यो","items":[
+    {"t":"अध्ययन","d":"बिक्रीको समयसीमा चाहिन्छ कि चाहिँदैन"},
+    {"t":"संशोधन","d":"आवश्यक भए सम्बन्धित ऐनमा"},
+    {"t":"सुपरिवेक्षण","d":"लिलाम र बिक्री छिटो टुंग्याउन नियमित"}],
+   "say":"अदालतले राष्ट्र बैंकलाई, गैरबैंकिङ सम्पत्ति बेच्ने समयसीमाबारे अध्ययन गर्न, र नियमित सुपरिवेक्षण गर्न निर्देशन दिएको छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"कानुनी अड्चन हट्यो, [[बजारको अड्चन]] बाँकी","body":"सकारेको जग्गा थुप्रिनुको मुख्य कारण लिलाममा उचित मूल्य नआउनु हो। पारदर्शी मूल्याङ्कन र स्पष्ट समयसीमा भए मात्र यो फैसलाको लाभ देखिन्छ।",
+   "say":"मेरो दृष्टिकोणमा, कानुनी अड्चन हट्यो, तर लिलाममा उचित मूल्य नआउने समस्या बाँकी छ। पारदर्शी मूल्याङ्कन र स्पष्ट समयसीमा आवश्यक छ।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"काठमाडौं पोस्ट","date":"मंसिर २५, २०८३"},
+    {"name":"रातोपाटी","date":"मंसिर २४, २०८३"},
+    {"name":"अनलाइनखबर","date":"मंसिर २४, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। कानुनी वा लगानी सल्लाह होइन।",
+   "say":"यो जानकारी सार्वजनिक स्रोतमा आधारित छ। धन्यवाद।"}
+ ]
+}
