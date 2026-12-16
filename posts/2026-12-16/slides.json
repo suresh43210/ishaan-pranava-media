@@ -1,0 +1,224 @@
+{
+ "series": {
+  "ig": "NRB data · Dec 2026",
+  "tt": "राष्ट्र बैंक तथ्याङ्क · मंसिर २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "Prices up [[6.08%]], deposits pay 3.03%",
+   "sub": "What NRB's four-month data (to mid-November 2026) means for savers and banks. Released 15 Dec 2026."
+  },
+  {
+   "type": "compare",
+   "kicker": "Inflation vs rates",
+   "title": "A year apart",
+   "cards": [
+    {
+     "label": "Mid-Nov 2025",
+     "head": "1.11% inflation",
+     "body": "Deposit rate 3.74% · Lending rate 7.38%"
+    },
+    {
+     "label": "Mid-Nov 2026",
+     "head": "[[6.08%]] inflation",
+     "body": "Deposit rate 3.03% · Lending rate 6.23%"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Real return on deposits",
+   "value": "About −3",
+   "accent": "points",
+   "body": "Average deposit rate (3.03%) minus y-o-y inflation (6.08%). Simple difference, my calculation. A year ago it was positive.",
+   "source": "NRB data via Onlinekhabar, Beema Post, 15 Dec 2026"
+  },
+  {
+   "type": "compare",
+   "kicker": "Balance sheet",
+   "title": "Money in, credit slow",
+   "cards": [
+    {
+     "label": "Deposits, y-o-y",
+     "head": "+13.4%",
+     "body": "NPR 8,492.63 billion"
+    },
+    {
+     "label": "Private credit, y-o-y",
+     "head": "+8.8%",
+     "body": "NPR 6,053.80 billion"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Why liquidity stays high",
+   "title": "Four months, FY 2026/27",
+   "items": [
+    {
+     "t": "Remittance",
+     "d": "NPR 847.55 billion, up 23.3% (USD 5.55 billion, up 13.6%)"
+    },
+    {
+     "t": "Reserves",
+     "d": "USD 27.97 billion in mid-November"
+    },
+    {
+     "t": "NRB absorption",
+     "d": "NPR 918.30 billion outstanding; interbank rate 2.75%"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "For bankers",
+   "title": "What to watch",
+   "items": [
+    "Depositors moving from fixed deposits to other assets",
+    "Whether low lending rates lift credit demand at all",
+    "NRB's next policy review if inflation stays above target"
+   ],
+   "note": "Food inflation 7.07%; non-food 5.54%."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Cheap money is not [[pulling credit]]",
+   "body": "Lending rates fell more than a point, yet credit grows at 8.8%. The constraint looks like demand and confidence, not price. Savers are paying for the surplus."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "NRB, macro and financial situation (4 months)",
+     "date": "15 Dec 2026"
+    },
+    {
+     "name": "Onlinekhabar English (Shashwat Pant)",
+     "date": "15 Dec 2026"
+    },
+    {
+     "name": "Beema Post · Artha Dabali",
+     "date": "15–16 Dec 2026"
+    }
+   ],
+   "note": "Views are personal. Not investment advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "महँगी [[६.०८%]], निक्षेपको ब्याज ३.०३%",
+   "sub": "राष्ट्र बैंकको चार महिनाको तथ्याङ्क · मंसिर २९, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। राष्ट्र बैंकको तथ्याङ्कअनुसार, महँगी छ दशमलव शून्य आठ प्रतिशत पुगेको छ, तर निक्षेपको औसत ब्याज, तीन दशमलव शून्य तीन प्रतिशत मात्र छ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "महँगी र ब्याजदर",
+   "title": "एक वर्षको फरक",
+   "cards": [
+    {
+     "label": "कात्तिक २०८२",
+     "head": "महँगी १.११%",
+     "body": "निक्षेप ब्याज ३.७४% · कर्जा ब्याज ७.३८%"
+    },
+    {
+     "label": "कात्तिक २०८३",
+     "head": "महँगी [[६.०८%]]",
+     "body": "निक्षेप ब्याज ३.०३% · कर्जा ब्याज ६.२३%"
+    }
+   ],
+   "say": "एक वर्षअघि महँगी एक प्रतिशतको हाराहारीमा थियो। अहिले महँगी बढेको छ, तर ब्याजदर घटेको छ।"
+  },
+  {
+   "type": "stat",
+   "kicker": "निक्षेपको वास्तविक प्रतिफल",
+   "value": "करिब −३",
+   "accent": "प्रतिशत बिन्दु",
+   "body": "निक्षेपको औसत ब्याज (३.०३%) बाट महँगी (६.०८%) घटाउँदा। साधारण हिसाब, मेरो गणना।",
+   "source": "राष्ट्र बैंक तथ्याङ्क, मंसिर २९, २०८३",
+   "say": "महँगीलाई हिसाब गर्दा, बचतकर्ताको वास्तविक प्रतिफल, करिब तीन प्रतिशत बिन्दुले ऋणात्मक देखिन्छ। यो मेरो साधारण गणना हो।"
+  },
+  {
+   "type": "compare",
+   "kicker": "निक्षेप र कर्जा",
+   "title": "पैसा आयो, कर्जा सुस्त",
+   "cards": [
+    {
+     "label": "निक्षेप, वार्षिक",
+     "head": "+१३.४%",
+     "body": "रु. ८४ खर्ब ९२ अर्ब"
+    },
+    {
+     "label": "निजी क्षेत्रमा कर्जा",
+     "head": "+८.८%",
+     "body": "रु. ६० खर्ब ५३ अर्ब"
+    }
+   ],
+   "say": "वार्षिक रूपमा निक्षेप तेह्र दशमलव चार प्रतिशतले बढ्यो, तर निजी क्षेत्रमा जाने कर्जा, आठ दशमलव आठ प्रतिशतले मात्र बढ्यो।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "तरलता किन धेरै",
+   "title": "चार महिनाको अवस्था",
+   "items": [
+    {
+     "t": "विप्रेषण",
+     "d": "रु. ८ खर्ब ४७ अर्ब, २३.३% वृद्धि"
+    },
+    {
+     "t": "विदेशी मुद्रा सञ्चिति",
+     "d": "अमेरिकी डलर २७ अर्ब ९७ करोड"
+    },
+    {
+     "t": "अन्तरबैंक दर",
+     "d": "२.७५ प्रतिशत"
+    }
+   ],
+   "say": "चार महिनामा, आठ खर्ब सैँतालीस अर्ब रुपैयाँ विप्रेषण भित्रिएको छ, जुन तेइस प्रतिशतले बढी हो।"
+  },
+  {
+   "type": "questions",
+   "kicker": "बैंकरले हेर्नुपर्ने",
+   "title": "अबको प्रश्न",
+   "items": [
+    "बचतकर्ता मुद्दती निक्षेपबाट अन्यत्र जान्छन् कि",
+    "सस्तो ब्याजले कर्जाको माग बढ्छ कि",
+    "महँगी बढिरहे राष्ट्र बैंकको अर्को नीति के होला"
+   ],
+   "note": "खाद्य महँगी ७.०७%, गैरखाद्य ५.५४%।",
+   "say": "अब बैंकरले, बचतकर्ताको व्यवहार र कर्जाको माग, ध्यानपूर्वक हेर्नुपर्छ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "सस्तो ब्याजले [[कर्जा तानेन]]",
+   "body": "कर्जाको ब्याज एक प्रतिशत बिन्दुभन्दा बढी घट्दा पनि कर्जा वृद्धि सुस्त छ। समस्या मूल्य होइन, माग र विश्वास हो। यसको भार बचतकर्ताले बोकेका छन्।",
+   "say": "मेरो दृष्टिकोणमा, ब्याज सस्तो हुँदा पनि कर्जा बढेको छैन। समस्या माग र विश्वासमा छ, र यसको भार बचतकर्ताले बोकिरहेका छन्।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक जानकारी मात्र",
+   "items": [
+    {
+     "name": "नेपाल राष्ट्र बैंक (चार महिनाको तथ्याङ्क)",
+     "date": "मंसिर २९, २०८३"
+    },
+    {
+     "name": "अनलाइनखबर अंग्रेजी",
+     "date": "मंसिर २९, २०८३"
+    },
+    {
+     "name": "बीमा पोस्ट",
+     "date": "मंसिर २९, २०८३"
+    }
+   ],
+   "note": "विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।",
+   "say": "यो जानकारी सार्वजनिक स्रोतमा आधारित छ। धन्यवाद।"
+  }
+ ]
+}
