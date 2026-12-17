@@ -1,0 +1,57 @@
+{
+ "series": {"ig": "NRB Directive · Dec 2026", "tt": "राष्ट्र बैंक निर्देशन · पुस २०८३"},
+ "ig": [
+  {"type":"cover","title":"First home loans: up to [[40 years]]","sub":"NRB amended its Unified Directive on 16 Dec 2026 (Circular 7, 2083/84). What changes for banks and first-time buyers."},
+  {"type":"bullets","kicker":"The new product","title":"First-home loan terms","items":[
+    {"t":"Tenure up to 40 years","d":"Bank sets the actual term after assessing age and income"},
+    {"t":"Up to NPR 3 crore","d":"Loan-to-value up to 80% of the property value"},
+    {"t":"Own use only","d":"House or apartment of up to 3,000 sq ft"}]},
+  {"type":"bullets","kicker":"Conditions","title":"Who qualifies","items":[
+    {"t":"First home only","d":"No earlier home purchase or construction loan from any bank or financial institution"},
+    {"t":"No rental income","d":"Rent cannot be shown as a source of income"},
+    {"t":"Fixed instalment","d":"If interest rates rise, the monthly instalment must not go up"}]},
+  {"type":"stat","kicker":"Illustration","value":"96%","accent":"is interest","body":"NPR 1 crore, 40 years at 8%: monthly instalment about NPR 69,531, of which about NPR 66,667 is interest in month one.","source":"My calculation, not an NRB figure"},
+  {"type":"compare","kicker":"If rates rise","title":"Fixed instalment, rising interest","cards":[
+    {"label":"Rate 8%","head":"Instalment covers interest","body":"EMI ~69,531 vs interest ~66,667"},
+    {"label":"Rate 9%","head":"[[Interest exceeds EMI]]","body":"Interest ~75,000 vs EMI ~69,531 (fixed)"}]},
+  {"type":"bullets","kicker":"Same circular","title":"Large borrowers' accounts","items":[
+    {"t":"Above NPR 10 crore","d":"Institutional borrowers keep income-collection current accounts only at the lending bank"},
+    {"t":"Several lenders","d":"Largest lender; lead bank in consortium loans. Others need all lenders' written consent"},
+    {"t":"Deadline","d":"Existing accounts to comply by end of Chaitra 2083 (about mid-April 2027)"}]},
+  {"type":"view","label":"My view","title":"Fixed EMI needs a [[clear rulebook]]","body":"At 40 years, almost the whole instalment is interest. A small rate rise can leave a shortfall. Banks need clear guidance: extend the term, add to the balance, or absorb it."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"NRB, BFR Circular 7 (Ka, Kha, Ga) 2083/84","date":"16 Dec 2026"},
+    {"name":"Setopati · Banking Khabar · Khabarhub","date":"16–17 Dec 2026"},
+    {"name":"Samaya Post · Beema Post","date":"16 Dec 2026"}],
+   "note":"Views are personal. Not investment or loan advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"पहिलो घरका लागि [[४० वर्षे]] कर्जा","sub":"राष्ट्र बैंकको एकीकृत निर्देशन संशोधन · पुस १, २०८३","say":"नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले, पुस एक गते, पहिलो पटक घर किन्ने वा बनाउनेका लागि, चालीस वर्षसम्मको कर्जा व्यवस्था लागू गरेको छ।"},
+  {"type":"bullets","kicker":"नयाँ व्यवस्था","title":"कर्जाका मुख्य सर्त","items":[
+    {"t":"अवधि ४० वर्षसम्म","d":"उमेर र आम्दानी हेरेर बैंकले अवधि तोक्ने"},
+    {"t":"रु. ३ करोडसम्म","d":"घरको मूल्यको ८० प्रतिशतसम्म"},
+    {"t":"आफैँ बस्ने घर","d":"३,००० वर्गफिटसम्मको घर वा अपार्टमेन्ट"}],
+   "say":"यस्तो कर्जा, तीन करोड रुपैयाँसम्म पाइन्छ, र घरको मूल्यको असी प्रतिशतसम्म हुन सक्छ। घर आफैँ बस्ने, र तीन हजार वर्गफिटसम्मको हुनुपर्छ।"},
+  {"type":"bullets","kicker":"सर्त","title":"कसले पाउँछ","items":[
+    {"t":"पहिलो घर मात्र","d":"पहिले कुनै बैंकबाट घर कर्जा नलिएको"},
+    {"t":"भाडा आम्दानी नगनिने","d":"घरभाडालाई आयस्रोत देखाउन नपाइने"},
+    {"t":"किस्ता नबढ्ने","d":"ब्याजदर बढे पनि मासिक किस्ता बढाउन नपाइने"}],
+   "say":"पहिले कुनै बैंकबाट घर कर्जा लिएको हुनुहुँदैन। घरभाडालाई आम्दानी मानिँदैन, र ब्याजदर बढे पनि, मासिक किस्ता बढाउन पाइँदैन।"},
+  {"type":"stat","kicker":"उदाहरण","value":"९६%","accent":"ब्याज","body":"रु. १ करोड, ४० वर्ष, ८% ब्याजमा मासिक किस्ता करिब रु. ६९,५३१; पहिलो महिनाको ब्याज मात्र करिब रु. ६६,६६७।","source":"मेरो गणना, राष्ट्र बैंकको तथ्याङ्क होइन","say":"मेरो साधारण गणनाअनुसार, एक करोडको चालीस वर्षे कर्जामा, आठ प्रतिशत ब्याज हुँदा, सुरुको किस्ताको करिब छयानब्बे प्रतिशत, ब्याजमै जान्छ।"},
+  {"type":"compare","kicker":"ब्याज बढे के हुन्छ","title":"किस्ता उही, ब्याज बढी","cards":[
+    {"label":"ब्याज ८%","head":"किस्ताले ब्याज धान्छ","body":"किस्ता ~६९,५३१ · ब्याज ~६६,६६७"},
+    {"label":"ब्याज ९%","head":"[[ब्याज किस्ताभन्दा बढी]]","body":"ब्याज ~७५,००० · किस्ता ~६९,५३१"}],
+   "say":"ब्याजदर नौ प्रतिशत पुगे, मासिक ब्याज नै, किस्ताभन्दा बढी हुन्छ। त्यो फरक कसरी मिलाउने, स्पष्ट हुन बाँकी छ।"},
+  {"type":"bullets","kicker":"उही परिपत्रमा","title":"ठूला ऋणीको खाता","items":[
+    {"t":"रु. १० करोडभन्दा बढी कर्जा","d":"संस्थागत ऋणीले चल्ती खाता कर्जा दिने बैंकमै खोल्नुपर्ने"},
+    {"t":"धेरै बैंकबाट कर्जा","d":"सबैभन्दा धेरै कर्जा दिने वा अगुवा बैंकमा"},
+    {"t":"समयसीमा","d":"पुराना खाता चैत मसान्त २०८३ भित्र मिलाउनुपर्ने"}],
+   "say":"उही परिपत्रअनुसार, दस करोडभन्दा बढी कर्जा लिने संस्थागत ऋणीले, चल्ती खाता कर्जा दिने बैंकमै राख्नुपर्छ। पुराना खाता, चैत मसान्तभित्र मिलाउनुपर्छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"स्थिर किस्तालाई [[स्पष्ट नियम]] चाहिन्छ","body":"चालीस वर्षमा किस्ताको ठूलो भाग ब्याज हुन्छ। ब्याज थोरै बढ्दा पनि कमी हुन सक्छ। अवधि थप्ने, साँवामा जोड्ने वा बैंकले बेहोर्ने, प्रस्ट हुनुपर्छ।","say":"मेरो दृष्टिकोणमा, लामो अवधिले किस्ता घटाउँछ, तर ब्याज बढ्दा, कमी कसले र कसरी बेहोर्ने, राष्ट्र बैंकले प्रस्ट पार्नुपर्छ।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"नेपाल राष्ट्र बैंक, परिपत्र नं. ७","date":"पुस १, २०८३"},
+    {"name":"सेतोपाटी · बैंकिङ खबर · खबरहब","date":"पुस १–२, २०८३"},
+    {"name":"समयपोस्ट · बीमा पोस्ट","date":"पुस १, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी वा कर्जा सल्लाह होइन।","say":"यो जानकारी सार्वजनिक स्रोतमा आधारित छ। धन्यवाद।"}
+ ]
+}
