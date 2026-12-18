@@ -1,0 +1,261 @@
+{
+ "series": {
+  "ig": "Supreme Court · Bank KYC · Dec 2026",
+  "tt": "सर्वोच्च फैसला · बैंक केवाइसी"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "National ID is [[not the only]] key to a bank account",
+   "sub": "Supreme Court full judgment, public on 18 Dec 2026: what it means for bank KYC."
+  },
+  {
+   "type": "timeline",
+   "kicker": "How we got here",
+   "title": "From Act to verdict",
+   "steps": [
+    {
+     "date": "NID Act 2076",
+     "text": "National ID made the main basis for public services",
+     "done": true
+    },
+    {
+     "date": "Unified Directive 2082",
+     "text": "NRB made the national ID or its number the sole basis for bank identity checks",
+     "done": true
+    },
+    {
+     "date": "9 Oct 2026",
+     "text": "Supreme Court strikes down the sole-basis rule (Asoj 23, 2083)",
+     "done": true
+    },
+    {
+     "date": "18 Dec 2026",
+     "text": "Full written judgment made public",
+     "done": true
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "The core reasoning",
+   "title": "Main basis is not sole basis",
+   "cards": [
+    {
+     "label": "The Act",
+     "head": "[[Main]] basis",
+     "body": "National ID and Registration Act 2076 treats the ID as the main basis for services"
+    },
+    {
+     "label": "NRB directive",
+     "head": "[[Sole]] basis",
+     "body": "A subordinate directive cannot narrow what the Act allows"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "What the court ordered",
+   "title": "For banks and financial institutions",
+   "items": [
+    {
+     "t": "No denial of service",
+     "d": "Customers without a national ID must still be served"
+    },
+    {
+     "t": "Other documents count",
+     "d": "Citizenship certificate, driving licence and other alternative IDs"
+    },
+    {
+     "t": "Biometrics for verification only",
+     "d": "Banks may check identity, not use biometric data for other purposes"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "The bigger point",
+   "title": "Data protection comes first",
+   "items": [
+    {
+     "t": "Standards are not enough",
+     "d": "Home Ministry's ID data security standards alone found insufficient"
+    },
+    {
+     "t": "A separate law",
+     "d": "Parliament asked for a data protection act with purpose limits and citizens' rights"
+    },
+    {
+     "t": "Oversight and remedies",
+     "d": "Independent regulator, penalties and compensation"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "For bankers",
+   "title": "Questions to ask in your bank",
+   "items": [
+    "Do branch KYC checklists still say 'national ID only'?",
+    "How do we verify alternative documents against fraud?",
+    "What biometric data do we keep, and why?"
+   ],
+   "note": "Whether NRB has revised the directive yet is not confirmed."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Run a [[dual track]], not a reversal",
+   "body": "The national ID is still the best long-term tool for digital KYC. But until a data protection law exists, banks should accept alternatives, keep biometric use minimal, and wait for clear NRB wording."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Onlinekhabar English (Shashwat Pant)",
+     "date": "18 Dec 2026"
+    },
+    {
+     "name": "Khabarhub · Jana Aakash (Deepa Jha)",
+     "date": "18 Dec 2026"
+    },
+    {
+     "name": "Onlinekhabar · Suryapatra",
+     "date": "10–11 Oct 2026"
+    }
+   ],
+   "note": "Views are personal. Not legal advice."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "बैंक खातामा राष्ट्रिय परिचयपत्र [[मात्र]] अनिवार्य होइन",
+   "sub": "सर्वोच्च अदालतको पूर्ण फैसला सार्वजनिक · पुस ३, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। बैंकिङ सेवाका लागि राष्ट्रिय परिचयपत्र मात्र अनिवार्य गर्न नमिल्ने, सर्वोच्च अदालतको पूर्ण फैसला सार्वजनिक भएको छ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "पृष्ठभूमि",
+   "title": "ऐनदेखि फैसलासम्म",
+   "steps": [
+    {
+     "date": "ऐन, २०७६",
+     "text": "राष्ट्रिय परिचयपत्र सेवाको मुख्य आधार",
+     "done": true
+    },
+    {
+     "date": "निर्देशन, २०८२",
+     "text": "परिचयपत्रलाई एकमात्र आधार बनाइयो",
+     "done": true
+    },
+    {
+     "date": "असोज २३, २०८३",
+     "text": "सर्वोच्चले बदर गर्‍यो; पूर्ण फैसला पुस ३ मा सार्वजनिक",
+     "done": true
+    }
+   ],
+   "say": "राष्ट्र बैंकको निर्देशनले, परिचयपत्रलाई पहिचानको एकमात्र आधार बनाएको थियो। सर्वोच्चले, असोज तेइस गते, त्यो व्यवस्था बदर गर्‍यो।"
+  },
+  {
+   "type": "compare",
+   "kicker": "मुख्य तर्क",
+   "title": "मुख्य आधार, एकमात्र आधार होइन",
+   "cards": [
+    {
+     "label": "ऐन",
+     "head": "[[मुख्य]] आधार",
+     "body": "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण ऐन, २०७६"
+    },
+    {
+     "label": "निर्देशन",
+     "head": "[[एकमात्र]] आधार",
+     "body": "मातहतको निर्देशनले ऐनभन्दा बढी कडाइ गर्न नमिल्ने"
+    }
+   ],
+   "say": "ऐनले परिचयपत्रलाई मुख्य आधार भनेको छ, एकमात्र आधार होइन।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "अदालतको आदेश",
+   "title": "बैंक तथा वित्तीय संस्थाका लागि",
+   "items": [
+    {
+     "t": "सेवा रोक्न नपाइने",
+     "d": "परिचयपत्र नभएकालाई पनि सेवा दिनुपर्ने"
+    },
+    {
+     "t": "वैकल्पिक कागजात",
+     "d": "नागरिकता, सवारी चालक अनुमतिपत्रलगायत"
+    },
+    {
+     "t": "बायोमेट्रिक सीमित",
+     "d": "पहिचान रुजु गर्न मात्र प्रयोग"
+    }
+   ],
+   "say": "परिचयपत्र नभएकै कारण सेवा रोक्न पाइँदैन। नागरिकता, सवारी चालक अनुमतिपत्रलगायतका कागजात पनि मान्य हुन्छन्।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "ठूलो प्रश्न",
+   "title": "पहिले तथ्याङ्क संरक्षण कानुन",
+   "items": [
+    {
+     "t": "मापदण्ड मात्र पर्याप्त छैन",
+     "d": "गृह मन्त्रालयको सुरक्षा मापदण्ड अपुग"
+    },
+    {
+     "t": "छुट्टै ऐन",
+     "d": "सङ्कलनको उद्देश्य र नागरिकको अधिकार तोक्ने"
+    },
+    {
+     "t": "स्वतन्त्र निकाय",
+     "d": "निगरानी, जरिवाना र क्षतिपूर्ति"
+    }
+   ],
+   "say": "अदालतले, बायोमेट्रिक विवरण जोगाउन, छुट्टै तथ्याङ्क संरक्षण ऐन चाहिने भनेको छ।"
+  },
+  {
+   "type": "questions",
+   "kicker": "बैंकरका लागि",
+   "title": "आफ्नो बैंकमा सोध्नुपर्ने प्रश्न",
+   "items": [
+    "शाखाको केवाइसी सूचीमा अझै 'परिचयपत्र मात्र' लेखिएको छ?",
+    "वैकल्पिक कागजातको ठगी कसरी रोक्ने?",
+    "बायोमेट्रिक विवरण किन र कति राख्ने?"
+   ],
+   "note": "राष्ट्र बैंकले निर्देशन संशोधन गरेको पुष्टि भएको छैन।",
+   "say": "बैंकरले, शाखाको केवाइसी सूची अद्यावधिक भयो कि भएन, हेर्नुपर्छ।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "दुवै बाटो [[खुला राखौँ]]",
+   "body": "डिजिटल केवाइसीका लागि राष्ट्रिय परिचयपत्र नै दीर्घकालीन आधार हो। तर कानुन नबनुन्जेल वैकल्पिक कागजात स्वीकार गर्ने, बायोमेट्रिक कम प्रयोग गर्ने, र राष्ट्र बैंकको स्पष्ट निर्देशन कुर्ने।",
+   "say": "मेरो दृष्टिकोणमा, कानुन नबनुन्जेल, बैंकले दुवै बाटो खुला राख्नुपर्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक जानकारी मात्र",
+   "items": [
+    {
+     "name": "अनलाइनखबर अङ्ग्रेजी",
+     "date": "पुस ३, २०८३"
+    },
+    {
+     "name": "खबरहब · जनआकाश",
+     "date": "पुस ३, २०८३"
+    },
+    {
+     "name": "अनलाइनखबर · सूर्यपत्र",
+     "date": "असोज २४–२५, २०८३"
+    }
+   ],
+   "note": "विचार व्यक्तिगत हुन्। कानुनी सल्लाह होइन।",
+   "say": "धन्यवाद।"
+  }
+ ]
+}
