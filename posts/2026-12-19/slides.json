@@ -1,0 +1,63 @@
+{
+ "series": {"ig": "Bank resolution · Karnali Dev Bank · Dec 2026", "tt": "कर्णाली डेभलपमेन्ट बैंक · समाधान"},
+ "ig": [
+  {"type": "cover", "title": "Karnali Development Bank: the money is in, the [[refund order]] is not", "sub": "NRB press release, 17 Dec 2026: eight commercial banks have paid to buy part of its loan book."},
+  {"type": "timeline", "kicker": "How we got here", "title": "Two years of a troubled bank", "steps": [
+    {"date": "Dec 2024", "text": "NRB declares the bank troubled (Poush 2081)", "done": true},
+    {"date": "27 Nov 2026", "text": "NRB board approves Resolution Strategy 2083", "done": true},
+    {"date": "30 Nov 2026", "text": "Eight commercial banks asked to buy part of its loans", "done": true},
+    {"date": "17 Dec 2026", "text": "NRB: funds deposited; refund priorities to be set", "done": false}
+  ]},
+  {"type": "stat", "kicker": "The loan transfer", "value": "NPR 1.8", "accent": "billion", "body": "Loans bought by eight commercial banks, about NPR 225 million each, paid into the bank's account at NRB.", "source": "Artha Dabali, Beema Post · 17 Dec 2026"},
+  {"type": "bullets", "kicker": "What depositors face", "title": "The numbers, as reported", "items": [
+    {"t": "About NPR 4.2 billion", "d": "Deposits still owed, down from about NPR 4.55 billion"},
+    {"t": "About 100,600 depositors", "d": "Down from 103,165 when the bank was declared troubled"},
+    {"t": "NPR 1.62 billion insured", "d": "Personal deposits in 82,345 accounts; insurance pays only on liquidation"}
+  ]},
+  {"type": "bullets", "kicker": "The rest of the plan", "title": "Resolution Strategy 2083", "items": [
+    {"t": "Capital to NPR 5 billion", "d": "From NPR 600 million; existing shareholders get first chance"},
+    {"t": "Founders cut to 1%", "d": "Those blamed for the misconduct"},
+    {"t": "Deposits into shares", "d": "Depositors above NPR 500,000 may convert up to 50%"}
+  ]},
+  {"type": "questions", "kicker": "Still unanswered", "title": "What NRB has not said yet", "items": [
+    "Who gets paid first: small depositors or all, pro rata?",
+    "When does the first refund start?",
+    "How were the loans chosen and priced?"
+  ], "note": "NRB said it will set refund priorities next."},
+  {"type": "view", "label": "My view", "title": "Publish the [[refund rule]] before the first rupee moves", "body": "A clear, written order of payment and a start date will do more for trust in smaller banks than the transfer itself. Silence invites rumours and queues."},
+  {"type": "sources", "kicker": "Sources", "title": "Public information only", "items": [
+    {"name": "NRB press release via Beema Post (Dipak Bist), Bajarko Chirfar", "date": "17 Dec 2026"},
+    {"name": "Artha Dabali · Ratopati · ICT Frame", "date": "17–18 Dec 2026"},
+    {"name": "Karobar Daily (Paribartan Devkota) · Himalayan Times", "date": "1 Dec 2026"}
+  ], "note": "Figures as reported in news. Views are personal."}
+ ],
+ "tt": [
+  {"type": "cover", "title": "कर्णाली डेभलपमेन्ट बैंक: रकम आयो, [[फिर्ताको क्रम]] बाँकी", "sub": "राष्ट्र बैंकको विज्ञप्ति · पुस २, २०८३", "say": "नमस्कार, म इशान प्रणव। समस्याग्रस्त कर्णाली डेभलपमेन्ट बैंकको कर्जा किन्न, आठ वाणिज्य बैंकले रकम जम्मा गरेका छन्। तर निक्षेप फिर्ताको क्रम अझै तय भएको छैन।"},
+  {"type": "timeline", "kicker": "पृष्ठभूमि", "title": "दुई वर्षदेखि समस्यामा", "steps": [
+    {"date": "पुस, २०८१", "text": "बैंक समस्याग्रस्त घोषित", "done": true},
+    {"date": "मंसिर ११, २०८३", "text": "समाधान रणनीति, २०८३ स्वीकृत", "done": true},
+    {"date": "पुस २, २०८३", "text": "आठ बैंकको रकम जम्मा", "done": false}
+  ], "say": "राष्ट्र बैंकले, दुई हजार एकासी पुसमा यो बैंकलाई समस्याग्रस्त घोषणा गरेको थियो। मंसिर एघार गते, समाधान रणनीति स्वीकृत भयो।"},
+  {"type": "stat", "kicker": "कर्जा हस्तान्तरण", "value": "रु. १ अर्ब", "accent": "८० करोड", "body": "आठ वाणिज्य बैंकले किनेको कर्जा, प्रत्येकको करिब २२ करोड ५० लाख", "source": "अर्थ डबली, बीमा पोस्ट · पुस २, २०८३", "say": "आठ बैंकले, करिब एक अर्ब असी करोड रुपैयाँको कर्जा किनेका छन्। रकम, राष्ट्र बैंकमा रहेको कर्णालीको खातामा जम्मा भएको छ।"},
+  {"type": "bullets", "kicker": "निक्षेपकर्ताको अवस्था", "title": "समाचारमा आएका तथ्याङ्क", "items": [
+    {"t": "करिब ४ अर्ब २० करोड", "d": "तिर्न बाँकी निक्षेप"},
+    {"t": "करिब १ लाख ६०० जना", "d": "निक्षेपकर्ता"},
+    {"t": "१ अर्ब ६२ करोड बीमित", "d": "बीमा रकम बैंक विघटन भएमा मात्र पाइने"}
+  ], "say": "करिब चार अर्ब बीस करोड रुपैयाँ निक्षेप, अझै फिर्ता हुन बाँकी छ। निक्षेपकर्ता, करिब एक लाख छ सय जना छन्।"},
+  {"type": "bullets", "kicker": "बाँकी योजना", "title": "समाधान रणनीति, २०८३", "items": [
+    {"t": "पुँजी ५ अर्ब", "d": "हालको ६० करोडबाट"},
+    {"t": "दोषी संस्थापक १ प्रतिशतमा", "d": "स्वामित्व घटाइने"},
+    {"t": "निक्षेपबाट सेयर", "d": "५ लाखभन्दा बढी निक्षेपकर्ताले ५० प्रतिशतसम्म"}
+  ], "say": "रणनीतिअनुसार, पुँजी साठी करोडबाट पाँच अर्ब पुर्‍याइनेछ। पाँच लाखभन्दा बढी निक्षेप हुनेले, आधासम्म रकम सेयरमा बदल्न सक्नेछन्।"},
+  {"type": "questions", "kicker": "अनुत्तरित प्रश्न", "title": "राष्ट्र बैंकले अझै नभनेका कुरा", "items": [
+    "पहिले कसले पाउने: साना निक्षेपकर्ता कि सबैले समानुपातिक?",
+    "पहिलो भुक्तानी कहिले सुरु हुने?"
+  ], "note": "फिर्ताको प्राथमिकता तय गरिने, राष्ट्र बैंक", "say": "राष्ट्र बैंकले, निक्षेप फिर्ताको प्राथमिकता तय गर्ने जनाएको छ। तर पहिले कसले पाउने, र कहिलेदेखि, भन्ने खुलेको छैन।"},
+  {"type": "view", "label": "मेरो दृष्टिकोण", "title": "पैसा बाँड्नुअघि [[नियम]] सार्वजनिक गरियोस्", "body": "भुक्तानीको क्रम र मिति लिखित रूपमा आए, साना बैंकप्रतिको विश्वास बढ्छ।", "say": "मेरो दृष्टिकोणमा, पहिलो रकम बाँड्नुअघि नै, भुक्तानीको क्रम र मिति लिखित रूपमा सार्वजनिक गर्नुपर्छ। यसले साना बैंकप्रतिको विश्वास जोगाउँछ।"},
+  {"type": "sources", "kicker": "स्रोत", "title": "सार्वजनिक सूचना मात्र", "items": [
+    {"name": "राष्ट्र बैंकको विज्ञप्ति (बीमा पोस्ट, बजारको चिरफार)", "date": "पुस २, २०८३"},
+    {"name": "अर्थ डबली · रातोपाटी · आईसीटी फ्रेम", "date": "पुस २–३, २०८३"},
+    {"name": "कारोबार दैनिक", "date": "मंसिर १५, २०८३"}
+  ], "note": "विचार व्यक्तिगत हुन्।", "say": "यी तथ्याङ्क, सार्वजनिक समाचारमा आधारित छन्। धन्यवाद।"}
+ ]
+}
