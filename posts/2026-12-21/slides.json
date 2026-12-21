@@ -1,0 +1,228 @@
+{
+ "series": {
+  "ig": "Bad bank draft · Asset Restructuring Bill 2083",
+  "tt": "खराब कर्जा व्यवस्थापन कम्पनी"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "Nepal's bad bank draft: [[NPR 20 billion]] to buy what banks can't sell",
+   "sub": "Ministry of Finance draft Asset Restructuring Bill, published 16 Dec 2026 for comments."
+  },
+  {
+   "type": "bullets",
+   "kicker": "What the draft proposes",
+   "title": "An Asset Restructuring Company",
+   "items": [
+    {
+     "t": "Public limited company",
+     "d": "Asset restructuring and securitisation only"
+    },
+    {
+     "t": "Min. paid-up capital NPR 20 bn",
+     "d": "NRB can raise it, not lower it"
+    },
+    {
+     "t": "At least 20% to the public",
+     "d": "Shares sold to individuals"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "What it would take over",
+   "title": "Two kinds of stuck assets",
+   "cards": [
+    {
+     "label": "Bad-loan collateral",
+     "head": "Behind NPLs",
+     "body": "Borrowers' pledged property securing non-performing loans"
+    },
+    {
+     "label": "Non-banking assets",
+     "head": "Already seized",
+     "body": "Property banks took over but could not sell"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Scale of the problem",
+   "value": "NPR 57.85",
+   "accent": "billion",
+   "body": "Non-banking assets held by BFIs at end-Asoj 2083 (mid-Oct 2026), up from NPR 51.12 bn a year earlier.",
+   "source": "NRB data via Banking Khabar, 18 Dec 2026"
+  },
+  {
+   "type": "bullets",
+   "kicker": "Powers and reliefs",
+   "title": "What the company could do",
+   "items": [
+    {
+     "t": "Restructure borrowers",
+     "d": "Change management or shareholding, reschedule repayment, run or sell the business"
+    },
+    {
+     "t": "Issue bonds",
+     "d": "With prior NRB and SEBON approval"
+    },
+    {
+     "t": "Tax and land relief",
+     "d": "No CGT or registration fee on transfers from banks; no land ceiling"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "Guardrails in the draft",
+   "title": "Who can't own it, and the clock",
+   "items": [
+    "Banks and holders of more than 1% of a bank cannot invest",
+    "Assets taken by agreement: bank paid in full within 5 years",
+    "NRB licenses, regulates and supervises the company"
+   ],
+   "note": "Draft only. It becomes law only after Parliament passes it."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "The law matters less than the [[transfer price]]",
+   "body": "The draft leaves the valuation method to NRB conditions. If assets move at book value, losses only change address. A clear, independent pricing rule should be in the final law."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Ministry of Finance: draft bill text (Poush 1, 2083)",
+     "date": "16 Dec 2026"
+    },
+    {
+     "name": "Radio Nepal · Artha Dabali",
+     "date": "16 Dec 2026"
+    },
+    {
+     "name": "Banking Khabar · Nepal News",
+     "date": "18 Dec 2026"
+    }
+   ],
+   "note": "Not investment advice. Views are personal."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "बैंकको अड्किएको सम्पत्तिका लागि [[बीस अर्बको कम्पनी]]",
+   "sub": "अर्थ मन्त्रालयको विधेयक मस्यौदा · पुस १, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। बैंकले बिक्री गर्न नसकेको सम्पत्ति व्यवस्थापन गर्न, बीस अर्ब रुपैयाँ पुँजीको कम्पनी खोल्ने, विधेयकको मस्यौदा, अर्थ मन्त्रालयले पुस एक गते सार्वजनिक गरेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "मस्यौदामा के छ",
+   "title": "सम्पत्ति पुनर्संरचना कम्पनी",
+   "items": [
+    {
+     "t": "पब्लिक लिमिटेड कम्पनी",
+     "d": "पुनर्संरचना र धितोपत्रीकरण मात्र"
+    },
+    {
+     "t": "न्यूनतम चुक्ता पुँजी रु. २० अर्ब",
+     "d": "राष्ट्र बैंकले बढाउन सक्ने, घटाउन नसक्ने"
+    },
+    {
+     "t": "कम्तीमा २० प्रतिशत सर्वसाधारणलाई",
+     "d": "व्यक्तिलाई सेयर बिक्री"
+    }
+   ],
+   "say": "यो पब्लिक लिमिटेड कम्पनी हुनेछ, र कम्तीमा बीस प्रतिशत सेयर, सर्वसाधारणलाई बेच्नुपर्नेछ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "कुन सम्पत्ति लिने",
+   "title": "दुई किसिमका अड्किएका सम्पत्ति",
+   "cards": [
+    {
+     "label": "खराब कर्जाको धितो",
+     "head": "निष्क्रिय कर्जा",
+     "body": "नतिरिएको कर्जाको सुरक्षणमा रहेको सम्पत्ति"
+    },
+    {
+     "label": "गैरबैंकिङ सम्पत्ति",
+     "head": "सकारिसकेको",
+     "body": "बैंकले लिलाममा सकारेर बेच्न नसकेको"
+    }
+   ],
+   "say": "यसले खराब कर्जाको धितो, र बैंकले सकारेर पनि बेच्न नसकेको सम्पत्ति, लिन सक्नेछ।"
+  },
+  {
+   "type": "stat",
+   "kicker": "समस्या कति ठूलो",
+   "value": "रु. ५७.८५",
+   "accent": "अर्ब",
+   "body": "असोज मसान्त २०८३ सम्मको गैरबैंकिङ सम्पत्ति, एक वर्षअघि रु. ५१.१२ अर्ब",
+   "source": "राष्ट्र बैंकको तथ्याङ्क, बैंकिङ खबर, पुस ३, २०८३",
+   "say": "असोज मसान्तसम्म, यस्तो गैरबैंकिङ सम्पत्ति, सन्ताउन्न अर्ब पचासी करोड रुपैयाँ पुगेको थियो।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "अधिकार र छुट",
+   "title": "कम्पनीले के गर्न सक्छ",
+   "items": [
+    {
+     "t": "ऋणीको व्यवसाय पुनर्संरचना",
+     "d": "व्यवस्थापन वा सेयर संरचना फेर्ने, किस्ता मिलाउने"
+    },
+    {
+     "t": "ऋणपत्र जारी",
+     "d": "राष्ट्र बैंक र धितोपत्र बोर्डको स्वीकृतिमा"
+    },
+    {
+     "t": "कर छुट",
+     "d": "पुँजीगत लाभकर, रजिष्ट्रेसन दस्तुर नलाग्ने; हदबन्दी नलाग्ने"
+    }
+   ],
+   "say": "कम्पनीले ऋणीको व्यवसाय पुनर्संरचना गर्न सक्नेछ, र बैंकबाट सम्पत्ति सार्दा, पुँजीगत लाभकर लाग्नेछैन।"
+  },
+  {
+   "type": "questions",
+   "kicker": "मस्यौदाका सीमा",
+   "title": "कसले लगानी गर्न नपाउने",
+   "items": [
+    "बैंक तथा वित्तीय संस्था र तिनको एक प्रतिशतभन्दा बढी सेयरधनी",
+    "सम्झौताबाट लिएको सम्पत्तिको पूरा रकम पाँच वर्षभित्र बैंकलाई",
+    "नियमन र सुपरिवेक्षण राष्ट्र बैंकले गर्ने"
+   ],
+   "note": "यो मस्यौदा मात्र हो, संसदबाट पारित भएपछि कानुन बन्छ।",
+   "say": "बैंक, र बैंकको एक प्रतिशतभन्दा बढी सेयरधनीले, यसमा लगानी गर्न पाउनेछैनन्। यो अझै मस्यौदा मात्र हो।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "कानुनभन्दा ठूलो प्रश्न [[सम्पत्तिको मूल्य]]",
+   "body": "किताबी मूल्यमै सम्पत्ति सरे घाटा ठाउँ मात्र फेरिन्छ। स्वतन्त्र मूल्याङ्कनको स्पष्ट नियम चाहिन्छ।",
+   "say": "मेरो दृष्टिकोणमा, मुख्य प्रश्न सम्पत्तिको मूल्य हो। किताबी मूल्यमै सरे, घाटा ठाउँ मात्र फेरिन्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक सूचना मात्र",
+   "items": [
+    {
+     "name": "अर्थ मन्त्रालय: विधेयकको मस्यौदा",
+     "date": "पुस १, २०८३"
+    },
+    {
+     "name": "रेडियो नेपाल · अर्थ डबली",
+     "date": "पुस १, २०८३"
+    },
+    {
+     "name": "बैंकिङ खबर · नेपाल न्युज",
+     "date": "पुस ३, २०८३"
+    }
+   ],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "यो जानकारी, सार्वजनिक स्रोतमा आधारित छ। धन्यवाद।"
+  }
+ ]
+}
