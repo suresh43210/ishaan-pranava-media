@@ -1,0 +1,184 @@
+{
+ "series": {
+  "ig": "NRB payment data · Kartik 2083",
+  "tt": "डिजिटल भुक्तानी · कात्तिक २०८३"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "More small digital payments, [[fewer big-ticket transfers]]",
+   "sub": "NRB Payment Systems Indicators, Kartik 2083 (mid-Oct to mid-Nov 2026), published 18 Dec 2026."
+  },
+  {
+   "type": "stat",
+   "kicker": "QR payments, year on year",
+   "value": "+61%",
+   "accent": "in count",
+   "body": "58.78 million QR payments worth NPR 155.75 bn in Kartik 2083, vs 36.49 million worth NPR 105.47 bn in Kartik 2082 (value +47.7%).",
+   "source": "NRB Payment Systems Indicators, 18 Dec 2026"
+  },
+  {
+   "type": "bullets",
+   "kicker": "Retail channels, Kartik 2083 vs 2082",
+   "title": "Phones up, cash machines down",
+   "items": [
+    {
+     "t": "Mobile banking: NPR 540.53 bn",
+     "d": "Value +21.1%, transactions +18.2% (69.58 million)"
+    },
+    {
+     "t": "ATM cash: NPR 71.68 bn",
+     "d": "Value -6.6%, withdrawals -12.3% (8.25 million)"
+    },
+    {
+     "t": "Wallets: NPR 45.65 bn",
+     "d": "Value +4.2%, transactions +23.5%"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "Large-value systems, year on year",
+   "title": "The big tickets shrank",
+   "cards": [
+    {
+     "label": "RTGS",
+     "head": "-33.1% value",
+     "body": "NPR 9.80 trillion vs NPR 14.65 trillion; transactions -21.9%"
+    },
+    {
+     "label": "Cheque clearing (ECC)",
+     "head": "-23.5% value",
+     "body": "NPR 325.91 bn vs NPR 426.22 bn; cheques -23.7%"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "Reading the numbers",
+   "title": "What the data does not say",
+   "items": [
+    "Average QR payment fell to about NPR 2,650 from about NPR 2,890 (my calculation)",
+    "NRB gives no reason for the RTGS and cheque fall",
+    "Mobile banking (30.89 mn) and wallet (28.67 mn) counts are registrations, not unique people"
+   ],
+   "note": "Festival timing can move monthly figures."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Count growth is not [[activity growth]]",
+   "body": "Retail payments are clearly moving to QR and phones. But large-value flows, often linked to business and credit, fell sharply. Banks should read both lines together, not celebrate one."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Nepal Rastra Bank: Payment Systems Indicators of 2083 Kartik",
+     "date": "18 Dec 2026"
+    },
+    {
+     "name": "Beema Post (Dipak Bist) · Banking Khabar",
+     "date": "21 Dec 2026"
+    },
+    {
+     "name": "Nepal News Evening Economic Brief",
+     "date": "21 Dec 2026"
+    }
+   ],
+   "note": "Not investment advice. Views are personal."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "साना डिजिटल भुक्तानी बढे, [[ठूला कारोबार घटे]]",
+   "sub": "राष्ट्र बैंकको भुक्तानी प्रणाली सूचक · कात्तिक २०८३",
+   "say": "नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले पुस तीन गते सार्वजनिक गरेको, कात्तिक महिनाको भुक्तानी तथ्याङ्कले, साना डिजिटल भुक्तानी बढेको, तर ठूला कारोबार घटेको देखाएको छ।"
+  },
+  {
+   "type": "stat",
+   "kicker": "क्युआर भुक्तानी, गत वर्षको तुलनामा",
+   "value": "+६१%",
+   "accent": "कारोबार संख्या",
+   "body": "कात्तिक २०८३ मा ५ करोड ८७ लाख कारोबार, रकम रु. १ खर्ब ५५ अर्ब ७५ करोड। रकम ४७.७ प्रतिशतले बढ्यो।",
+   "source": "नेपाल राष्ट्र बैंक, पुस ३, २०८३",
+   "say": "क्युआर भुक्तानी, एक वर्षमा एकसठ्ठी प्रतिशतले बढेको छ। कात्तिकमा मात्रै, एक खर्ब पचपन्न अर्ब रुपैयाँभन्दा बढीको भुक्तानी, क्युआरबाट भयो।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "कात्तिक २०८३, गत वर्षको तुलनामा",
+   "title": "मोबाइल बढ्यो, एटिएम घट्यो",
+   "items": [
+    {
+     "t": "मोबाइल बैंकिङ: रु. ५ खर्ब ४० अर्ब",
+     "d": "रकम २१.१% बढी"
+    },
+    {
+     "t": "एटिएमबाट नगद: रु. ७१ अर्ब ६८ करोड",
+     "d": "रकम ६.६% र झिकाइ संख्या १२.३% कम"
+    },
+    {
+     "t": "वालेट: रु. ४५ अर्ब ६५ करोड",
+     "d": "रकम ४.२% बढी"
+    }
+   ],
+   "say": "मोबाइल बैंकिङको कारोबार, एक्काइस प्रतिशतले बढेर, पाँच खर्ब चालीस अर्ब रुपैयाँ पुगेको छ। एटिएमबाट नगद झिक्ने संख्या भने, बाह्र प्रतिशतले घटेको छ।"
+  },
+  {
+   "type": "compare",
+   "kicker": "ठूला रकमको भुक्तानी",
+   "title": "ठूला कारोबार खुम्चिए",
+   "cards": [
+    {
+     "label": "आरटिजिएस",
+     "head": "रकम ३३.१% कम",
+     "body": "रु. ९८ खर्ब, गत वर्ष रु. १४६ खर्ब"
+    },
+    {
+     "label": "चेक क्लियरिङ",
+     "head": "रकम २३.५% कम",
+     "body": "रु. ३ खर्ब २६ अर्ब, गत वर्ष रु. ४ खर्ब २६ अर्ब"
+    }
+   ],
+   "say": "तर ठूला रकमको भुक्तानी गर्ने, आरटिजिएस प्रणालीको कारोबार, तेत्तीस प्रतिशतले घटेर, अन्ठानब्बे खर्ब रुपैयाँमा झरेको छ। चेकबाट हुने भुक्तानी पनि, झन्डै चौबीस प्रतिशतले घटेको छ।"
+  },
+  {
+   "type": "questions",
+   "kicker": "तथ्याङ्क पढ्दा",
+   "title": "तथ्याङ्कले नभनेका कुरा",
+   "items": [
+    "राष्ट्र बैंकले ठूला कारोबार घट्नुको कारण खुलाएको छैन",
+    "मोबाइल बैंकिङ र वालेटका प्रयोगकर्ता संख्या दर्ता संख्या हो, फरक व्यक्ति होइनन्"
+   ],
+   "note": "चाडपर्वको समयले मासिक तथ्याङ्क फरक पार्न सक्छ।",
+   "say": "राष्ट्र बैंकले, ठूला कारोबार घट्नुको कारण खुलाएको छैन। प्रयोगकर्ता संख्या पनि, दर्ता संख्या हो, फरक व्यक्तिको संख्या होइन।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "कारोबार संख्या बढ्नु [[आर्थिक गतिविधि बढ्नु]] होइन",
+   "body": "साना भुक्तानी क्युआर र मोबाइलतर्फ सरेका छन्। तर व्यवसाय र कर्जासँग जोडिएका ठूला कारोबार घटेका छन्। बैंकले दुवै तथ्याङ्क सँगै हेर्नुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, कारोबार संख्या बढ्नु र आर्थिक गतिविधि बढ्नु एउटै होइन। बैंकहरूले, साना भुक्तानीको वृद्धि र ठूला कारोबारको गिरावट, दुवै सँगै हेर्नुपर्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक सूचना मात्र",
+   "items": [
+    {
+     "name": "नेपाल राष्ट्र बैंक: भुक्तानी प्रणाली सूचक, कात्तिक २०८३",
+     "date": "पुस ३, २०८३"
+    },
+    {
+     "name": "बीमा पोस्ट (दीपक बिष्ट) · बैंकिङ खबर",
+     "date": "पुस ६, २०८३"
+    }
+   ],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "स्रोत, नेपाल राष्ट्र बैंकको भुक्तानी प्रणाली सूचक हो। धन्यवाद।"
+  }
+ ]
+}
