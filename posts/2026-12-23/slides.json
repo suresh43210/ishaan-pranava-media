@@ -1,0 +1,222 @@
+{
+ "series": {
+  "ig": "25-point reform · banking scorecard",
+  "tt": "२५ बुँदे सुधार · बैंकिङ प्रगति"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "25-point reform: [[2 banking tasks done]], 3 still open",
+   "sub": "Status of the five NRB-linked items, three weeks after the package was announced on 30 Nov 2026."
+  },
+  {
+   "type": "timeline",
+   "kicker": "Deadlines counted from 30 Nov 2026",
+   "title": "What NRB was asked to do",
+   "steps": [
+    {
+     "date": "30 days",
+     "text": "MSME revival loan; current accounts for NPR 10 crore+ loans",
+     "done": false
+    },
+    {
+     "date": "45 days",
+     "text": "Separate wilful from non-wilful defaulters",
+     "done": false
+    },
+    {
+     "date": "60 days",
+     "text": "First-home loans: 80%, up to 40 years",
+     "done": false
+    },
+    {
+     "date": "90 days",
+     "text": "Online bill discounting platform policy",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Done early",
+   "title": "Circular 7, dated 16 Dec 2026",
+   "items": [
+    {
+     "t": "First-home loans (item 17)",
+     "d": "Up to NPR 3 crore, 80% financing, up to 40 years, own home up to 3,000 sq ft"
+    },
+    {
+     "t": "Large-borrower current accounts (item 15)",
+     "d": "Loans above NPR 10 crore; existing borrowers comply by end-Chaitra 2083"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Still pending (as reported 22 Dec 2026)",
+   "title": "Three items not yet issued",
+   "items": [
+    {
+     "t": "MSME revival loan (item 13)",
+     "d": "30-day task; no NRB directive yet"
+    },
+    {
+     "t": "Wilful-defaulter procedure (item 8)",
+     "d": "45-day task; not issued"
+    },
+    {
+     "t": "Bill discounting platform (item 16)",
+     "d": "90-day task; in preparation"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "What bankers need answered",
+   "title": "Open design questions",
+   "items": [
+    "Revival loan: which borrowers qualify, and how is 'one-time' defined?",
+    "Wilful default: what evidence proves 'able but unwilling' to pay?",
+    "Who owns the bill discounting platform, and how are fake invoices stopped?"
+   ],
+   "note": "Day counts are from the package text; exact cut-off dates not announced."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "The hard items are [[the ones left]]",
+   "body": "Home loans and current accounts were rule changes NRB could write quickly. Revival credit and wilful-default tests need eligibility, evidence and appeal rules. A short delay is better than a vague rule that banks cannot apply consistently."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "25-point package full text, Annapurna Post",
+     "date": "30 Nov 2026"
+    },
+    {
+     "name": "NRB website: circulars list (latest Circular 7)",
+     "date": "checked 23 Dec 2026"
+    },
+    {
+     "name": "Ratopati English (Shankar Aryal)",
+     "date": "22 Dec 2026"
+    }
+   ],
+   "note": "Not investment advice. Views are personal."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "२५ बुँदे सुधार: बैंकिङका [[२ काम सकिए]], ३ बाँकी",
+   "sub": "मङ्सिर १४, २०८३ मा घोषित कार्यक्रमको बैंकिङ प्रगति",
+   "say": "नमस्कार, म इशान प्रणव। सरकारले मङ्सिर चौध गते घोषणा गरेको, पच्चीस बुँदे आर्थिक सुधार कार्यक्रममा, राष्ट्र बैंकसँग जोडिएका पाँच काममध्ये, दुई काम सकिएका छन्, तीन बाँकी छन्।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "मङ्सिर १४ बाट गन्दा",
+   "title": "राष्ट्र बैंकका काम",
+   "steps": [
+    {
+     "date": "३० दिन",
+     "text": "पुनरुत्थान कर्जा र चल्ती खाता",
+     "done": false
+    },
+    {
+     "date": "४५ दिन",
+     "text": "जानीजानी ऋण नतिर्ने छुट्याउने",
+     "done": false
+    },
+    {
+     "date": "६० दिन",
+     "text": "पहिलो घरमा ४० वर्षे कर्जा",
+     "done": false
+    },
+    {
+     "date": "९० दिन",
+     "text": "बिल डिस्काउन्टिङ नीति",
+     "done": false
+    }
+   ],
+   "say": "कार्यक्रमअनुसार, राष्ट्र बैंकले, तीस दिनदेखि नब्बे दिनभित्र, पाँच वटा व्यवस्था मिलाउनुपर्ने छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "समयअगावै सकिएका",
+   "title": "परिपत्र नं. ७, पुस १, २०८३",
+   "items": [
+    {
+     "t": "पहिलो घर कर्जा",
+     "d": "रु. ३ करोडसम्म, ८०% सम्म कर्जा, ४० वर्षसम्म अवधि"
+    },
+    {
+     "t": "ठूला ऋणीको चल्ती खाता",
+     "d": "१० करोडभन्दा बढी कर्जा; पुराना ऋणीलाई चैत मसान्तसम्म"
+    }
+   ],
+   "say": "पुस एक गतेको परिपत्रबाट, पहिलो घरका लागि चालीस वर्षसम्मको कर्जा, र दस करोडभन्दा ठूला ऋणीको चल्ती खाता, कर्जा दिने बैंकमै राख्ने व्यवस्था, लागू भइसकेको छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "पुस ७ सम्मको समाचारअनुसार",
+   "title": "अझै नआएका तीन काम",
+   "items": [
+    {
+     "t": "साना उद्यमको पुनरुत्थान कर्जा",
+     "d": "३० दिनको काम, निर्देशन आएको छैन"
+    },
+    {
+     "t": "जानीजानी ऋण नतिर्नेको कार्यविधि",
+     "d": "४५ दिनको काम, आएको छैन"
+    },
+    {
+     "t": "बिल डिस्काउन्टिङ प्लेटफर्म",
+     "d": "९० दिनको काम, तयारीमा"
+    }
+   ],
+   "say": "तर साना उद्यमीका लागि पुनरुत्थान कर्जा, जानीजानी ऋण नतिर्नेलाई छुट्याउने कार्यविधि, र बिल डिस्काउन्टिङ प्लेटफर्म, अझै आएका छैनन्।"
+  },
+  {
+   "type": "questions",
+   "kicker": "बैंकरले जान्नुपर्ने",
+   "title": "अनुत्तरित प्रश्न",
+   "items": [
+    "पुनरुत्थान कर्जा कुन ऋणीले पाउने?",
+    "जानीजानी ऋण नतिरेको कसरी प्रमाणित गर्ने?"
+   ],
+   "note": "दिनको हिसाब कार्यक्रमको पाठअनुसार हो।",
+   "say": "कुन ऋणीले पुनरुत्थान कर्जा पाउने, र जानीजानी ऋण नतिरेको कसरी प्रमाणित गर्ने, यी प्रश्नको उत्तर, अझै आएको छैन।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "कठिन काम [[बाँकी छन्]]",
+   "body": "घर कर्जा र चल्ती खाता छिटो लेख्न सकिने नियम थिए। बाँकी कामलाई योग्यता, प्रमाण र पुनरावेदनको स्पष्ट नियम चाहिन्छ। अस्पष्ट नियमभन्दा केही ढिलो तर स्पष्ट नियम राम्रो।",
+   "say": "मेरो दृष्टिकोणमा, सजिला काम सकिए, कठिन काम बाँकी छन्। केही ढिलो भए पनि, बैंकले एकनासले लागू गर्न सक्ने, स्पष्ट नियम आउनु राम्रो हुन्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक सूचना मात्र",
+   "items": [
+    {
+     "name": "२५ बुँदे कार्यक्रम पूर्णपाठ, अन्नपूर्ण पोस्ट",
+     "date": "मङ्सिर १४, २०८३"
+    },
+    {
+     "name": "नेपाल राष्ट्र बैंक वेबसाइट, परिपत्र सूची",
+     "date": "पुस ८, २०८३"
+    },
+    {
+     "name": "रातोपाटी अङ्ग्रेजी (शंकर अर्याल)",
+     "date": "पुस ७, २०८३"
+    }
+   ],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "स्रोत, सुधार कार्यक्रमको पूर्णपाठ, र नेपाल राष्ट्र बैंकको परिपत्र सूची हो। धन्यवाद।"
+  }
+ ]
+}
