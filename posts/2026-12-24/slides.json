@@ -1,0 +1,251 @@
+{
+ "series": {
+  "ig": "Startup loans · FY 2083/84",
+  "tt": "स्टार्टअप कर्जा · २०८३/८४"
+ },
+ "ig": [
+  {
+   "type": "cover",
+   "title": "3% startup loans: [[13,142 applicants]], NPR 80 crore budget",
+   "sub": "RBB, IEDI and the Deposit and Credit Guarantee Fund signed the lending MoU on 23 Dec 2026."
+  },
+  {
+   "type": "bullets",
+   "kicker": "MoU signed 23 Dec 2026",
+   "title": "Who does what",
+   "items": [
+    {
+     "t": "IEDI",
+     "d": "Coordinates, selects startups and recommends loans"
+    },
+    {
+     "t": "Rastriya Banijya Bank",
+     "d": "Inspects on site and disburses under its procedures"
+    },
+    {
+     "t": "Deposit and Credit Guarantee Fund",
+     "d": "Guarantees each loan; coverage % not published"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "kicker": "Loan terms (as reported)",
+   "title": "What a startup gets",
+   "items": [
+    {
+     "t": "NPR 5 lakh to 20 lakh",
+     "d": "At 3% interest, for 5 years"
+    },
+    {
+     "t": "No separate collateral",
+     "d": "The project itself is the security"
+    },
+    {
+     "t": "Eligibility",
+     "d": "Registered up to 10 years; turnover up to NPR 15 crore a year"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Demand vs budget",
+   "value": "400–1,600",
+   "accent": "loans",
+   "body": "NPR 80 crore funds 400 loans at the NPR 20 lakh maximum, or 1,600 at the 5 lakh minimum: about 3% to 12% of 13,142 applicants.",
+   "source": "My calculation from Gorkhapatra, 24 Dec 2026"
+  },
+  {
+   "type": "timeline",
+   "kicker": "Three earlier rounds",
+   "title": "Borrowers and amounts",
+   "steps": [
+    {
+     "date": "2080/81",
+     "text": "165 entrepreneurs, NPR 21 crore",
+     "done": true
+    },
+    {
+     "date": "2081/82",
+     "text": "600 entrepreneurs, NPR 88.66 crore",
+     "done": true
+    },
+    {
+     "date": "2082/83",
+     "text": "922 entrepreneurs, about NPR 1 arba",
+     "done": true
+    },
+    {
+     "date": "Repaid",
+     "text": "About NPR 20 crore so far, interest included",
+     "done": false
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "kicker": "What bankers should ask",
+   "title": "Not yet public",
+   "items": [
+    "What share of a loss does the guarantee fund cover?",
+    "How many earlier loans are overdue, not just how much is repaid?",
+    "Who carries the credit decision: IEDI's score or the bank's appraisal?"
+   ],
+   "note": "Five-year loans: low repayment so far is not a default rate."
+  },
+  {
+   "type": "view",
+   "label": "My view",
+   "title": "Publish the [[loan book]], not just the queue",
+   "body": "Three rounds have lent about NPR 2.1 arba. Before a fourth, IEDI and RBB should publish overdue status and guarantee claims. Without that, a 3% loan only moves risk from the startup to the guarantee fund."
+  },
+  {
+   "type": "sources",
+   "kicker": "Sources",
+   "title": "Public information only",
+   "items": [
+    {
+     "name": "Gorkhapatra Online",
+     "date": "24 Dec 2026"
+    },
+    {
+     "name": "eAarthik",
+     "date": "24 Dec 2026"
+    },
+    {
+     "name": "Onlinekhabar; Radio Nepal",
+     "date": "23 Dec 2026"
+    },
+    {
+     "name": "Kathmandu Post (Krishana Prasain)",
+     "date": "8 Jun 2026"
+    }
+   ],
+   "note": "Not investment advice. Views are personal."
+  }
+ ],
+ "tt": [
+  {
+   "type": "cover",
+   "title": "स्टार्टअप कर्जा: [[१३ हजारभन्दा बढी]] आवेदन, बजेट ८० करोड",
+   "sub": "पुस ८, २०८३ मा कर्जा प्रवाहको त्रिपक्षीय समझदारी",
+   "say": "नमस्कार, म इशान प्रणव। तीन प्रतिशत ब्याजको स्टार्टअप कर्जाका लागि, तेह्र हजारभन्दा बढी आवेदन परेका छन्, तर बजेट असी करोड रुपैयाँ मात्र छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "पुस ८, २०८३ को समझदारी",
+   "title": "कसको के जिम्मेवारी",
+   "items": [
+    {
+     "t": "औद्योगिक व्यवसाय विकास प्रतिष्ठान",
+     "d": "स्टार्टअप छनोट र कर्जा सिफारिस"
+    },
+    {
+     "t": "राष्ट्रिय वाणिज्य बैंक",
+     "d": "स्थलगत निरीक्षण र कर्जा प्रवाह"
+    },
+    {
+     "t": "निक्षेप तथा कर्जा सुरक्षण कोष",
+     "d": "हरेक कर्जाको सुरक्षण, प्रतिशत सार्वजनिक छैन"
+    }
+   ],
+   "say": "प्रतिष्ठानले स्टार्टअप छान्छ, राष्ट्रिय वाणिज्य बैंकले कर्जा दिन्छ, र सुरक्षण कोषले कर्जाको सुरक्षण गर्छ।"
+  },
+  {
+   "type": "bullets",
+   "kicker": "समाचारअनुसार सर्त",
+   "title": "उद्यमीले के पाउँछन्",
+   "items": [
+    {
+     "t": "रु. ५ लाखदेखि २० लाखसम्म",
+     "d": "३ प्रतिशत ब्याज, ५ वर्ष अवधि"
+    },
+    {
+     "t": "छुट्टै धितो चाहिँदैन",
+     "d": "परियोजना नै धितो"
+    },
+    {
+     "t": "योग्यता",
+     "d": "दर्ता भएको १० वर्षभित्र, वार्षिक कारोबार १५ करोडसम्म"
+    }
+   ],
+   "say": "योग्य उद्यमीले, पाँचदेखि बीस लाख रुपैयाँसम्म, पाँच वर्षका लागि कर्जा पाउँछन्।"
+  },
+  {
+   "type": "stat",
+   "kicker": "माग र बजेट",
+   "value": "४००–१,६००",
+   "accent": "कर्जा",
+   "body": "८० करोडले बढीमा २० लाखका ४०० वा न्यूनतम ५ लाखका १,६०० कर्जा मात्र धान्छ।",
+   "source": "मेरो हिसाब, गोरखापत्र पुस ९ का आधारमा",
+   "say": "मेरो हिसाबमा, यो बजेटले, आवेदकमध्ये करिब तीनदेखि बाह्र प्रतिशतलाई मात्र कर्जा पुग्छ।"
+  },
+  {
+   "type": "timeline",
+   "kicker": "अघिल्ला तीन वर्ष",
+   "title": "कति जनाले कति पाए",
+   "steps": [
+    {
+     "date": "२०८०/८१",
+     "text": "१६५ जना, रु. २१ करोड",
+     "done": true
+    },
+    {
+     "date": "२०८१/८२",
+     "text": "६०० जना, रु. ८८.६६ करोड",
+     "done": true
+    },
+    {
+     "date": "२०८२/८३",
+     "text": "९२२ जना, करिब रु. १ अर्ब",
+     "done": true
+    },
+    {
+     "date": "फिर्ता",
+     "text": "ब्याजसहित करिब रु. २० करोड",
+     "done": false
+    }
+   ],
+   "say": "अघिल्ला तीन वर्षमा, करिब दुई अर्ब दस करोड रुपैयाँ कर्जा गयो, फिर्ता आयो करिब बीस करोड।"
+  },
+  {
+   "type": "questions",
+   "kicker": "बैंकरले सोध्नुपर्ने",
+   "title": "अझै सार्वजनिक नभएका",
+   "items": [
+    "सुरक्षण कोषले नोक्सानीको कति प्रतिशत बेहोर्छ?",
+    "पुराना कर्जामध्ये कति भाका नाघेका छन्?"
+   ],
+   "note": "कर्जा ५ वर्षे भएकाले कम फिर्तीलाई नै डुबेको कर्जा भन्न मिल्दैन।",
+   "say": "तर सुरक्षण कोषले कति नोक्सानी बेहोर्छ, र कति कर्जाको भाका नाघ्यो, सार्वजनिक छैन।"
+  },
+  {
+   "type": "view",
+   "label": "मेरो दृष्टिकोण",
+   "title": "लाइन होइन, [[कर्जाको हिसाब]] देखाऔं",
+   "body": "नयाँ चरणअघि प्रतिष्ठान र बैंकले पुराना कर्जाको भाका र सुरक्षण दाबी सार्वजनिक गर्नुपर्छ। नत्र सस्तो कर्जाको जोखिम सुरक्षण कोषमा सर्छ।",
+   "say": "मेरो दृष्टिकोणमा, नयाँ चरणअघि, पुराना कर्जाको हिसाब सार्वजनिक हुनुपर्छ।"
+  },
+  {
+   "type": "sources",
+   "kicker": "स्रोत",
+   "title": "सार्वजनिक सूचना मात्र",
+   "items": [
+    {
+     "name": "गोरखापत्र अनलाइन",
+     "date": "पुस ९, २०८३"
+    },
+    {
+     "name": "ई-आर्थिक",
+     "date": "पुस ९, २०८३"
+    },
+    {
+     "name": "अनलाइनखबर, रेडियो नेपाल",
+     "date": "पुस ८, २०८३"
+    }
+   ],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "स्रोत, गोरखापत्र, ई-आर्थिक, र अनलाइनखबर। धन्यवाद।"
+  }
+ ]
+}
