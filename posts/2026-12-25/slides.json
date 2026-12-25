@@ -1,0 +1,62 @@
+{
+ "series": {"ig": "Bank lending capacity · Dec 2026", "tt": "बैंकको कर्जा क्षमता · पुस २०८३"},
+ "ig": [
+  {"type": "cover", "title": "Liquidity is there. [[Capital]] is the brake.", "sub": "CBFIN study, 24 Dec 2026: banks can add only about NPR 519 billion in loans, a third of what deposits allow."},
+  {"type": "stat", "kicker": "Lending headroom", "value": "33%", "accent": "usable", "body": "Deposits would support about NPR 1,560 billion more lending. Capital and CD-ratio limits cut that to about NPR 519 billion.", "source": "CBFIN via Onlinekhabar, 24 Dec 2026 (NRB data, 17 Oct 2026)"},
+  {"type": "bullets", "kicker": "20 commercial banks", "title": "Where the pressure sits", "items": [
+    {"t": "Average CAR 12.17%", "d": "9 of 20 banks below 12%"},
+    {"t": "3 banks below 8.5% core capital", "d": "Tier 1 ratio, as reported"},
+    {"t": "NPL 5.71%", "d": "About NPR 310 billion in bad loans"}]},
+  {"type": "compare", "kicker": "Not a liquidity problem", "title": "Room vs limit", "cards": [
+    {"label": "CD RATIO", "head": "69.89%", "body": "Against the NRB ceiling of 90%: deposits are not the constraint."},
+    {"label": "CAPITAL", "head": "Under 12%", "body": "Nine banks have little room before minimum capital ratios bind."}]},
+  {"type": "bullets", "kicker": "What CBFIN asks NRB", "title": "Proposed fixes", "items": [
+    {"t": "Cut the 2.5% capital buffer", "d": "To 2%: headroom about NPR 780 bn; to 1.5%: about NPR 996 bn"},
+    {"t": "Provision on collateral value", "d": "Realisable value, not a flat rate"},
+    {"t": "An asset management company", "d": "To take bad loans off bank books"}]},
+  {"type": "view", "label": "My view", "title": "Ease capital [[bank by bank]], not across the board", "body": "A buffer is meant to be used in stress, but NPLs are 5.71% and nine banks are under 12%. Any relief should come with stress tests, dividend limits and recapitalisation plans."},
+  {"type": "questions", "kicker": "Also worth asking", "title": "Is capital the only brake?", "items": [
+    "Is credit demand itself weak? NRB is asking banks why it slowed.",
+    "Would more lending go to viable sectors, or to old risks?"],
+    "note": "Private credit grew 3.4% to mid-November vs an 11% projection."},
+  {"type": "sources", "kicker": "Sources", "title": "Public information only", "items": [
+    {"name": "Onlinekhabar (CBFIN study)", "date": "24 Dec 2026"},
+    {"name": "Banking Khabar", "date": "22 & 24 Dec 2026"},
+    {"name": "Nepal News; Khabarhub", "date": "24–25 Dec 2026"},
+    {"name": "Artha Dabali (NRB data)", "date": "24 Dec 2026"}],
+   "note": "Not investment advice. Views are personal."}
+ ],
+ "tt": [
+  {"type": "cover", "title": "पैसा छ, तर [[पुँजी]]ले कर्जा रोक्यो", "sub": "बैंक तथा वित्तीय संस्था परिसंघको अध्ययन, पुस ९, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। बैंकमा पैसा प्रशस्त छ, तर पुँजीको कमीले कर्जा बढाउन सकिएको छैन।"},
+  {"type": "stat", "kicker": "थप कर्जा दिन सकिने क्षमता", "value": "३३%", "accent": "मात्र", "body": "निक्षेपका आधारमा रु. १५ खर्ब ६० अर्ब थप कर्जा सम्भव, तर पुँजी र सीडी अनुपातका सीमाले रु. ५ खर्ब १९ अर्बमा झार्छ।", "source": "परिसंघ, अनलाइनखबर पुस ९ मार्फत",
+   "say": "परिसंघको अध्ययनअनुसार, निक्षेपले पन्ध्र खर्ब साठी अर्ब रुपैयाँ थप कर्जा धान्छ, तर पुँजीको सीमाले, करिब पाँच खर्ब उन्नाइस अर्ब मात्र दिन सकिन्छ।"},
+  {"type": "bullets", "kicker": "२० वाणिज्य बैंक", "title": "दबाब कहाँ छ", "items": [
+    {"t": "औसत पुँजीकोष १२.१७%", "d": "२० मध्ये ९ बैंक १२% भन्दा तल"},
+    {"t": "३ बैंक प्राथमिक पुँजी ८.५% भन्दा तल", "d": "समाचारअनुसार"},
+    {"t": "खराब कर्जा ५.७१%", "d": "करिब रु. ३ खर्ब १० अर्ब"}],
+   "say": "बीस वाणिज्य बैंकको औसत पुँजीकोष, बाह्र दशमलव एक सात प्रतिशत छ, र नौ वटा बैंक, बाह्र प्रतिशतभन्दा तल छन्।"},
+  {"type": "compare", "kicker": "समस्या तरलता होइन", "title": "ठाउँ र सीमा", "cards": [
+    {"label": "सीडी अनुपात", "head": "६९.८९%", "body": "राष्ट्र बैंकको सीमा ९०%, निक्षेपको कमी छैन।"},
+    {"label": "पुँजीकोष", "head": "१२% भन्दा तल", "body": "नौ बैंकसँग थप कर्जाका लागि पुँजी थोरै।"}],
+   "say": "कर्जा र निक्षेपको अनुपात, उनान्सत्तरी दशमलव आठ नौ प्रतिशत मात्र छ। त्यसैले समस्या पैसाको होइन, पुँजीको हो।"},
+  {"type": "bullets", "kicker": "परिसंघको माग", "title": "प्रस्तावित उपाय", "items": [
+    {"t": "२.५% पुँजी संरक्षण बफर घटाउने", "d": "२% मा करिब रु. ७ खर्ब ८० अर्ब, १.५% मा ९ खर्ब ९६ अर्ब"},
+    {"t": "धितोको यथार्थ मूल्यमा कर्जा नोक्सानी व्यवस्था", "d": "एकै दरको सट्टा"},
+    {"t": "सम्पत्ति व्यवस्थापन कम्पनी", "d": "खराब कर्जा छुट्याउन"}],
+   "say": "परिसंघले, पुँजी संरक्षण बफर घटाउन, र खराब कर्जाका लागि, छुट्टै सम्पत्ति व्यवस्थापन कम्पनी बनाउन माग गरेको छ।"},
+  {"type": "view", "label": "मेरो दृष्टिकोण", "title": "छुट सबैलाई होइन, [[बैंक हेरेर]] दिऔं", "body": "खराब कर्जा ५.७१% र नौ बैंक १२% भन्दा तल हुँदा बफर घटाउँदा दबाब परीक्षण, लाभांश नियन्त्रण र पुँजी योजना अनिवार्य हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोणमा, पुँजीमा छुट दिनैपर्छ भने, दबाब परीक्षण, लाभांश नियन्त्रण, र पुँजी योजनासहित, बैंक हेरेर दिनुपर्छ।"},
+  {"type": "questions", "kicker": "अर्को प्रश्न", "title": "पुँजी मात्र बाधा हो?", "items": [
+    "कर्जाको माग नै कमजोर छ कि? राष्ट्र बैंकले कारण खोज्दैछ।",
+    "थप कर्जा उत्पादनशील क्षेत्रमा जान्छ कि पुरानै जोखिममा?"],
+   "note": "कात्तिकसम्म निजी क्षेत्र कर्जा ३.४% बढ्यो, अनुमान ११%।",
+   "say": "कात्तिकसम्म, निजी क्षेत्रतर्फको कर्जा, तीन दशमलव चार प्रतिशत मात्र बढेको छ। तपाईंलाई के लाग्छ, बाधा पुँजी हो कि माग?"},
+  {"type": "sources", "kicker": "स्रोत", "title": "सार्वजनिक सूचना मात्र", "items": [
+    {"name": "अनलाइनखबर (परिसंघको अध्ययन)", "date": "पुस ९, २०८३"},
+    {"name": "बैंकिङ खबर", "date": "पुस ७ र ९, २०८३"},
+    {"name": "अर्थ डबली (राष्ट्र बैंक तथ्याङ्क)", "date": "पुस ९, २०८३"}],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "स्रोत, अनलाइनखबर, बैंकिङ खबर, र अर्थ डबली। धन्यवाद।"}
+ ]
+}
