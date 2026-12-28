@@ -1,0 +1,67 @@
+{
+ "series": {"ig": "Karnali Development Bank · Refunds", "tt": "कर्णाली डेभलपमेन्ट बैंक · निक्षेप फिर्ता"},
+ "ig": [
+  {"type": "cover", "title": "Karnali refunds start [[4 January]]: small savers first", "sub": "Two years after NRB took over the troubled bank, a five-stage refund plan for individual depositors."},
+  {"type": "timeline", "kicker": "Refund schedule, individual depositors", "title": "Five stages by balance", "steps": [
+    {"date": "4 Jan 2027", "text": "Up to NPR 25,000: full amount", "done": false},
+    {"date": "12 Jan", "text": "NPR 25,001 to 50,000", "done": false},
+    {"date": "18 & 21 Jan", "text": "Up to NPR 1 lakh, then up to 2.5 lakh", "done": false},
+    {"date": "25 Jan", "text": "Above NPR 2.5 lakh", "done": false}]},
+  {"type": "stat", "kicker": "Deposits still owed", "value": "NPR 4.20", "accent": "billion", "body": "About 100,604 depositors. It was NPR 4.55 billion and 103,165 depositors when the bank was declared troubled.", "source": "Artha Dabali, 27 Dec 2026"},
+  {"type": "bullets", "kicker": "How it works", "title": "What depositors should know", "items": [
+    {"t": "Plan approved by NRB-formed management committee", "d": "Coordinator: Bishnu Kumar Bishwakarma"},
+    {"t": "Paid 10 am to 3 pm at operating branches", "d": "Five closed branches mapped to nearby ones"},
+    {"t": "Eight commercial banks put in funds", "d": "To buy part of the loan book (NRB, 17 Dec)"}]},
+  {"type": "questions", "kicker": "Not yet public", "title": "Questions the notice leaves open", "items": [
+    "Do balances above NPR 25,000 get the full amount, or a share?",
+    "When are institutional depositors paid?",
+    "Is interest paid up to the refund date?"],
+   "note": "Reports confirm 100% only for the first tier."},
+  {"type": "compare", "kicker": "Context", "title": "Insured vs owed", "cards": [
+    {"label": "INSURED", "head": "NPR 1.62 bn", "body": "Personal deposits in 82,345 accounts covered by the Deposit and Credit Guarantee Fund."},
+    {"label": "OWED", "head": "NPR 4.20 bn", "body": "Total deposit liability now. NPR 484.2 million was repaid up to mid-July 2026."}]},
+  {"type": "view", "label": "My view", "title": "A date is progress. [[Full rules]] build trust.", "body": "Paying small savers first is sensible. But the plan should state in writing what each tier receives, and when institutions are paid. Clarity now prevents queues and rumours on 4 January."},
+  {"type": "sources", "kicker": "Sources", "title": "Public information only", "items": [
+    {"name": "Onlinekhabar (RSS); Karobar Daily", "date": "27 Dec 2026"},
+    {"name": "The Himalayan Times; Artha Dabali", "date": "27 Dec 2026"},
+    {"name": "Banking Khabar; Bizmandu", "date": "24 Dec 2026"},
+    {"name": "NRB press release", "date": "17 Dec 2026"}],
+   "note": "Not investment advice. Views are personal."}
+ ],
+ "tt": [
+  {"type": "cover", "title": "कर्णाली बैंक: [[पुस २०]] देखि निक्षेप फिर्ता", "sub": "साना बचतकर्ताले पहिले, पाँच चरणमा भुक्तानी",
+   "say": "नमस्कार, म इशान प्रणव। समस्याग्रस्त कर्णाली डेभलपमेन्ट बैंकले, पुस बीस गतेदेखि, व्यक्तिगत निक्षेपकर्ताको रकम फिर्ता गर्ने भएको छ।"},
+  {"type": "timeline", "kicker": "व्यक्तिगत निक्षेपकर्ता", "title": "रकमअनुसार पाँच चरण", "steps": [
+    {"date": "पुस २०", "text": "२५ हजारसम्म: पूरै रकम", "done": false},
+    {"date": "पुस २८", "text": "२५ हजारदेखि ५० हजारसम्म", "done": false},
+    {"date": "माघ ४ र ७", "text": "१ लाखसम्म, अनि अढाई लाखसम्म", "done": false},
+    {"date": "माघ ११", "text": "अढाई लाखभन्दा बढी", "done": false}],
+   "say": "पच्चीस हजार रुपैयाँसम्म हुनेले, पुस बीसदेखि पूरै रकम पाउनेछन्। त्यसपछि पुस अठ्ठाइस, माघ चार, माघ सात, र माघ एघारदेखि, ठूला रकमको पालो आउँछ।"},
+  {"type": "stat", "kicker": "तिर्न बाँकी निक्षेप", "value": "रु. ४.२०", "accent": "अर्ब", "body": "करिब १ लाख ६०४ निक्षेपकर्ता। समस्याग्रस्त घोषणा हुँदा रु. ४ अर्ब ५५ करोड र १ लाख ३ हजार १६५ जना थिए।", "source": "अर्थ डबली, पुस १२, २०८३",
+   "say": "बैंकमा अझै करिब चार अर्ब बीस करोड रुपैयाँ निक्षेप बाँकी छ, र निक्षेपकर्ता एक लाखभन्दा बढी छन्।"},
+  {"type": "bullets", "kicker": "कसरी पाइन्छ", "title": "निक्षेपकर्ताले जान्नुपर्ने", "items": [
+    {"t": "राष्ट्र बैंकले गठन गरेको व्यवस्थापन समूहले योजना पारित गर्‍यो", "d": "संयोजक: विष्णुकुमार विश्वकर्मा"},
+    {"t": "बिहान १० देखि दिउँसो ३ बजेसम्म भुक्तानी", "d": "बन्द ५ शाखाका ग्राहक नजिकको शाखामा"},
+    {"t": "आठ वाणिज्य बैंकले रकम राखे", "d": "कर्जा किन्नका लागि, पुस २ को सूचनाअनुसार"}],
+   "say": "योजना राष्ट्र बैंकले गठन गरेको व्यवस्थापन समूहले पारित गरेको हो। भुक्तानी, बिहान दस बजेदेखि दिउँसो तीन बजेसम्म हुनेछ।"},
+  {"type": "questions", "kicker": "अझै सार्वजनिक नभएका", "title": "अनुत्तरित प्रश्न", "items": [
+    "२५ हजारभन्दा माथिकाले पूरै पाउँछन् कि अंश मात्र?",
+    "संस्थागत निक्षेपकर्ताले कहिले पाउँछन्?",
+    "फिर्ता हुने दिनसम्मको ब्याज पाइन्छ कि पाइँदैन?"],
+   "note": "समाचारमा पूरै रकमको पुष्टि पहिलो चरणको मात्र छ।",
+   "say": "तर, पच्चीस हजारभन्दा माथिको रकम पूरै फिर्ता हुन्छ कि हुँदैन, संस्थागत निक्षेपकर्ताको के हुन्छ, र ब्याजबारे, अझै स्पष्ट छैन।"},
+  {"type": "compare", "kicker": "सन्दर्भ", "title": "सुरक्षित र बाँकी रकम", "cards": [
+    {"label": "सुरक्षित", "head": "रु. १.६२ अर्ब", "body": "निक्षेप तथा कर्जा सुरक्षण कोषमा ८२,३४५ व्यक्तिगत खाता।"},
+    {"label": "बाँकी", "head": "रु. ४.२० अर्ब", "body": "असार मसान्तसम्म रु. ४८ करोड ४२ लाख फिर्ता भइसकेको।"}],
+   "say": "एक अर्ब बयासी करोड रुपैयाँको व्यक्तिगत निक्षेप, सुरक्षण कोषमा सुरक्षित छ। असार मसान्तसम्म, करिब अठचालीस करोड रुपैयाँ फिर्ता भइसकेको थियो।"},
+  {"type": "view", "label": "मेरो दृष्टिकोण", "title": "मिति आयो, अब [[स्पष्ट नियम]] चाहियो", "body": "साना बचतकर्तालाई पहिले दिनु उचित हो। तर कुन चरणले कति पाउँछ, र संस्थाले कहिले पाउँछन्, लिखित रूपमा सार्वजनिक हुनुपर्छ।",
+   "say": "मेरो दृष्टिकोण: साना बचतकर्तालाई पहिले दिनु उचित हो। तर कुन चरणले कति पाउँछ, त्यो लिखित रूपमा सार्वजनिक भए, लाइन र अफवाह दुवै घट्छन्।"},
+  {"type": "sources", "kicker": "स्रोत", "title": "सार्वजनिक सूचना मात्र", "items": [
+    {"name": "अनलाइनखबर (रासस); कारोबार", "date": "पुस १२, २०८३"},
+    {"name": "द हिमालयन टाइम्स; अर्थ डबली", "date": "पुस १२, २०८३"},
+    {"name": "बैंकिङ खबर; बिजमाण्डू", "date": "पुस ९, २०८३"},
+    {"name": "राष्ट्र बैंक प्रेस विज्ञप्ति", "date": "पुस २, २०८३"}],
+   "note": "लगानी सल्लाह होइन। विचार व्यक्तिगत हुन्।",
+   "say": "यो जानकारी सार्वजनिक समाचार र सूचनामा आधारित छ। धन्यवाद।"}
+ ]
+}
