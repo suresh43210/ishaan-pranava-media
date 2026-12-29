@@ -1,0 +1,62 @@
+{
+ "series": {"ig": "Hundi and mule accounts · Dec 2026", "tt": "हुण्डी र बैंक खाता · पुस २०८३"},
+ "ig": [
+  {"type": "cover", "title": "Your account, [[their hundi]]", "sub": "NRB warning, 29 Dec 2026: lending your bank account for hundi can mean a frozen account and a banking-offence case."},
+  {"type": "stat", "kicker": "FIU-Nepal, 2 Jan 2025 to 16 Jul 2026", "value": "1,672", "accent": "hundi reports", "body": "Out of 15,815 suspicious transaction and activity reports, 10.57% were linked to hundi.", "source": "FIU-Nepal Strategic Analysis Report on Hundi, Nov 2026"},
+  {"type": "bullets", "kicker": "Who reported them", "title": "Banks are the front line", "items": [
+    {"t": "Commercial banks: 1,503", "d": "89.89% of hundi reports"},
+    {"t": "Development banks: 120", "d": "Finance companies 28"},
+    {"t": "Remittance firms: 13", "d": "Payment service providers 8"}]},
+  {"type": "compare", "kicker": "The new-account pattern", "title": "Risk shows up early", "cards": [
+    {"label": "WITHIN 1 YEAR", "head": "About 40%", "body": "of hundi reports came within a year of the account being opened."},
+    {"label": "WITHIN 3 MONTHS", "head": "About 9.5%", "body": "were reported within three months of opening."}]},
+  {"type": "bullets", "kicker": "What NRB warned on 29 Dec 2026", "title": "Acts that put you at risk", "items": [
+    {"t": "Taking a stranger's deposit", "d": "and forwarding it to another account"},
+    {"t": "Lending your account for commission", "d": "or sharing mobile banking access"},
+    {"t": "Unusually large flows", "d": "that you cannot explain"}]},
+  {"type": "bullets", "kicker": "Possible consequences", "title": "Not a small favour", "items": [
+    {"t": "Account frozen", "d": "and loss of banking services"},
+    {"t": "Banking-offence case", "d": "under prevailing law"},
+    {"t": "Financial investigation", "d": "even if you did not know the source"}]},
+  {"type": "view", "label": "My view", "title": "Fight hundi at [[account opening]]", "body": "If 40% of reports come in year one, the first twelve months deserve tighter monitoring. Tell every new customer, in plain words, that renting out an account is a crime, not a side income."},
+  {"type": "sources", "kicker": "Sources", "title": "Public information only", "items": [
+    {"name": "FIU-Nepal hundi report (nrb.org.np)", "date": "Nov 2026"},
+    {"name": "Banking Khabar (NRB message)", "date": "29 Dec 2026"},
+    {"name": "Himalayan Times (Sandeep Sen)", "date": "29 Nov 2026"},
+    {"name": "Beema Post (Dipak Bist)", "date": "29 Nov 2026"}],
+   "note": "Complaints: gunaso.nrb.org.np. Views are personal."}
+ ],
+ "tt": [
+  {"type": "cover", "title": "तपाईंको खाता, [[अरूको हुण्डी]]", "sub": "राष्ट्र बैंकको चेतावनी, पुस १४, २०८३",
+   "say": "नमस्कार, म इशान प्रणव। आफ्नो बैंक खाता हुण्डीका लागि अरूलाई चलाउन दिँदा, खाता रोक्का हुनसक्छ, र मुद्दा पनि लाग्न सक्छ।"},
+  {"type": "stat", "kicker": "वित्तीय जानकारी इकाईको प्रतिवेदन", "value": "१,६७२", "accent": "हुण्डी शङ्का", "body": "पुस १८, २०८१ देखि असार २०८३ सम्मका १५,८१५ शङ्कास्पद कारोबार प्रतिवेदनमध्ये १०.५७ प्रतिशत हुण्डीसँग जोडिएका।", "source": "वित्तीय जानकारी इकाई, मङ्सिर २०८३",
+   "say": "वित्तीय जानकारी इकाईका अनुसार, पन्ध्र हजार आठ सय पन्ध्र शङ्कास्पद कारोबार प्रतिवेदनमध्ये, एक हजार छ सय बहत्तर हुण्डीसँग जोडिएका छन्।"},
+  {"type": "bullets", "kicker": "कसले प्रतिवेदन गरे", "title": "बैंक नै पहिलो मोर्चा", "items": [
+    {"t": "वाणिज्य बैंक: १,५०३", "d": "हुण्डी प्रतिवेदनको करिब ९० प्रतिशत"},
+    {"t": "विकास बैंक: १२०", "d": "वित्त कम्पनी २८"},
+    {"t": "रेमिट्यान्स कम्पनी: १३", "d": "भुक्तानी सेवा प्रदायक ८"}],
+   "say": "यीमध्ये, एक हजार पाँच सय तीन प्रतिवेदन, वाणिज्य बैंकले गरेका हुन्, अर्थात करिब नब्बे प्रतिशत।"},
+  {"type": "compare", "kicker": "नयाँ खातामा जोखिम", "title": "जोखिम चाँडै देखिन्छ", "cards": [
+    {"label": "एक वर्षभित्र", "head": "करिब ४०%", "body": "खाता खोलेको एक वर्षभित्रै हुण्डीको शङ्कामा प्रतिवेदन।"},
+    {"label": "तीन महिनाभित्र", "head": "करिब ९.५%", "body": "खाता खोलेको तीन महिनाभित्रै प्रतिवेदन।"}],
+   "say": "करिब चालीस प्रतिशत प्रतिवेदन, खाता खोलेको एक वर्षभित्रै परेका छन्। नयाँ खाता नै बढी प्रयोग भएको देखिन्छ।"},
+  {"type": "bullets", "kicker": "राष्ट्र बैंकको चेतावनी", "title": "यस्ता काम नगर्नुहोस्", "items": [
+    {"t": "नचिनेकाको पैसा जम्मा गरी अर्को खातामा पठाउने", "d": ""},
+    {"t": "कमिसन लिएर खाता प्रयोग गर्न दिने", "d": "मोबाइल बैंकिङ र ओटीपी पनि नदिने"},
+    {"t": "स्रोत नखुलेको ठूलो कारोबार", "d": ""}],
+   "say": "नचिनेको मान्छेको पैसा जम्मा गरेर अर्को खातामा पठाउने, र कमिसन लिएर खाता चलाउन दिने काम, जोखिमपूर्ण छन्।"},
+  {"type": "bullets", "kicker": "के हुनसक्छ", "title": "सानो सहयोग होइन", "items": [
+    {"t": "बैंक खाता रोक्का", "d": "बैंकिङ सेवाबाट वञ्चित"},
+    {"t": "बैंकिङ कसुरको मुद्दा", "d": "प्रचलित कानुनअनुसार कारबाही"},
+    {"t": "वित्तीय अनुसन्धान", "d": "स्रोत थाहा नभए पनि"}],
+   "say": "यस्तो कारोबारमा संलग्न देखिए, खाता रोक्का हुन्छ, बैंकिङ कसुरको मुद्दा लाग्न सक्छ, र वित्तीय अनुसन्धान पनि हुनसक्छ।"},
+  {"type": "view", "label": "मेरो दृष्टिकोण", "title": "हुण्डी रोक्ने ठाउँ [[खाता खोल्ने बेला]]", "body": "पहिलो वर्षमै ४० प्रतिशत प्रतिवेदन आउँछन् भने नयाँ खाताको निगरानी कडा हुनुपर्छ। खाता भाडामा दिनु कमाइ होइन, अपराध हो भनेर ग्राहकलाई सुरुमै बताऔं।",
+   "say": "मेरो दृष्टिकोणमा, नयाँ खाताको पहिलो वर्ष, कडा निगरानी हुनुपर्छ। खाता भाडामा दिनु कमाइ होइन, अपराध हो।"},
+  {"type": "sources", "kicker": "स्रोत", "title": "सार्वजनिक सूचना मात्र", "items": [
+    {"name": "वित्तीय जानकारी इकाई, हुण्डी प्रतिवेदन", "date": "मङ्सिर २०८३"},
+    {"name": "बैंकिङ खबर (राष्ट्र बैंकको सन्देश)", "date": "पुस १४, २०८३"},
+    {"name": "हिमालयन टाइम्स, बीमा पोस्ट", "date": "मङ्सिर १३, २०८३"}],
+   "note": "उजुरी: gunaso.nrb.org.np · ०१-५७१९६०५",
+   "say": "शङ्कास्पद कारोबार देखे, आफ्नो बैंक वा राष्ट्र बैंकको गुनासो पोर्टलमा जानकारी दिनुहोस्। धन्यवाद।"}
+ ]
+}
