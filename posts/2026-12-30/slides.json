@@ -1,0 +1,68 @@
+{
+ "series": {"ig": "NRB Circular 8 · Flood relief · Dec 2026", "tt": "बाढी प्रभावित ऋणीलाई राहत · पुस २०८३"},
+ "ig": [
+  {"type":"cover","title":"Flood relief: [[time, not a write-off]]","sub":"NRB Circular 8, 28 Dec 2026: what banks can now offer borrowers hit by the Rasuwa–Bhotekoshi flood."},
+  {"type":"bullets","kicker":"Step one: classify the damage","title":"Three tiers of borrowers","items":[
+    {"t":"Full or severe","d":"Over 50% physical damage or income loss; borrower dead or missing"},
+    {"t":"Partial","d":"20–50% damage; collateral value down by up to 75%"},
+    {"t":"Minor","d":"Income down by up to 20% through linked businesses"}]},
+  {"type":"bullets","kicker":"Repayment relief","title":"More time to pay","items":[
+    {"t":"Defer instalments","d":"To end-Asar 2084 (mid-July 2027); each bank's board sets criteria"},
+    {"t":"Restructure severe cases","d":"Grace periods not counted as restructuring"},
+    {"t":"Overdue loans","d":"Can be restructured after a set share of interest is collected"}]},
+  {"type":"bullets","kicker":"Fresh money to restart","title":"New lending allowed","items":[
+    {"t":"Up to 20% above existing limit","d":"Premium of up to 0.5 pp over base rate"},
+    {"t":"Paid to suppliers, staff","d":"Up to six months' salary straight to employees' accounts"},
+    {"t":"Vehicles destroyed or washed away","d":"Replacement loans up to 80% of value"}]},
+  {"type":"compare","kicker":"Two circulars","title":"Banks vs microfinance","cards":[
+    {"label":"CLASS A, B, C","head":"Up to 20% extra","body":"Above the existing loan limit, for borrowers who can restart."},
+    {"label":"MICROFINANCE (D)","head":"Up to 50% extra","body":"Must return to the original limit within three years."}]},
+  {"type":"timeline","kicker":"Key dates","title":"How long the relief runs","steps":[
+    {"date":"28 Dec 2026","text":"Circular 8 issued (Poush 13, 2083)","done":true},
+    {"date":"Mid-July 2027","text":"End-Asar 2084: deferral and restructuring window","done":false},
+    {"date":"Mid-July 2028","text":"End-Asar 2085: provisioning and bad-loan classification relief ends","done":false}]},
+  {"type":"view","label":"My view","title":"The test is [[consistency]]","body":"Boards set the criteria, so similar damage could get different treatment at different banks. A shared damage checklist and regular disclosure of relief granted would stop relief from hiding losses until 2028."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"NRB website, Circular 8 (A, B, C) 2083/84","date":"28 Dec 2026"},
+    {"name":"Beema Post (Dipak Bist)","date":"29 Dec 2026"},
+    {"name":"Artha Dabali","date":"29 Dec 2026"},
+    {"name":"Banking Khabar (microfinance)","date":"29 Dec 2026"}],
+   "note":"Views are personal. Not financial advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"बाढी प्रभावित ऋणीलाई [[राहत]]","sub":"राष्ट्र बैंकको परिपत्र ८, पुस १३, २०८३","say":"नमस्कार, म इशान प्रणव। रसुवा, भोटेकोशी बाढी प्रभावित ऋणीका लागि, नेपाल राष्ट्र बैंकले पुस तेह्र गते, विशेष राहत दिएको छ।"},
+  {"type":"bullets","kicker":"पहिलो काम: क्षतिको वर्गीकरण","title":"ऋणी तीन वर्गमा","items":[
+    {"t":"पूर्ण वा गम्भीर क्षति","d":"५० प्रतिशतभन्दा बढी क्षति, ऋणीको मृत्यु वा बेपत्ता"},
+    {"t":"आंशिक क्षति","d":"२० देखि ५० प्रतिशतसम्म क्षति"},
+    {"t":"सामान्य क्षति","d":"आम्दानी २० प्रतिशतसम्म घटेको"}],
+   "say":"ऋणीलाई क्षतिका आधारमा, पूर्ण वा गम्भीर, आंशिक, र सामान्य, गरी तीन वर्गमा छुट्याइनेछ।"},
+  {"type":"bullets","kicker":"किस्ता भुक्तानीमा राहत","title":"तिर्न थप समय","items":[
+    {"t":"किस्ता सार्न सकिने","d":"२०८४ असार मसान्तसम्म"},
+    {"t":"गम्भीर क्षतिमा पुनर्संरचना","d":"छुट अवधिलाई पुनर्संरचना नमानिने"},
+    {"t":"भाखा नाघेको कर्जा","d":"तोकिएको ब्याज लिएर पुनर्संरचना"}],
+   "say":"कर्जाको किस्ता, दुई हजार चौरासी असार मसान्तसम्म सार्न सकिनेछ। गम्भीर क्षति भएका ऋणीको कर्जा, पुनर्संरचना गर्न पनि सकिनेछ।"},
+  {"type":"bullets","kicker":"फेरि सुरु गर्न थप कर्जा","title":"नयाँ कर्जाको सुविधा","items":[
+    {"t":"साविक सीमाको २० प्रतिशतसम्म थप","d":"आधार दरमा बढीमा ०.५ प्रतिशत बिन्दु थप"},
+    {"t":"छ महिनासम्मको तलब","d":"कामदारकै खातामा सिधै"},
+    {"t":"नष्ट वा बगेका सवारी साधन","d":"मूल्यको ८० प्रतिशतसम्म कर्जा"}],
+   "say":"साविक कर्जा सीमाको बीस प्रतिशतसम्म, थप कर्जा पाइनेछ। यसको ब्याज, आधार दरभन्दा बढीमा आधा प्रतिशत बिन्दुमात्र बढी हुनेछ।"},
+  {"type":"compare","kicker":"दुई छुट्टै परिपत्र","title":"बैंक र लघुवित्त","cards":[
+    {"label":"क, ख, ग वर्ग","head":"२०% सम्म थप","body":"साविक कर्जा सीमाभन्दा माथि।"},
+    {"label":"लघुवित्त","head":"५०% सम्म थप","body":"तीन वर्षभित्र साविक सीमामा फर्काउनुपर्ने।"}],
+   "say":"लघुवित्तका ऋणीले भने, पचास प्रतिशतसम्म थप कर्जा पाउन सक्नेछन्, जुन तीन वर्षभित्र साविक सीमामा फर्काउनुपर्नेछ।"},
+  {"type":"timeline","kicker":"मुख्य मिति","title":"राहत कहिलेसम्म","steps":[
+    {"date":"पुस १३, २०८३","text":"परिपत्र जारी","done":true},
+    {"date":"असार मसान्त, २०८४","text":"किस्ता सार्ने र पुनर्संरचनाको अवधि","done":false},
+    {"date":"असार मसान्त, २०८५","text":"कर्जा नोक्सानी व्यवस्थामा छुट","done":false}],
+   "say":"कर्जा नोक्सानी व्यवस्था, र खराब कर्जा वर्गीकरणमा दिइएको छुट, दुई हजार पचासी असार मसान्तसम्म रहनेछ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"मुख्य कुरा [[एकरूपता]]","body":"मापदण्ड हरेक बैंकको सञ्चालक समितिले बनाउने भएकाले, उस्तै क्षतिमा फरक व्यवहार हुनसक्छ। साझा क्षति मूल्याङ्कन सूची र नियमित सार्वजनिक विवरण चाहिन्छ।",
+   "say":"मेरो दृष्टिकोणमा, उस्तै क्षति भएका ऋणीले, फरक बैंकमा फरक व्यवहार पाउनु हुँदैन। त्यसैले, साझा क्षति मूल्याङ्कन सूची आवश्यक छ।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"नेपाल राष्ट्र बैंक, परिपत्र ८","date":"पुस १३, २०८३"},
+    {"name":"बीमा पोस्ट (दीपक बिष्ट)","date":"पुस १४, २०८३"},
+    {"name":"अर्थ डबली","date":"पुस १४, २०८३"},
+    {"name":"बैंकिङ खबर","date":"पुस १४, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्।",
+   "say":"प्रभावित ऋणीले, आफ्नो बैंकमा सम्पर्क गरी, निवेदन दिनुहोला। यस विषयमा तपाईंको धारणा, प्रतिक्रियामा लेख्नुहोस्।"}
+ ]
+}
