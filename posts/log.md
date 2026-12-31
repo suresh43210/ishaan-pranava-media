@@ -49,3 +49,4 @@ Check this before choosing a topic. Do not repeat a topic from the last 14 days 
 | 2026-11-17 | ओटीपी ठगीका ५ संकेत (~60s) | posts/2026-11-w1/otp_signs.mp4 | TikTok 09:15, FB Reel 09:30, YT Short 15:30 | Scheduled |
 | 2026-11-17 | 1247 hotline EN (~54s) | posts/2026-11-w1/hotline1247_en.mp4 | IG Reel 17:30 | Scheduled |
 | 2026-11-15 | अड्किएको एटीएम रकम: भ्रम र तथ्य (89s) | posts/2026-11-15/atm-adkiyeko-rakam.mp4 | TikTok 09:15, FB Reel 09:30, YT Short 15:30 | Scheduled |
+| 2027-01-01 | AI र बैंक साइबर आक्रमण (3:34) | posts/2027-01-01/cyber-attack-3m33.mp4 | YT video, FB video, TikTok, IG Reel, LinkedIn — all 07:30 | Scheduled |
