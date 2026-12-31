@@ -1,0 +1,50 @@
+{
+ "series": {"ig": "NRB · Microfinance guideline · Dec 2026", "tt": "लघुवित्त कर्जाको नयाँ मापदण्ड · पुस २०८३"},
+ "ig": [
+  {"type":"cover","title":"Microfinance: [[back to the poor]]","sub":"NRB's new guideline (29 Dec 2026) sets who MFIs should lend to, how much, and a first-ever cap on voluntary savings."},
+  {"type":"stat","kicker":"The core rule","value":"60%","accent":"of loans","body":"MFIs must lend at least 60% of total loans to the target group: families with annual income below NPR 5 lakh. Deadline: end-Asar 2086 (mid-July 2029).","source":"Beema Post, Banking Khabar, 29 Dec 2026"},
+  {"type":"bullets","kicker":"New loan ceilings","title":"Three types of loan","items":[
+    {"t":"Family guarantee: NPR 2 lakh","d":"Was NPR 25,000; +1 lakh after one year of good repayment"},
+    {"t":"Group guarantee: NPR 5 lakh","d":"+2 lakh after two years of good repayment"},
+    {"t":"Collateral micro-enterprise: NPR 15 lakh","d":"Per person, for farming or business"}]},
+  {"type":"compare","kicker":"First-ever savings cap","title":"Voluntary savings","cards":[
+    {"label":"UP TO NPR 5 LAKH","head":"Allowed","body":"Compulsory, pension and regulator-directed accounts are outside the cap."},
+    {"label":"ABOVE NPR 5 LAKH","head":"No new loan","body":"MFI must tell the member to move the excess elsewhere."}]},
+  {"type":"bullets","kicker":"Before lending","title":"Checks MFIs must do","items":[
+    {"t":"Credit Information Centre","d":"Check records and the borrower's self-declaration"},
+    {"t":"Cash flow and business plan","d":"Assess repayment capacity, not just the group"},
+    {"t":"Use of loan","d":"Monitor at least every six months"}]},
+  {"type":"view","label":"My view","title":"Bigger loans need [[better data]]","body":"An eight-fold rise in the family-guarantee ceiling helps genuine micro-entrepreneurs, but it raises unsecured exposure. The 60% rule will only work if family income is verified, not just declared."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"Beema Post (Dipak Bist), NRB guideline","date":"29 Dec 2026"},
+    {"name":"Banking Khabar","date":"29 Dec 2026"},
+    {"name":"Bizmandu (Akash Bogati)","date":"29 Dec 2026"},
+    {"name":"Onlinekhabar English (Sangita Shrestha)","date":"30 Dec 2026"}],
+   "note":"Views are personal. Not financial advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"लघुवित्त कर्जाको [[नयाँ मापदण्ड]]","sub":"नेपाल राष्ट्र बैंकको मार्गदर्शन, पुस १४, २०८३","say":"नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले पुस चौध गते, लघुवित्त कर्जाका लागि नयाँ मार्गदर्शन जारी गरेको छ।"},
+  {"type":"stat","kicker":"मुख्य नियम","value":"६०%","accent":"कर्जा","body":"वार्षिक पारिवारिक आय ५ लाख रुपैयाँभन्दा कम भएका लक्षित वर्गलाई। २०८६ असार मसान्तसम्म पुर्‍याउनुपर्ने।","source":"बीमा पोस्ट, बैंकिङ खबर, पुस १४","say":"लघुवित्तले कुल कर्जाको कम्तीमा साठी प्रतिशत, वार्षिक पारिवारिक आय पाँच लाख रुपैयाँभन्दा कम भएका परिवारलाई दिनुपर्नेछ। यो लक्ष्य दुई हजार छयासी असार मसान्तसम्म पुर्‍याउनुपर्छ।"},
+  {"type":"bullets","kicker":"कर्जाको नयाँ सीमा","title":"तीन किसिमका कर्जा","items":[
+    {"t":"पारिवारिक जमानी: २ लाख","d":"पहिले २५ हजार; एक वर्ष नियमित तिरे थप १ लाख"},
+    {"t":"सामूहिक जमानी: ५ लाख","d":"दुई वर्ष नियमित तिरे थप २ लाख"},
+    {"t":"धितोमा लघु उद्यम: १५ लाख","d":"प्रति व्यक्ति, कृषि वा व्यवसायका लागि"}],
+   "say":"पारिवारिक जमानीमा पच्चीस हजारको सट्टा, अब दुई लाख रुपैयाँसम्म कर्जा पाइन्छ। सामूहिक जमानीमा पाँच लाख, र धितोमा लघु उद्यम कर्जा पन्ध्र लाख रुपैयाँसम्म पाइन्छ।"},
+  {"type":"compare","kicker":"पहिलो पटक बचतमा सीमा","title":"स्वेच्छिक बचत","cards":[
+    {"label":"५ लाखसम्म","head":"राख्न पाइने","body":"अनिवार्य बचत र पेन्सन खाता यो सीमामा पर्दैनन्।"},
+    {"label":"५ लाखभन्दा बढी","head":"नयाँ कर्जा नपाइने","body":"बढी रकम अन्यत्र सार्न सदस्यलाई जानकारी दिनुपर्ने।"}],
+   "say":"स्वेच्छिक बचतमा पहिलो पटक पाँच लाख रुपैयाँको सीमा तोकिएको छ। यसभन्दा बढी बचत हुने सदस्यले, लघुवित्तबाट नयाँ कर्जा पाउँदैनन्।"},
+  {"type":"bullets","kicker":"कर्जा दिनुअघि","title":"लघुवित्तले गर्नुपर्ने जाँच","items":[
+    {"t":"कर्जा सूचना केन्द्रको अभिलेख","d":"ऋणीको स्वघोषणासमेत हेर्ने"},
+    {"t":"नगद प्रवाह र व्यवसाय योजना","d":"तिर्न सक्ने क्षमता मूल्याङ्कन"},
+    {"t":"कर्जाको सदुपयोग","d":"कम्तीमा छ महिनामा अनुगमन"}],
+   "say":"कर्जा दिनुअघि, कर्जा सूचना केन्द्रको अभिलेख र तिर्न सक्ने क्षमता जाँच्नुपर्छ। कर्जाको सदुपयोग, कम्तीमा छ महिनामा एक पटक अनुगमन गर्नुपर्छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"ठूलो कर्जालाई [[भरपर्दो तथ्याङ्क]] चाहिन्छ","body":"जमानीको सीमा आठ गुणा बढ्दा साना उद्यमीलाई सहज हुन्छ, तर धितोविनाको जोखिम पनि बढ्छ। पारिवारिक आय घोषणामा मात्र होइन, प्रमाणमा आधारित हुनुपर्छ।","say":"मेरो दृष्टिकोणमा, जमानीको सीमा आठ गुणा बढ्दा धितोविनाको जोखिम पनि बढ्छ। त्यसैले पारिवारिक आयको प्रमाण भरपर्दो हुनुपर्छ। तपाईंको विचार प्रतिक्रियामा लेख्नुहोस्।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"बीमा पोस्ट (दीपक बिष्ट)","date":"पुस १४, २०८३"},
+    {"name":"बैंकिङ खबर","date":"पुस १४, २०८३"},
+    {"name":"बिजमाण्डु (आकाश बोगटी)","date":"पुस १४, २०८३"},
+    {"name":"अनलाइनखबर अंग्रेजी","date":"पुस १५, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"यो जानकारी सार्वजनिक समाचार स्रोतमा आधारित छ। धन्यवाद।"}
+ ]
+}
