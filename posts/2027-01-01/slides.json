@@ -1,0 +1,55 @@
+{
+ "series": {"ig": "NRB · Liquidity cost · FY 2083/84", "tt": "अधिक तरलताको लागत · पुस २०८३"},
+ "ig": [
+  {"type":"cover","title":"The [[price]] of idle bank money","sub":"NRB expects to pay banks over NPR 36.5 billion in interest this fiscal year just to absorb their excess liquidity."},
+  {"type":"stat","kicker":"Interest cost, FY 2083/84","value":"NPR 36.5","accent":"billion+","body":"Set aside for liquidity management this year, on the assumption that private credit grows 11%. NRB says it may fall short if lending stays weak.","source":"Kantipur (Bijayraj Khanal), 30 Dec 2026"},
+  {"type":"timeline","kicker":"A fast-rising bill","title":"NRB interest on absorption","steps":[
+    {"date":"Two years ago","text":"NPR 9.02 billion","done":true},
+    {"date":"FY 2082/83","text":"NPR 22.82 billion (budget was 19.5 billion)","done":true},
+    {"date":"FY 2083/84","text":"NPR 36.5 billion+ allocated","done":false}]},
+  {"type":"bullets","kicker":"Why the surplus","title":"Deposits outrun loans","items":[
+    {"t":"Deposits NPR 8.53 trillion","d":"Loans NPR 6.18 trillion (to Poush 2, mid-Dec 2026)"},
+    {"t":"Private credit +8.8%","d":"Through Kartik, against the 11% NRB assumed"},
+    {"t":"About NPR 1.1 trillion parked at NRB","d":"Still due back to the banking system"}]},
+  {"type":"timeline","kicker":"Absorption in nine days","title":"NRB's recent operations","steps":[
+    {"date":"23 Dec","text":"NPR 25 bn one-year NRB bond","done":true},
+    {"date":"29 Dec","text":"NPR 25 bn one-year NRB bond","done":true},
+    {"date":"31 Dec","text":"NPR 25 bn one-year NRB bond","done":true},
+    {"date":"1 Jan","text":"NPR 100 bn one-month deposit collection bid","done":true}]},
+  {"type":"compare","kicker":"Rates in the chain","title":"Who earns what","cards":[
+    {"label":"BANKS AT NRB","head":"2.75–3%","body":"What banks earn on funds parked with the central bank."},
+    {"label":"DEPOSITORS","head":"3.03% vs 6.08%","body":"Average deposit rate against inflation: a negative real return."}]},
+  {"type":"view","label":"My view","title":"Absorption [[buys time]], not credit","body":"The interest bill is the visible cost of weak loan demand. It reduces what the central bank earns, and it keeps growing until credit picks up. The fix lies in bankable projects and borrower confidence, not in more auctions."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"NRB website notices (bond, deposit collection)","date":"31 Dec 2026 · 1 Jan 2027"},
+    {"name":"Kantipur (Bijayraj Khanal)","date":"30 Dec 2026"},
+    {"name":"Banking Khabar","date":"31 Dec 2026"},
+    {"name":"Artha Dabali","date":"31 Dec 2026"}],
+   "note":"Views are personal. Not financial advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"थुप्रिएको पैसाको [[मूल्य]]","sub":"बैंकको अधिक तरलता खिच्न राष्ट्र बैंकले यस वर्ष ब्याज तिर्ने","say":"नमस्कार, म इशान प्रणव। बैंकमा थुप्रिएको पैसा खिच्न, नेपाल राष्ट्र बैंकले यस आर्थिक वर्ष ठूलो रकम ब्याजमा खर्च गर्दैछ।"},
+  {"type":"stat","kicker":"यस वर्षको ब्याज खर्च","value":"३६.५","accent":"अर्ब+","body":"तरलता व्यवस्थापनका लागि छुट्याइएको रकम। निजी क्षेत्रको कर्जा ११ प्रतिशत बढ्ने अनुमानमा आधारित।","source":"कान्तिपुर, पुस १५, २०८३","say":"राष्ट्र बैंकले यस वर्ष, छत्तीस अर्ब पचास करोड रुपैयाँभन्दा बढी ब्याज खर्च हुने अनुमान गरेको छ। कर्जा कमजोर रहे, यो रकम पनि अपुग हुनसक्ने बताइएको छ।"},
+  {"type":"timeline","kicker":"तीव्र गतिमा बढ्दो खर्च","title":"तरलता खिच्दा तिरेको ब्याज","steps":[
+    {"date":"दुई वर्षअघि","text":"९ अर्ब २ करोड","done":true},
+    {"date":"आव २०८२/८३","text":"२२ अर्ब ८२ करोड","done":true},
+    {"date":"आव २०८३/८४","text":"३६ अर्ब ५० करोडभन्दा बढी","done":false}],
+   "say":"दुई वर्षअघि यस्तो खर्च नौ अर्ब दुई करोड थियो। गत वर्ष बाइस अर्ब बयासी करोड पुग्यो, र यस वर्ष छत्तीस अर्बभन्दा माथि जाँदैछ।"},
+  {"type":"bullets","kicker":"किन थुप्रियो पैसा","title":"निक्षेप बढ्यो, कर्जा सुस्त","items":[
+    {"t":"निक्षेप ८५ खर्ब ३० अर्ब","d":"कर्जा ६१ खर्ब ८२ अर्ब, पुस २ सम्म"},
+    {"t":"निजी क्षेत्रको कर्जा ८.८%","d":"कात्तिकसम्म, अनुमान ११ प्रतिशत"},
+    {"t":"करिब ११ खर्ब राष्ट्र बैंकमा","d":"बैंकिङ प्रणालीमा फिर्ता हुन बाँकी"}],
+   "say":"निक्षेप पचासी खर्ब तीस अर्ब पुग्दा, कर्जा एकसट्ठी खर्ब बयासी अर्बमा सीमित छ। करिब एघार खर्ब रुपैयाँ, अहिले राष्ट्र बैंकमा खिचिएको छ।"},
+  {"type":"compare","kicker":"ब्याजदरको चित्र","title":"कसले कति पाउँछ","cards":[
+    {"label":"राष्ट्र बैंकमा राख्दा","head":"२.७५–३%","body":"बैंकले आफ्नो अधिक रकममा पाउने ब्याज।"},
+    {"label":"निक्षेपकर्ता","head":"३.०३% र ६.०८%","body":"औसत निक्षेप ब्याज र मूल्यवृद्धि। वास्तविक प्रतिफल ऋणात्मक।"}],
+   "say":"बैंकले राष्ट्र बैंकमा रकम राख्दा, पौने तीनदेखि तीन प्रतिशत ब्याज पाउँछन्। तर निक्षेपकर्ताको औसत ब्याज तीन दशमलव शून्य तीन प्रतिशत छ, जबकि मूल्यवृद्धि छ दशमलव शून्य आठ प्रतिशत छ।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"पैसा खिच्दा [[समय]] मात्र किनिन्छ","body":"ब्याज खर्च कमजोर कर्जा मागको देखिने मूल्य हो। समाधान थप बोलकबोलमा होइन, लगानीयोग्य आयोजना र उद्यमीको आत्मविश्वासमा छ।","say":"मेरो दृष्टिकोणमा, यो ब्याज खर्च कमजोर कर्जा मागको देखिने मूल्य हो। समाधान थप बोलकबोलमा होइन, लगानीयोग्य आयोजनामा छ। तपाईंको विचार प्रतिक्रियामा लेख्नुहोस्।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"नेपाल राष्ट्र बैंक वेबसाइट सूचना","date":"पुस १६–१७, २०८३"},
+    {"name":"कान्तिपुर (विजयराज खनाल)","date":"पुस १५, २०८३"},
+    {"name":"बैंकिङ खबर","date":"पुस १६, २०८३"},
+    {"name":"अर्थ डबली","date":"पुस १६, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"यो जानकारी नेपाल राष्ट्र बैंकका सूचना र सार्वजनिक समाचारमा आधारित छ। धन्यवाद।"}
+ ]
+}
