@@ -1,0 +1,57 @@
+{
+ "series": {"ig": "NRB · Fifth Strategic Plan · 2027–2031", "tt": "राष्ट्र बैंकको पाँचौँ रणनीतिक योजना"},
+ "ig": [
+  {"type":"cover","title":"NRB's plan to [[2031]]: what bankers should read","sub":"Nepal Rastra Bank's Fifth Strategic Plan, 2027–2031, published January 2027."},
+  {"type":"bullets","kicker":"The structure","title":"Four, five, four","items":[
+    {"t":"4 strategic directions","d":"Macro stability · resilient, inclusive system · digital ecosystem · institutional excellence"},
+    {"t":"5 pillars","d":"Research · monetary management · regulation and supervision · external sector · payments"},
+    {"t":"4 enablers","d":"People · governance and risk · infrastructure · coordination"}]},
+  {"type":"bullets","kicker":"Problems NRB names","title":"The Governor's list","items":[
+    {"t":"Rising bad loans","d":"Non-performing loans up, asset quality weaker"},
+    {"t":"Excess liquidity","d":"Alongside subdued credit growth"},
+    {"t":"Growing non-bank sector","d":"Plus digital and climate risks"}]},
+  {"type":"bullets","kicker":"Supervision and AML","title":"For bank risk teams","items":[
+    {"t":"Risk-based supervision for all BFIs","d":"Fully operational, with early warning indicators"},
+    {"t":"Secure exit from the FATF grey list","d":"Risk-based AML/CFT supervision; no date given"},
+    {"t":"Financial Stability Index","d":"And an updated resolution framework"}]},
+  {"type":"bullets","kicker":"Digital and cyber","title":"For IT and payments teams","items":[
+    {"t":"24x7 Security Operations Centre","d":"Stronger FinCERT, post-quantum readiness"},
+    {"t":"Guidelines on responsible AI","d":"With ethical standards"},
+    {"t":"Open banking rules","d":"Bank–fintech partnerships, payment switch, RTGS upgrade"}]},
+  {"type":"compare","kicker":"What is missing","title":"Direction without numbers","cards":[
+    {"label":"THE PLAN GIVES","head":"Aims and actions","body":"Objectives, strategies and actions under each pillar."},
+    {"label":"IT DOES NOT GIVE","head":"Numeric targets","body":"No NPL, inclusion or digital-payment targets, and no grey-list date."}]},
+  {"type":"view","label":"My view","title":"Publish the [[progress reviews]]","body":"The plan promises half-yearly and annual reviews and a mid-term review by year three. Without numeric targets, those reviews are the only test. Making them public would let banks plan around the AI, open banking and cyber rules before they arrive."},
+  {"type":"sources","kicker":"Sources","title":"Public information only","items":[
+    {"name":"NRB, Fifth Strategic Plan 2027–2031 (PDF)","date":"Jan 2027"},
+    {"name":"NEPSE Trading","date":"2 Jan 2027"}],
+   "note":"Views are personal. Not financial advice."}
+ ],
+ "tt": [
+  {"type":"cover","title":"राष्ट्र बैंकको [[पाँच वर्षे]] योजना","sub":"पाँचौँ रणनीतिक योजना, सन् २०२७ देखि २०३१","say":"नमस्कार, म इशान प्रणव। नेपाल राष्ट्र बैंकले, सन् दुई हजार सत्ताइसदेखि दुई हजार एकतीससम्मको, पाँचौँ रणनीतिक योजना सार्वजनिक गरेको छ।"},
+  {"type":"bullets","kicker":"योजनाको ढाँचा","title":"चार, पाँच र चार","items":[
+    {"t":"४ रणनीतिक दिशा","d":"आर्थिक स्थिरता, बलियो वित्तीय प्रणाली, डिजिटल वित्त, संस्थागत सक्षमता"},
+    {"t":"५ मुख्य खम्बा","d":"अनुसन्धान, मौद्रिक व्यवस्थापन, नियमन र सुपरिवेक्षण, बाह्य क्षेत्र, भुक्तानी"},
+    {"t":"४ सहयोगी आधार","d":"जनशक्ति, सुशासन, पूर्वाधार, समन्वय"}],
+   "say":"योजनामा चार रणनीतिक दिशा, पाँच मुख्य खम्बा, र चार सहयोगी आधार छन्।"},
+  {"type":"bullets","kicker":"गभर्नरले औँल्याएका समस्या","title":"चुनौतीको सूची","items":[
+    {"t":"बढ्दो खराब कर्जा","d":"कर्जाको गुणस्तर कमजोर"},
+    {"t":"अधिक तरलता","d":"कर्जा विस्तार सुस्त"},
+    {"t":"साइबर र जलवायु जोखिम","d":"गैरबैंक वित्तीय संस्थाको बढ्दो भूमिका"}],
+   "say":"गभर्नर विश्वनाथ पौडेलले, बढ्दो खराब कर्जा, अधिक तरलता, र साइबर तथा जलवायु जोखिमलाई, मुख्य चुनौती भनेका छन्।"},
+  {"type":"bullets","kicker":"बैंकका लागि मुख्य कुरा","title":"के के गर्ने भनिएको छ","items":[
+    {"t":"ग्रे सूचीबाट सुरक्षित निकास","d":"जोखिममा आधारित सम्पत्ति शुद्धीकरण निगरानी"},
+    {"t":"चौबीसै घण्टा साइबर निगरानी केन्द्र","d":"फिनसर्ट सुदृढीकरण"},
+    {"t":"कृत्रिम बौद्धिकताको जिम्मेवार प्रयोग","d":"मार्गदर्शन बनाइने"}],
+   "say":"योजनाले, ग्रे सूचीबाट सुरक्षित निकास, चौबीसै घण्टा चल्ने साइबर निगरानी केन्द्र, र कृत्रिम बौद्धिकताको जिम्मेवार प्रयोगका लागि मार्गदर्शन बनाउने लक्ष्य राखेको छ।"},
+  {"type":"compare","kicker":"के छुट्यो","title":"दिशा छ, अङ्क छैन","cards":[
+    {"label":"योजनामा छ","head":"उद्देश्य र कार्य","body":"ओपन बैङ्किङ नियमन, राष्ट्रिय भुक्तानी स्विच विस्तार।"},
+    {"label":"योजनामा छैन","head":"अङ्कमा लक्ष्य","body":"खराब कर्जा वा ग्रे सूचीबाट निस्कने मिति तोकिएको छैन।"}],
+   "say":"ओपन बैङ्किङको नियमन र भुक्तानी स्विच विस्तारको कुरा छ। तर खराब कर्जा घटाउने अङ्क, वा ग्रे सूचीबाट निस्कने मिति, तोकिएको छैन।"},
+  {"type":"view","label":"मेरो दृष्टिकोण","title":"प्रगति [[सार्वजनिक]] गरियोस्","body":"अङ्कमा लक्ष्य नभएकाले अर्धवार्षिक र वार्षिक समीक्षा नै एकमात्र कसी हो। त्यो सार्वजनिक भए बैंकले समयमै तयारी गर्न सक्छन्।","say":"मेरो दृष्टिकोणमा, अङ्कमा लक्ष्य नभएकाले, अर्धवार्षिक र वार्षिक समीक्षा सार्वजनिक गरिनुपर्छ। तपाईंको विचार प्रतिक्रियामा लेख्नुहोस्।"},
+  {"type":"sources","kicker":"स्रोत","title":"सार्वजनिक जानकारी मात्र","items":[
+    {"name":"नेपाल राष्ट्र बैंक, पाँचौँ रणनीतिक योजना","date":"जनवरी २०२७"},
+    {"name":"नेप्से ट्रेडिङ","date":"पुस १८, २०८३"}],
+   "note":"विचार व्यक्तिगत हुन्। लगानी सल्लाह होइन।","say":"यो जानकारी नेपाल राष्ट्र बैंकको योजना दस्तावेज र सार्वजनिक समाचारमा आधारित छ। धन्यवाद।"}
+ ]
+}
